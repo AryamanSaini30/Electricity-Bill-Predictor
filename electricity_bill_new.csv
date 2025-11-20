@@ -1,0 +1,2048 @@
+Fan,Refrigerator,AirConditioner,Television,Monitor,MotorPump,Month,City,Company,MonthlyHours,TariffRate,ElectricityBill
+16,23,2,6,1,0,10,Hyderabad,Tata Power Company Ltd.,384,8.4,3225.6
+19,22,2,3,1,0,5,Vadodara,NHPC,488,7.8,3806.4
+7,20,2,6,7,0,7,Shimla,Jyoti Structure,416,7.7,3203.2
+7,22,3,21,1,0,6,Mumbai,Power Grid Corp,475,9.2,4370
+11,23,2,11,1,0,2,Mumbai,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),457,9.2,4204.4
+13,22,0,18,1,0,6,Ratnagiri,Adani Power Ltd.,471,7.4,3485.4
+23,22,3,20,12,0,5,New Delhi,Kalpataru Power,755,8.5,6417.5
+22,23,0,21,1,0,12,New Delhi,Adani Power Ltd.,492,8.5,4182
+8,20,2,8,1,0,8,New Delhi,Orient Green,546,8.5,4641
+10,23,0,18,7,0,1,Dahej,Sterlite Power Transmission Ltd,578,7.6,4392.8
+16,22,3,14,1,0,6,Ahmedabad,Neueon Towers / Sujana Towers Ltd.,450,7.9,3555
+5,19,2,20,1,0,12,Mumbai,Sterlite Power Transmission Ltd,493,9.2,4535.6
+10,23,1,22,1,0,9,Hyderabad,KEC International,492,8.4,4132.8
+11,22,3,19,1,0,11,Ahmedabad,Indowind Energy,565,7.9,4463.5
+18,22,1,3,12,0,7,Noida,Unitech Power Transmission Ltd.,414,8.2,3394.34ew7z8
+21,23,3,5,1,0,12,Nagpur,Bonfiglioli Transmission Pvt. Ltd.,594,8.9,5286.6
+9,21,3,6,1,0,2,Chennai,SJVN Ltd.,349,8.8,3071.2
+17,22,0,3,1,0,4,Dahej,Tata Power Company Ltd.,355,7.6,2698
+12,23,0,18,1,0,3,New Delhi,Neueon Towers / Sujana Towers Ltd.,467,8.5,3969.5
+13,22,1,21,12,0,11,New Delhi,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",646,8.5,5491
+23,23,0,15,1,0,8,Mumbai,Sterlite Power Transmission Ltd,476,9.2,4379.2
+20,22,3,7,12,0,2,Ratnagiri,L&T Transmission & Distribution,659,7.4,4876.6
+23,22,2,14,1,0,7,Faridabad,Guj Ind Power,631,8.1,5111.1
+9,22,3,3,1,0,4,Faridabad,Jyoti Structure,395,8.1,3199.5
+19,22,2,11,1,0,3,Noida,Guj Ind Power,480,8.2,3936
+19,23,0,21,1,0,12,Nagpur,Torrent Power Ltd.,678,8.9,6034.2
+22,23,2,11,1,0,8,Faridabad,Reliance Energy,664,8.1,5378.4
+7,22,2,16,1,0,8,Nagpur,GE T&D India Limited,515,8.9,4583.5
+21,22,0,19,1,0,7,Faridabad,Reliance Energy,509,8.1,4122.9
+23,22,0,17,1,0,9,Faridabad,NTPC Pvt. Ltd.,679,8.1,5499.9
+23,23,3,18,1,0,4,Hyderabad,KEC International,564,8.4,4737.6
+23,23,0,9,1,0,4,Mumbai,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",412,9.2,3790.4
+18,22,2,18,1,0,12,Faridabad,NTPC Pvt. Ltd.,468,8.1,3790.8
+11,23,0,20,1,0,8,Kolkata,L&T Transmission & Distribution,452,8.7,3932.4
+5,21,3,17,1,0,10,Pune,GE T&D India Limited,447,9.1,4067.7
+13,22,3,6,1,0,10,New Delhi,Sterlite Power Transmission Ltd,361,8.5,3068.5
+14,22,2,4,1,0,2,Gurgaon,Optibelt Power Transmission India Private Limited,442,8.3,3668.6
+7,20,0,18,1,0,1,Noida,Neueon Towers / Sujana Towers Ltd.,307,8.2,2517.4
+15,22,0,20,1,0,10,Noida,GE T&D India Limited,494,8.2,4050.8
+22,22,3,17,1,0,4,Pune,CESC,699,9.1,6360.9
+6,23,2,16,1,0,6,Shimla,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",549,7.7,4227.3
+8,17,3,5,1,0,7,Gurgaon,Ringfeder Power Transmission India Pvt. Ltd.,385,8.3,3195.5
+9,22,0,10,7,0,12,New Delhi,Orient Green,491,8.5,4173.5
+10,21,1,22,1,0,6,Dahej,Neueon Towers / Sujana Towers Ltd.,646,7.6,4909.6
+12,23,2,9,1,0,6,Nagpur,GE T&D India Limited,546,8.9,4859.4
+21,23,2,6,1,0,6,Vadodara,Reliance Power,636,7.8,4960.8
+19,22,0,10,12,0,2,Kolkata,JSW Energy Ltd.,401,8.7,3488.7
+8,22,2,8,1,0,7,Dahej,GE T&D India Limited,360,7.6,2736
+13,22,2,8,1,0,9,Vadodara,Sterlite Power Transmission Ltd,539,7.8,4204.2
+14,22,2,6,12,0,7,Navi Mumbai,Ringfeder Power Transmission India Pvt. Ltd.,577,9.3,5366.1
+5,23,3,15,1,0,5,New Delhi,Sunil Hitech Eng,673,8.5,5720.5
+5,21,0,15,1,0,10,Kolkata,JSW Energy Ltd.,443,8.7,3854.1
+11,22,1,7,1,0,11,Gurgaon,Sunil Hitech Eng,398,8.3,3303.4
+13,22,1,4,12,0,1,Navi Mumbai,Power Grid Corp,653,9.3,6072.9
+7,21,0,3,1,0,12,Hyderabad,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,421,8.4,3536.4
+10,19,0,3,1,0,6,Chennai,NTPC Pvt. Ltd.,421,8.8,3704.8
+15,22,2,16,1,0,4,Chennai,Sterlite Power Transmission Ltd,650,8.8,5720
+18,22,2,15,1,0,6,Ahmedabad,Orient Green,484,7.9,3823.6
+22,23,2,21,1,0,6,Noida,SJVN Ltd.,737,8.2,6043.4
+18,22,2,10,1,0,2,Mumbai,Reliance Power,405,9.2,3726
+7,23,3,11,1,0,4,Hyderabad,Kalpataru Power,458,8.4,3847.2
+16,22,1,11,1,0,8,Dahej,NTPC Pvt. Ltd.,466,7.6,3541.6
+14,23,1,13,1,0,8,Hyderabad,Adani Power Ltd.,456,8.4,3830.4
+15,22,3,9,1,0,4,Mumbai,Jaiprakash Power,394,9.2,3624.8
+8,22,1,5,1,0,10,Noida,Reliance Power,263,8.2,2156.6
+10,18,2,9,1,0,7,Mumbai,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),490,9.2,4508
+8,19,2,20,1,0,12,Shimla,Reliance Energy,476,7.7,3665.2
+19,22,1,3,1,0,5,Shimla,Sterlite Power Transmission Ltd,577,7.7,4442.9
+7,23,0,17,1,0,3,Vadodara,Bonfiglioli Transmission Pvt. Ltd.,533,7.8,4157.4
+16,23,1,16,1,0,7,Navi Mumbai,Unitech Power Transmission Ltd.,495,9.3,4603.5
+8,23,0,4,1,0,8,Shimla,Jyoti Structure,399,7.7,3072.3
+12,22,0,14,12,0,10,Kolkata,KEC International,604,8.7,5254.8
+18,22,3,9,1,0,9,Kolkata,Kalpataru Power,653,8.7,5681.1
+19,23,2,14,1,0,11,Noida,Sunil Hitech Eng,512,8.2,4198.4
+7,22,2,11,7,0,8,Noida,Optibelt Power Transmission India Private Limited,468,8.2,3837.6
+19,22,3,11,1,0,4,Kolkata,Optibelt Power Transmission India Private Limited,563,8.7,4898.1
+17,23,1,12,1,0,9,Kolkata,Jyoti Structure,496,8.7,4315.2
+20,23,0,15,1,0,10,Hyderabad,TransRail Lighting,500,8.4,4200
+21,22,1,8,1,0,12,Hyderabad,Orient Green,502,8.4,4216.8
+9,23,3,14,1,0,6,Shimla,SJVN Ltd.,616,7.7,4743.2
+13,23,3,8,12,0,8,Faridabad,Neueon Towers / Sujana Towers Ltd.,589,8.1,4770.9
+7,20,2,12,7,0,6,Hyderabad,L&T Transmission & Distribution,595,8.4,4998
+9,23,3,17,7,0,9,Ahmedabad,Ringfeder Power Transmission India Pvt. Ltd.,487,7.9,3847.3
+21,22,0,9,1,0,3,Ratnagiri,SJVN Ltd.,512,7.4,3788.8
+22,22,3,9,1,0,2,Mumbai,NHPC,405,9.2,3726
+8,18,3,19,1,0,11,Hyderabad,Reliance Energy,388,8.4,3259.2
+6,22,3,10,1,0,1,Mumbai,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",437,9.2,4020.4
+20,23,3,5,1,0,3,New Delhi,L&T Transmission & Distribution,656,8.5,5576
+7,21,0,4,1,0,12,Hyderabad,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,300,8.4,2520
+6,18,2,7,7,0,9,Dahej,Orient Green,523,7.6,3974.8
+14,23,2,4,1,0,7,Hyderabad,L&T Transmission & Distribution,565,8.4,4746
+17,22,1,6,1,0,6,Shimla,L&T Transmission & Distribution,561,7.7,4319.7
+20,23,3,11,1,0,7,Mumbai,Neueon Towers / Sujana Towers Ltd.,628,9.2,5777.6
+11,23,3,8,1,0,11,Noida,KEC International,560,8.2,4592
+13,22,0,7,1,0,8,Hyderabad,CESC,425,8.4,3570
+14,22,2,14,12,0,2,Vadodara,Unitech Power Transmission Ltd.,632,7.8,4929.6
+22,22,3,5,1,0,9,Pune,KEC International,560,9.1,5096
+15,23,1,13,1,0,11,Faridabad,Kalpataru Power,389,8.1,3150.9
+6,21,3,19,1,0,2,Nagpur,CESC,576,8.9,5126.4
+6,19,1,4,1,0,8,Dahej,CESC,340,7.6,2584
+7,18,3,4,1,0,8,Hyderabad,Reliance Power,417,8.4,3502.8
+7,23,2,13,1,0,4,Navi Mumbai,Jaiprakash Power,503,9.3,4677.9
+22,23,1,6,1,0,12,New Delhi,Tata Power Company Ltd.,561,8.5,4768.5
+18,23,2,13,1,0,8,Navi Mumbai,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),588,9.3,5468.4
+7,21,3,11,1,0,10,Faridabad,Bonfiglioli Transmission Pvt. Ltd.,584,8.1,4730.4
+21,22,2,21,1,0,10,Chennai,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,771,8.8,6784.8
+22,22,3,4,1,0,9,Noida,NHPC,643,8.2,5272.6
+18,22,0,16,1,0,3,Vadodara,Tata Power Company Ltd.,552,7.8,4305.6
+13,23,1,8,12,0,5,Chennai,Sunil Hitech Eng,683,8.8,6010.4
+5,21,3,6,1,0,5,Vadodara,Optibelt Power Transmission India Private Limited,436,7.8,3400.8
+8,23,2,17,1,0,7,Mumbai,Kalpataru Power,681,9.2,6265.2
+14,22,2,21,12,0,2,Kolkata,Unitech Power Transmission Ltd.,668,8.7,5811.6
+15,22,1,14,1,0,10,Chennai,TransRail Lighting,381,8.8,3352.8
+12,22,3,14,1,0,10,Navi Mumbai,Jaiprakash Power,643,9.3,5979.9
+15,23,1,22,1,0,1,Vadodara,TransRail Lighting,495,7.8,3861
+6,22,3,9,1,0,10,Noida,Kalpataru Power,544,8.2,4460.8
+23,22,3,20,1,0,5,Shimla,Unitech Power Transmission Ltd.,675,7.7,5197.5
+20,23,1,18,1,0,6,Hyderabad,Reliance Power,665,8.4,5586
+10,17,1,10,1,0,2,Navi Mumbai,Jaiprakash Power,243,9.3,2259.9
+23,22,2,12,12,0,9,Vadodara,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",735,7.8,5733
+18,22,2,8,1,0,5,Pune,Ringfeder Power Transmission India Pvt. Ltd.,587,9.1,5341.7
+14,22,0,3,1,0,9,Ahmedabad,Ringfeder Power Transmission India Pvt. Ltd.,287,7.9,2267.3
+23,22,2,18,1,0,7,Ratnagiri,Tata Power Company Ltd.,756,7.4,5594.4
+12,23,0,14,1,0,8,Faridabad,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,460,8.1,3726
+17,22,3,7,1,0,8,Mumbai,Sterlite Power Transmission Ltd,480,9.2,4416
+6,22,1,11,1,0,7,Noida,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),345,8.2,2829
+7,23,3,3,1,0,12,Pune,Torrent Power Ltd.,545,9.1,4959.5
+6,22,1,20,1,0,4,Chennai,NTPC Pvt. Ltd.,407,8.8,3581.6
+15,23,2,7,1,0,1,Nagpur,NTPC Pvt. Ltd.,389,8.9,3462.1
+17,22,1,13,1,0,1,Noida,Ringfeder Power Transmission India Pvt. Ltd.,519,8.2,4255.8
+20,22,3,20,12,0,9,Faridabad,Sterlite Power Transmission Ltd,662,8.1,5362.2
+12,23,0,4,1,0,4,Gurgaon,Guj Ind Power,302,8.3,2506.6
+12,23,0,16,1,0,2,New Delhi,Kalpataru Power,582,8.5,4947
+23,22,0,8,1,0,1,Chennai,L&T Transmission & Distribution,346,8.8,3044.8
+12,22,1,22,1,0,3,Nagpur,Sunil Hitech Eng,506,8.9,4503.4
+6,22,1,4,1,0,1,Faridabad,Reliance Energy,487,8.1,3944.7
+7,18,0,21,7,0,12,New Delhi,Sterlite Power Transmission Ltd,476,8.5,4046
+16,22,0,8,1,0,12,Pune,Neueon Towers / Sujana Towers Ltd.,373,9.1,3394.3
+18,22,1,16,1,0,10,Noida,Bonfiglioli Transmission Pvt. Ltd.,599,8.2,4911.8
+8,20,0,7,7,0,3,Navi Mumbai,L&T Transmission & Distribution,422,9.3,3924.6
+7,20,2,11,1,0,4,Dahej,Jaiprakash Power,351,7.6,2667.6
+17,23,1,12,1,0,11,New Delhi,Torrent Power Ltd.,512,8.5,4352
+15,23,3,4,1,0,4,Dahej,Kalpataru Power,569,7.6,4324.4
+17,23,3,19,1,0,7,Noida,Tata Power Company Ltd.,776,8.2,6363.2
+17,22,0,13,1,0,10,Faridabad,Ringfeder Power Transmission India Pvt. Ltd.,467,8.1,3782.7
+15,22,2,6,12,0,3,Hyderabad,SJVN Ltd.,696,8.4,5846.4
+20,22,1,6,1,0,12,Gurgaon,Sterlite Power Transmission Ltd,357,8.3,2963.1
+18,22,0,7,1,0,12,Nagpur,NHPC,325,8.9,2892.5
+20,22,1,8,12,0,3,Nagpur,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),717,8.9,6381.3
+23,22,2,11,1,0,4,Pune,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",419,9.1,3812.9
+5,23,0,4,1,0,7,Vadodara,GE T&D India Limited,478,7.8,3728.4
+12,23,3,16,1,0,7,Dahej,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),548,7.6,4164.8
+8,23,3,3,1,0,4,Kolkata,NTPC Pvt. Ltd.,508,8.7,4419.6
+10,20,0,7,1,0,12,Vadodara,NHPC,299,7.8,2332.2
+17,22,3,18,1,0,7,Noida,Kalpataru Power,537,8.2,4403.4
+11,22,2,10,1,0,12,Mumbai,Reliance Energy,473,9.2,4351.6
+19,23,2,5,1,0,10,Ahmedabad,TransRail Lighting,449,7.9,3547.1
+13,23,3,21,1,0,1,Shimla,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,618,7.7,4758.6
+22,23,0,22,1,0,9,Noida,Kalpataru Power,540,8.2,4428
+12,23,1,20,1,0,4,Faridabad,L&T Transmission & Distribution,530,8.1,4293
+19,23,2,6,1,0,3,Chennai,Power Grid Corp,578,8.8,5086.4
+15,22,3,17,1,0,2,Ahmedabad,JSW Energy Ltd.,418,7.9,3302.2
+10,22,0,12,7,0,2,Ratnagiri,Orient Green,406,7.4,3004.4
+19,22,3,10,1,0,1,Navi Mumbai,Torrent Power Ltd.,521,9.3,4845.3
+5,18,3,9,1,0,2,Ahmedabad,Tata Power Company Ltd.,458,7.9,3618.2
+16,22,3,8,12,0,2,Chennai,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,666,8.8,5860.8
+7,17,3,14,1,0,8,Mumbai,Torrent Power Ltd.,325,9.2,2990
+22,23,0,20,12,0,10,Navi Mumbai,Reliance Power,684,9.3,6361.2
+19,23,0,14,1,0,2,Pune,L&T Transmission & Distribution,491,9.1,4468.1
+7,20,2,13,1,0,12,Faridabad,Sterlite Power Transmission Ltd,528,8.1,4276.8
+14,22,3,20,1,0,5,Dahej,Sunil Hitech Eng,742,7.6,5639.2
+16,23,1,22,12,0,3,Navi Mumbai,SJVN Ltd.,768,9.3,7142.4
+10,19,0,10,1,0,12,Kolkata,GE T&D India Limited,503,8.7,4376.1
+7,17,1,18,7,0,11,Navi Mumbai,SJVN Ltd.,536,9.3,4984.8
+9,19,1,12,1,0,1,Ratnagiri,Torrent Power Ltd.,472,7.4,3492.8
+15,22,1,19,1,0,1,Dahej,CESC,634,7.6,4818.4
+15,23,2,8,1,0,10,Hyderabad,Guj Ind Power,384,8.4,3225.6
+12,22,2,11,1,0,3,New Delhi,CESC,438,8.5,3723
+14,22,1,10,12,0,7,Faridabad,NHPC,701,8.1,5678.1
+15,22,2,16,1,0,6,Gurgaon,Indowind Energy,462,8.3,3834.6
+9,23,2,7,1,0,3,Ahmedabad,Bonfiglioli Transmission Pvt. Ltd.,601,7.9,4747.9
+19,22,0,10,1,0,9,Ratnagiri,NLC India,408,7.4,3019.2
+12,22,2,6,1,0,6,Hyderabad,Jaiprakash Power,463,8.4,3889.2
+6,23,2,19,7,0,7,Hyderabad,SJVN Ltd.,602,8.4,5056.8
+23,22,0,12,1,0,6,Shimla,Unitech Power Transmission Ltd.,635,7.7,4889.5
+23,23,0,22,1,0,8,Shimla,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,563,7.7,4335.1
+18,23,3,12,1,0,8,Nagpur,Torrent Power Ltd.,726,8.9,6461.4
+7,20,1,16,1,0,12,Chennai,TransRail Lighting,412,8.8,3625.6
+7,21,3,22,1,0,12,Ahmedabad,Neueon Towers / Sujana Towers Ltd.,675,7.9,5332.5
+11,22,2,13,1,0,9,Mumbai,Reliance Energy,385,9.2,3542
+13,22,0,21,12,0,10,Dahej,Reliance Power,744,7.6,5654.4
+13,22,1,18,1,0,4,Vadodara,Reliance Energy,410,7.8,3198
+13,23,2,14,12,0,1,Dahej,KEC International,591,7.6,4491.6
+7,23,1,14,1,0,4,Chennai,Reliance Power,521,8.8,4584.8
+18,23,2,10,1,0,5,Chennai,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",596,8.8,5244.8
+22,23,2,4,1,0,4,Gurgaon,Power Grid Corp,415,8.3,3444.5
+16,23,0,8,1,0,12,Vadodara,NLC India,503,7.8,3923.4
+7,17,3,17,1,0,10,Ahmedabad,L&T Transmission & Distribution,526,7.9,4155.4
+13,22,0,12,1,0,6,Nagpur,NTPC Pvt. Ltd.,377,8.9,3355.3
+14,22,2,6,1,0,3,Chennai,L&T Transmission & Distribution,376,8.8,3308.8
+17,23,3,21,1,0,6,Nagpur,NTPC Pvt. Ltd.,724,8.9,6443.6
+11,22,2,12,12,0,7,Faridabad,Reliance Power,707,8.1,5726.7
+11,23,0,4,1,0,11,Kolkata,Jyoti Structure,365,8.7,3175.5
+5,19,2,8,1,0,2,Gurgaon,Bonfiglioli Transmission Pvt. Ltd.,308,8.3,2556.4
+16,23,3,5,1,0,8,Kolkata,Orient Green,543,8.7,4724.1
+6,22,1,9,1,0,3,Gurgaon,Sunil Hitech Eng,355,8.3,2946.5
+6,21,2,4,7,0,9,Vadodara,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,502,7.8,3915.6
+5,19,2,16,1,0,8,Gurgaon,Guj Ind Power,455,8.3,3776.5
+9,19,0,13,7,0,12,Ahmedabad,Guj Ind Power,543,7.9,4289.7
+12,23,1,7,1,0,11,Faridabad,L&T Transmission & Distribution,461,8.1,3734.1
+8,17,1,8,1,0,7,Chennai,Power Grid Corp,412,8.8,3625.6
+15,22,3,16,12,0,9,Hyderabad,Neueon Towers / Sujana Towers Ltd.,633,8.4,5317.2
+6,19,2,15,1,0,12,Pune,Jaiprakash Power,480,9.1,4368
+9,17,0,11,7,0,5,Kolkata,CESC,348,8.7,3027.6
+20,22,2,6,1,0,10,Vadodara,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),623,7.8,4859.4
+12,22,3,9,1,0,3,Gurgaon,TransRail Lighting,465,8.3,3859.5
+5,18,0,14,1,0,6,Gurgaon,Ringfeder Power Transmission India Pvt. Ltd.,371,8.3,3079.3
+21,22,1,12,1,0,11,Ahmedabad,KEC International,561,7.9,4431.9
+20,22,2,9,1,0,8,Chennai,Sunil Hitech Eng,673,8.8,5922.4
+7,18,1,15,1,0,8,Ratnagiri,Ringfeder Power Transmission India Pvt. Ltd.,535,7.4,3959
+12,22,3,6,12,0,4,Pune,Ringfeder Power Transmission India Pvt. Ltd.,513,9.1,4668.3
+8,17,1,4,7,0,10,Ahmedabad,Indowind Energy,460,7.9,3634
+20,23,2,12,1,0,8,Noida,Optibelt Power Transmission India Private Limited,483,8.2,3960.6
+7,17,2,10,1,0,7,Hyderabad,Sunil Hitech Eng,370,8.4,3108
+11,23,3,18,1,0,10,Hyderabad,Sunil Hitech Eng,678,8.4,5695.2
+7,23,0,19,1,0,8,Shimla,Orient Green,459,7.7,3534.3
+22,23,3,19,12,0,1,Dahej,Tata Power Company Ltd.,717,7.6,5449.2
+21,22,2,15,1,0,7,Chennai,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,617,8.8,5429.6
+5,22,3,9,1,0,5,Navi Mumbai,Tata Power Company Ltd.,488,9.3,4538.4
+22,22,2,20,1,0,12,Ahmedabad,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,614,7.9,4850.6
+21,23,3,13,1,0,11,Ratnagiri,Power Grid Corp,556,7.4,4114.4
+6,18,0,9,1,0,8,Kolkata,Unitech Power Transmission Ltd.,301,8.7,2618.7
+9,20,2,19,1,0,4,Pune,Unitech Power Transmission Ltd.,569,9.1,5177.9
+9,21,3,22,1,0,8,Chennai,Sterlite Power Transmission Ltd,527,8.8,4637.6
+16,22,1,3,1,0,11,Vadodara,Unitech Power Transmission Ltd.,322,7.8,2511.6
+16,23,1,21,1,0,6,Dahej,TransRail Lighting,712,7.6,5411.2
+6,18,0,17,1,0,10,Noida,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),442,8.2,3624.4
+19,23,1,17,12,0,2,Noida,Orient Green,509,8.2,4173.8
+11,23,3,20,1,0,1,Nagpur,Unitech Power Transmission Ltd.,648,8.9,5767.2
+11,22,2,14,1,0,3,Chennai,KEC International,394,8.8,3467.2
+15,22,2,14,1,0,6,Mumbai,Bonfiglioli Transmission Pvt. Ltd.,487,9.2,4480.4
+21,23,2,5,1,0,2,Hyderabad,JSW Energy Ltd.,417,8.4,3502.8
+10,23,2,19,1,0,12,Gurgaon,L&T Transmission & Distribution,504,8.3,4183.2
+11,22,3,4,1,0,9,Kolkata,Jyoti Structure,503,8.7,4376.1
+22,22,3,4,1,0,10,Vadodara,Kalpataru Power,503,7.8,3923.4
+15,22,2,10,12,0,4,New Delhi,TransRail Lighting,514,8.5,4369
+23,23,2,20,1,0,5,Dahej,Ringfeder Power Transmission India Pvt. Ltd.,741,7.6,5631.6
+21,23,1,8,1,0,1,Vadodara,Power Grid Corp,407,7.8,3174.6
+13,23,3,17,1,0,11,Pune,Sterlite Power Transmission Ltd,522,9.1,4750.2
+18,22,2,14,1,0,10,Dahej,L&T Transmission & Distribution,506,7.6,3845.6
+13,22,1,3,1,0,8,Chennai,KEC International,420,8.8,3696
+22,23,0,15,12,0,11,Ratnagiri,NLC India,735,7.4,5439
+13,23,2,21,12,0,11,Pune,Reliance Energy,577,9.1,5250.7
+15,22,1,14,1,0,10,Pune,Reliance Energy,397,9.1,3612.7
+21,23,3,12,1,0,7,Mumbai,KEC International,640,9.2,5888
+13,23,2,9,1,0,4,Nagpur,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",395,8.9,3515.5
+20,22,3,7,12,0,5,Dahej,Reliance Power,626,7.6,4757.6
+14,23,1,13,12,0,7,Ratnagiri,Sunil Hitech Eng,749,7.4,5542.6
+8,20,3,13,7,0,8,Hyderabad,Kalpataru Power,594,8.4,4989.6
+7,17,2,16,7,0,8,Nagpur,Neueon Towers / Sujana Towers Ltd.,570,8.9,5073
+23,22,1,16,12,0,9,Mumbai,Orient Green,719,9.2,6614.8
+12,23,1,5,1,0,11,Mumbai,Power Grid Corp,468,9.2,4305.6
+18,23,1,11,1,0,6,Noida,Optibelt Power Transmission India Private Limited,589,8.2,4829.8
+23,23,3,13,1,0,3,Dahej,NTPC Pvt. Ltd.,689,7.6,5236.4
+12,23,3,17,12,0,12,Pune,NLC India,802,9.1,7298.2
+11,22,2,20,1,0,2,Pune,Reliance Energy,650,9.1,5915
+17,22,0,10,1,0,4,Hyderabad,L&T Transmission & Distribution,308,8.4,2587.2
+21,23,3,19,1,0,11,Gurgaon,Adani Power Ltd.,743,8.3,6166.9
+15,23,0,17,1,0,10,Chennai,NHPC,528,8.8,4646.4
+8,22,3,11,1,0,10,Vadodara,Reliance Power,600,7.8,4680
+14,22,0,6,1,0,9,Chennai,TransRail Lighting,512,8.8,4505.6
+18,22,2,7,1,0,4,New Delhi,L&T Transmission & Distribution,491,8.5,4173.5
+22,22,1,11,1,0,8,Chennai,SJVN Ltd.,486,8.8,4276.8
+8,23,0,5,1,0,12,Gurgaon,Tata Power Company Ltd.,267,8.3,2216.1
+7,20,1,11,1,0,5,Kolkata,Reliance Energy,299,8.7,2601.3
+23,22,1,10,1,0,3,Kolkata,Indowind Energy,449,8.7,3906.3
+11,23,0,9,12,0,11,Kolkata,NHPC,602,8.7,5237.4
+12,23,2,20,12,0,1,Navi Mumbai,Power Grid Corp,713,9.3,6630.9
+17,23,1,20,1,0,11,Kolkata,NHPC,626,8.7,5446.2
+9,17,3,5,7,0,9,New Delhi,NHPC,383,8.5,3255.5
+12,22,0,3,1,0,3,Gurgaon,Jyoti Structure,246,8.3,2041.8
+19,23,2,4,1,0,2,Nagpur,Neueon Towers / Sujana Towers Ltd.,564,8.9,5019.6
+19,22,3,14,1,0,1,Noida,Indowind Energy,527,8.2,4321.4
+15,23,3,19,1,0,8,Pune,NTPC Pvt. Ltd.,515,9.1,4686.5
+8,18,3,19,1,0,1,Ratnagiri,JSW Energy Ltd.,424,7.4,3137.6
+11,22,3,14,1,0,5,Ratnagiri,Indowind Energy,427,7.4,3159.8
+17,23,1,9,1,0,7,Chennai,Indowind Energy,568,8.8,4998.4
+14,22,2,14,1,0,9,Navi Mumbai,Jaiprakash Power,647,9.3,6017.1
+18,22,2,15,1,0,2,Vadodara,NTPC Pvt. Ltd.,474,7.8,3697.2
+21,23,3,7,1,0,1,Vadodara,KEC International,485,7.8,3783
+23,22,2,4,1,0,6,Navi Mumbai,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),426,9.3,3961.8
+7,20,0,5,1,0,5,Noida,Power Grid Corp,192,8.2,1574.4
+13,22,0,5,1,0,8,Vadodara,Sunil Hitech Eng,408,7.8,3182.4
+22,23,0,21,1,0,11,Pune,Optibelt Power Transmission India Private Limited,717,9.1,6524.7
+6,23,0,10,7,0,12,Nagpur,Optibelt Power Transmission India Private Limited,576,8.9,5126.4
+23,23,1,13,1,0,6,Faridabad,Tata Power Company Ltd.,662,8.1,5362.2
+15,22,0,8,1,0,4,Vadodara,NHPC,403,7.8,3143.4
+22,23,0,15,1,0,12,Noida,Reliance Power,691,8.2,5666.2
+17,22,0,16,12,0,6,Chennai,TransRail Lighting,518,8.8,4558.4
+5,20,0,8,1,0,6,Pune,L&T Transmission & Distribution,311,9.1,2830.1
+10,18,3,9,1,0,2,Noida,Sterlite Power Transmission Ltd,369,8.2,3025.8
+14,23,0,19,1,0,7,Noida,Reliance Energy,585,8.2,4797
+20,23,2,12,1,0,8,New Delhi,NHPC,615,8.5,5227.5
+20,22,3,3,12,0,4,Vadodara,Guj Ind Power,496,7.8,3868.8
+7,19,3,5,1,0,8,Ratnagiri,Reliance Power,470,7.4,3478
+21,22,2,3,1,0,8,Mumbai,Jaiprakash Power,601,9.2,5529.2
+14,23,1,19,1,0,5,Faridabad,KEC International,608,8.1,4924.8
+13,23,3,6,1,0,4,Ratnagiri,NHPC,536,7.4,3966.4
+16,23,1,6,1,0,5,Hyderabad,Unitech Power Transmission Ltd.,505,8.4,4242
+17,23,3,12,1,0,2,Noida,Guj Ind Power,622,8.2,5100.4
+10,23,2,11,1,0,4,Shimla,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,404,7.7,3110.8
+10,20,2,8,1,0,2,Vadodara,JSW Energy Ltd.,427,7.8,3330.6
+11,23,0,20,1,0,1,Gurgaon,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),450,8.3,3735
+12,22,1,19,12,0,10,Chennai,KEC International,706,8.8,6212.8
+17,22,3,21,12,0,5,Kolkata,L&T Transmission & Distribution,888,8.7,7725.6
+11,23,2,9,1,0,12,Dahej,Indowind Energy,509,7.6,3868.4
+20,22,1,3,1,0,11,Chennai,Power Grid Corp,557,8.8,4901.6
+19,23,0,16,1,0,11,New Delhi,Guj Ind Power,572,8.5,4862
+12,22,0,9,1,0,9,Ahmedabad,Guj Ind Power,494,7.9,3902.6
+7,20,3,13,1,0,4,Nagpur,Reliance Energy,508,8.9,4521.2
+10,19,2,10,1,0,1,Shimla,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",542,7.7,4173.4
+21,22,2,15,1,0,6,Vadodara,Ringfeder Power Transmission India Pvt. Ltd.,436,7.8,3400.8
+11,23,1,13,12,0,5,Shimla,Sterlite Power Transmission Ltd,665,7.7,5120.5
+6,23,1,22,1,0,2,Noida,Indowind Energy,362,8.2,2968.4
+20,23,1,14,1,0,11,Shimla,NLC India,658,7.7,5066.6
+22,22,2,15,1,0,9,Mumbai,SJVN Ltd.,690,9.2,6348
+17,23,0,11,1,0,8,Gurgaon,Reliance Energy,521,8.3,4324.3
+8,20,1,7,1,0,11,New Delhi,Tata Power Company Ltd.,474,8.5,4029
+8,18,2,21,1,0,12,Ahmedabad,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",553,7.9,4368.7
+16,23,2,5,1,0,7,Nagpur,Reliance Energy,462,8.9,4111.8
+21,23,2,11,1,0,7,Gurgaon,KEC International,584,8.3,4847.2
+5,19,1,3,1,0,11,Shimla,Neueon Towers / Sujana Towers Ltd.,387,7.7,2979.9
+9,23,2,5,1,0,8,Ratnagiri,Optibelt Power Transmission India Private Limited,341,7.4,2523.4
+5,18,0,5,1,0,4,Vadodara,Adani Power Ltd.,375,7.8,2925
+23,22,1,16,1,0,9,Hyderabad,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),610,8.4,5124
+23,23,0,11,1,0,3,Dahej,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,485,7.6,3686
+11,23,1,11,1,0,9,Mumbai,Ringfeder Power Transmission India Pvt. Ltd.,452,9.2,4158.4
+13,23,3,7,1,0,12,Pune,Tata Power Company Ltd.,605,9.1,5505.5
+21,23,1,4,1,0,7,Dahej,Sunil Hitech Eng,508,7.6,3860.8
+13,22,1,7,1,0,3,Noida,Tata Power Company Ltd.,432,8.2,3542.4
+23,23,3,8,1,0,6,Nagpur,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),445,8.9,3960.5
+8,17,3,3,1,0,5,Chennai,NHPC,376,8.8,3308.8
+21,23,2,17,1,0,7,New Delhi,TransRail Lighting,689,8.5,5856.5
+20,23,1,10,12,0,9,Dahej,NLC India,545,7.6,4142
+7,21,0,6,1,0,12,Navi Mumbai,Guj Ind Power,276,9.3,2566.8
+14,23,1,14,12,0,2,Faridabad,L&T Transmission & Distribution,512,8.1,4147.2
+5,21,0,3,1,0,5,New Delhi,CESC,411,8.5,3493.5
+8,17,2,5,1,0,12,Chennai,JSW Energy Ltd.,218,8.8,1918.4
+8,21,1,9,1,0,12,Vadodara,Adani Power Ltd.,446,7.8,3478.8
+20,22,0,18,1,0,8,Ratnagiri,Optibelt Power Transmission India Private Limited,678,7.4,5017.2
+20,23,0,15,12,0,11,Mumbai,Bonfiglioli Transmission Pvt. Ltd.,749,9.2,6890.8
+19,23,0,9,1,0,9,Navi Mumbai,SJVN Ltd.,477,9.3,4436.1
+14,22,0,21,12,0,8,Kolkata,Jyoti Structure,510,8.7,4437
+17,22,3,7,1,0,12,New Delhi,Indowind Energy,552,8.5,4692
+12,22,3,22,1,0,5,Noida,NHPC,522,8.2,4280.4
+15,23,2,20,1,0,10,Dahej,Torrent Power Ltd.,743,7.6,5646.8
+10,19,1,9,1,0,8,Chennai,Sunil Hitech Eng,493,8.8,4338.4
+13,23,3,4,1,0,5,Navi Mumbai,JSW Energy Ltd.,451,9.3,4194.3
+19,22,3,18,1,0,11,New Delhi,NHPC,582,8.5,4947
+7,18,1,9,1,0,5,Vadodara,L&T Transmission & Distribution,381,7.8,2971.8
+23,23,0,10,1,0,2,Pune,Sunil Hitech Eng,395,9.1,3594.5
+16,23,2,13,1,0,1,Hyderabad,Tata Power Company Ltd.,508,8.4,4267.2
+22,22,2,8,12,0,1,Ahmedabad,Sunil Hitech Eng,556,7.9,4392.4
+21,22,1,8,1,0,1,Dahej,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,608,7.6,4620.8
+14,22,3,11,1,0,10,Vadodara,Power Grid Corp,598,7.8,4664.4
+6,22,1,15,7,0,5,Nagpur,Power Grid Corp,389,8.9,3462.1
+5,22,2,4,1,0,11,Hyderabad,L&T Transmission & Distribution,253,8.4,2125.2
+15,22,1,12,1,0,1,Ahmedabad,Sunil Hitech Eng,429,7.9,3389.1
+7,22,3,20,1,0,8,Shimla,TransRail Lighting,683,7.7,5259.1
+16,23,2,16,1,0,4,Mumbai,Optibelt Power Transmission India Private Limited,470,9.2,4324
+8,20,1,7,1,0,2,Pune,Torrent Power Ltd.,472,9.1,4295.2
+5,17,2,4,1,0,5,Dahej,CESC,376,7.6,2857.6
+21,23,3,14,1,0,10,Gurgaon,Sterlite Power Transmission Ltd,558,8.3,4631.4
+11,23,1,21,1,0,6,New Delhi,L&T Transmission & Distribution,432,8.5,3672
+8,18,0,17,1,0,2,Chennai,NLC India,294,8.8,2587.2
+7,17,3,6,1,0,6,Dahej,Jaiprakash Power,254,7.6,1930.4
+9,18,2,12,1,0,2,Ahmedabad,Neueon Towers / Sujana Towers Ltd.,460,7.9,3634
+10,22,3,10,1,0,6,Kolkata,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,597,8.7,5193.9
+7,19,3,8,7,0,7,Ratnagiri,Torrent Power Ltd.,548,7.4,4055.2
+6,22,1,7,1,0,7,Hyderabad,SJVN Ltd.,411,8.4,3452.4
+12,22,2,6,1,0,7,New Delhi,GE T&D India Limited,523,8.5,4445.5
+5,21,3,17,1,0,10,Chennai,Jaiprakash Power,438,8.8,3854.4
+8,18,3,8,1,0,9,Dahej,NHPC,331,7.6,2515.6
+17,22,3,4,1,0,7,Pune,Optibelt Power Transmission India Private Limited,372,9.1,3385.2
+23,22,2,4,1,0,8,New Delhi,SJVN Ltd.,478,8.5,4063
+13,22,3,12,1,0,8,Nagpur,Adani Power Ltd.,607,8.9,5402.3
+9,19,0,19,1,0,12,Chennai,Power Grid Corp,323,8.8,2842.4
+5,19,2,4,1,0,7,Dahej,Adani Power Ltd.,236,7.6,1793.6
+11,23,0,3,1,0,11,Noida,TransRail Lighting,284,8.2,2328.8
+12,22,0,13,1,0,1,Vadodara,GE T&D India Limited,484,7.8,3775.2
+11,22,0,22,1,0,8,Vadodara,Optibelt Power Transmission India Private Limited,641,7.8,4999.8
+7,19,2,13,1,0,6,Gurgaon,NHPC,424,8.3,3519.2
+16,22,2,8,1,0,8,Shimla,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,361,7.7,2779.7
+7,23,2,14,1,0,11,Navi Mumbai,Sterlite Power Transmission Ltd,546,9.3,5077.8
+10,20,3,17,1,0,11,Nagpur,Orient Green,524,8.9,4663.6
+11,23,0,21,1,0,5,Noida,Bonfiglioli Transmission Pvt. Ltd.,629,8.2,5157.8
+23,22,0,19,1,0,3,Ratnagiri,Jaiprakash Power,664,7.4,4913.6
+9,21,3,5,1,0,4,Mumbai,Neueon Towers / Sujana Towers Ltd.,384,9.2,3532.8
+15,23,3,15,12,0,9,Shimla,Torrent Power Ltd.,587,7.7,4519.9
+13,22,0,9,1,0,8,Dahej,Neueon Towers / Sujana Towers Ltd.,363,7.6,2758.8
+23,22,2,8,1,0,2,Gurgaon,Unitech Power Transmission Ltd.,396,8.3,3286.8
+11,23,2,18,1,0,9,New Delhi,Ringfeder Power Transmission India Pvt. Ltd.,421,8.5,3578.5
+9,18,2,14,7,0,6,Navi Mumbai,Adani Power Ltd.,477,9.3,4436.1
+12,22,3,12,1,0,7,Nagpur,Unitech Power Transmission Ltd.,432,8.9,3844.8
+15,23,0,12,1,0,12,Chennai,Reliance Power,529,8.8,4655.2
+18,22,3,15,1,0,11,New Delhi,Reliance Power,600,8.5,5100
+12,22,3,13,1,0,1,Pune,Guj Ind Power,494,9.1,4495.4
+23,22,1,18,1,0,2,Gurgaon,Unitech Power Transmission Ltd.,454,8.3,3768.2
+10,20,1,12,1,0,4,Noida,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",492,8.2,4034.4
+14,22,3,6,1,0,8,Nagpur,Jaiprakash Power,456,8.9,4058.4
+23,23,3,22,1,0,11,Ratnagiri,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,655,7.4,4847
+6,22,0,5,1,0,3,Mumbai,Reliance Power,228,9.2,2097.6
+23,22,1,8,1,0,12,Navi Mumbai,TransRail Lighting,474,9.3,4408.2
+18,23,2,13,1,0,1,Kolkata,Optibelt Power Transmission India Private Limited,661,8.7,5750.7
+23,23,3,11,1,0,8,Shimla,Reliance Power,611,7.7,4704.7
+10,23,2,22,1,0,8,Ahmedabad,JSW Energy Ltd.,631,7.9,4984.9
+5,20,1,18,1,0,3,Ratnagiri,Unitech Power Transmission Ltd.,532,7.4,3936.8
+16,23,0,13,1,0,1,Dahej,JSW Energy Ltd.,523,7.6,3974.8
+22,23,0,22,1,0,12,Kolkata,Jyoti Structure,741,8.7,6446.7
+17,22,3,6,1,0,8,Faridabad,CESC,553,8.1,4479.3
+13,23,3,20,1,0,8,Shimla,Orient Green,638,7.7,4912.6
+8,17,2,16,1,0,1,Vadodara,Power Grid Corp,520,7.8,4056
+21,22,0,22,1,0,11,Ahmedabad,Bonfiglioli Transmission Pvt. Ltd.,539,7.9,4258.1
+7,21,3,15,1,0,12,Nagpur,Reliance Energy,558,8.9,4966.2
+6,21,1,22,7,0,10,Noida,Orient Green,598,8.2,4903.6
+17,22,2,14,1,0,12,Noida,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",685,8.2,5617
+19,22,0,13,12,0,6,Ratnagiri,Reliance Power,456,7.4,3374.4
+8,22,0,17,1,0,9,Faridabad,SJVN Ltd.,589,8.1,4770.9
+13,22,0,9,1,0,5,Mumbai,Indowind Energy,469,9.2,4314.8
+8,22,1,11,1,0,6,Hyderabad,L&T Transmission & Distribution,509,8.4,4275.6
+21,23,3,22,1,0,11,Shimla,NLC India,590,7.7,4543
+22,22,2,21,1,0,6,Navi Mumbai,TransRail Lighting,646,9.3,6007.8
+17,22,3,11,1,0,5,Hyderabad,Power Grid Corp,535,8.4,4494
+17,23,2,13,1,0,6,Faridabad,Sunil Hitech Eng,500,8.1,4050
+6,18,1,22,1,0,1,Kolkata,Reliance Energy,419,8.7,3645.3
+7,20,1,10,1,0,9,Faridabad,Indowind Energy,490,8.1,3969
+13,22,2,15,1,0,9,Mumbai,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,627,9.2,5768.4
+16,22,2,16,1,0,5,Shimla,Bonfiglioli Transmission Pvt. Ltd.,465,7.7,3580.5
+19,22,3,6,12,0,10,Ratnagiri,Bonfiglioli Transmission Pvt. Ltd.,501,7.4,3707.4
+6,21,2,3,1,0,11,Ahmedabad,CESC,487,7.9,3847.3
+23,22,3,11,1,0,1,Hyderabad,Torrent Power Ltd.,503,8.4,4225.2
+10,20,3,11,1,0,4,Ratnagiri,NTPC Pvt. Ltd.,478,7.4,3537.2
+18,22,0,6,1,0,7,Ratnagiri,Kalpataru Power,328,7.4,2427.2
+20,23,2,22,1,0,11,Dahej,Torrent Power Ltd.,528,7.6,4012.8
+19,23,2,21,1,0,12,Gurgaon,Kalpataru Power,660,8.3,5478
+12,23,0,15,1,0,3,Chennai,NHPC,475,8.8,4180
+14,22,0,11,1,0,8,Hyderabad,Power Grid Corp,490,8.4,4116
+15,22,0,18,1,0,10,Hyderabad,Power Grid Corp,400,8.4,3360
+17,23,1,21,12,0,3,Gurgaon,Jaiprakash Power,722,8.3,5992.6
+11,23,0,22,1,0,4,Noida,Bonfiglioli Transmission Pvt. Ltd.,440,8.2,3608
+10,22,2,16,1,0,3,Navi Mumbai,Indowind Energy,613,9.3,5700.9
+17,23,0,17,1,0,5,Vadodara,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",493,7.8,3845.4
+19,22,2,9,1,0,3,New Delhi,Unitech Power Transmission Ltd.,666,8.5,5661
+13,23,2,12,1,0,8,Gurgaon,KEC International,525,8.3,4357.5
+10,21,0,5,1,0,5,Ratnagiri,Indowind Energy,280,7.4,2072
+15,22,2,6,1,0,8,Navi Mumbai,Orient Green,543,9.3,5049.9
+22,22,0,21,1,0,12,Ahmedabad,Bonfiglioli Transmission Pvt. Ltd.,704,7.9,5561.6
+11,23,2,3,1,0,10,Vadodara,Tata Power Company Ltd.,513,7.8,4001.4
+5,20,2,19,7,0,12,Ahmedabad,TransRail Lighting,658,7.9,5198.2
+13,22,3,10,1,0,8,Nagpur,Indowind Energy,552,8.9,4912.8
+6,21,2,3,7,0,5,Ahmedabad,Adani Power Ltd.,398,7.9,3144.2
+22,22,1,16,1,0,6,Chennai,CESC,532,8.8,4681.6
+18,22,2,6,12,0,4,Nagpur,Sterlite Power Transmission Ltd,557,8.9,4957.3
+9,19,3,17,1,0,3,Dahej,Jyoti Structure,476,7.6,3617.6
+8,20,3,16,1,0,12,Faridabad,Torrent Power Ltd.,634,8.1,5135.4
+22,23,3,19,1,0,5,Ahmedabad,Orient Green,733,7.9,5790.7
+18,22,1,21,1,0,3,Gurgaon,Bonfiglioli Transmission Pvt. Ltd.,552,8.3,4581.6
+22,22,1,10,12,0,5,Noida,SJVN Ltd.,697,8.2,5715.4
+5,18,2,12,1,0,4,Dahej,Reliance Energy,384,7.6,2918.4
+16,23,2,15,1,0,12,Hyderabad,SJVN Ltd.,684,8.4,5745.6
+13,23,0,16,1,0,12,Chennai,Neueon Towers / Sujana Towers Ltd.,567,8.8,4989.6
+20,23,3,4,12,0,9,Ahmedabad,KEC International,585,7.9,4621.5
+6,17,2,13,7,0,4,Dahej,Kalpataru Power,539,7.6,4096.4
+12,22,0,16,1,0,7,Navi Mumbai,KEC International,563,9.3,5235.9
+23,22,1,12,1,0,12,Dahej,SJVN Ltd.,582,7.6,4423.2
+14,23,1,17,12,0,8,New Delhi,Tata Power Company Ltd.,553,8.5,4700.5
+20,22,2,4,1,0,8,Faridabad,Indowind Energy,508,8.1,4114.8
+5,20,3,11,1,0,10,Faridabad,Bonfiglioli Transmission Pvt. Ltd.,547,8.1,4430.7
+9,19,2,21,1,0,4,Pune,Orient Green,452,9.1,4113.2
+6,23,2,18,1,0,11,Noida,Jyoti Structure,534,8.2,4378.8
+19,22,0,22,1,0,9,Gurgaon,Kalpataru Power,480,8.3,3984
+7,23,0,16,1,0,1,Pune,NTPC Pvt. Ltd.,590,9.1,5369
+18,23,1,10,1,0,10,Pune,Orient Green,495,9.1,4504.5
+9,23,0,11,1,0,5,Ahmedabad,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",557,7.9,4400.3
+15,22,2,12,1,0,6,Kolkata,Sunil Hitech Eng,483,8.7,4202.1
+23,22,3,14,1,0,4,Navi Mumbai,Reliance Energy,697,9.3,6482.1
+10,22,3,9,1,0,12,Nagpur,Kalpataru Power,486,8.9,4325.4
+10,17,0,18,7,0,11,Hyderabad,Jaiprakash Power,561,8.4,4712.4
+23,22,3,9,1,0,12,New Delhi,CESC,672,8.5,5712
+10,23,2,9,1,0,4,Ahmedabad,L&T Transmission & Distribution,501,7.9,3957.9
+6,20,3,20,1,0,8,Faridabad,Indowind Energy,521,8.1,4220.1
+10,18,0,5,1,0,11,Ahmedabad,Bonfiglioli Transmission Pvt. Ltd.,227,7.9,1793.3
+9,21,1,9,1,0,6,Navi Mumbai,KEC International,474,9.3,4408.2
+9,17,1,15,1,0,6,New Delhi,Ringfeder Power Transmission India Pvt. Ltd.,319,8.5,2711.5
+17,23,0,8,1,0,3,Dahej,Unitech Power Transmission Ltd.,531,7.6,4035.6
+13,23,2,17,1,0,4,Noida,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",532,8.2,4362.4
+8,20,3,22,1,0,1,Dahej,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,715,7.6,5434
+17,23,1,14,1,0,1,Noida,Tata Power Company Ltd.,567,8.2,4649.4
+21,23,0,20,1,0,2,Chennai,Adani Power Ltd.,487,8.8,4285.6
+7,18,2,21,1,0,11,Nagpur,Adani Power Ltd.,350,8.9,3115
+17,22,2,7,1,0,2,Faridabad,NHPC,439,8.1,3555.9
+23,22,3,14,1,0,11,Chennai,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,567,8.8,4989.6
+12,23,2,19,12,0,4,Hyderabad,GE T&D India Limited,549,8.4,4611.6
+17,22,2,7,1,0,7,Kolkata,Bonfiglioli Transmission Pvt. Ltd.,525,8.7,4567.5
+9,20,1,18,1,0,3,Ratnagiri,SJVN Ltd.,452,7.4,3344.8
+20,23,0,6,1,0,9,Nagpur,GE T&D India Limited,564,8.9,5019.6
+18,23,2,12,12,0,3,Dahej,TransRail Lighting,532,7.6,4043.2
+9,18,3,13,1,0,3,Nagpur,Sunil Hitech Eng,341,8.9,3034.9
+5,20,3,7,1,0,3,Nagpur,Ringfeder Power Transmission India Pvt. Ltd.,294,8.9,2616.6
+9,17,0,16,1,0,6,Shimla,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),398,7.7,3064.6
+10,22,1,14,7,0,4,Nagpur,Ringfeder Power Transmission India Pvt. Ltd.,589,8.9,5242.1
+16,22,2,7,1,0,9,Hyderabad,Sterlite Power Transmission Ltd,482,8.4,4048.8
+14,23,0,17,1,0,5,Navi Mumbai,Jaiprakash Power,580,9.3,5394
+18,22,2,22,1,0,7,Nagpur,NTPC Pvt. Ltd.,715,8.9,6363.5
+12,23,0,7,1,0,6,Hyderabad,Adani Power Ltd.,298,8.4,2503.2
+11,22,3,20,1,0,9,Gurgaon,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),541,8.3,4490.3
+17,23,3,17,1,0,10,Nagpur,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",648,8.9,5767.2
+9,22,0,8,1,0,9,Ahmedabad,L&T Transmission & Distribution,493,7.9,3894.7
+19,23,0,19,1,0,4,Shimla,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",614,7.7,4727.8
+14,23,0,15,1,0,10,Nagpur,KEC International,417,8.9,3711.3
+7,20,1,5,1,0,8,Noida,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,356,8.2,2919.2
+14,22,1,5,1,0,10,Chennai,Neueon Towers / Sujana Towers Ltd.,451,8.8,3968.8
+22,22,3,22,1,0,7,Nagpur,Torrent Power Ltd.,762,8.9,6781.8
+7,22,2,10,1,0,11,Ahmedabad,KEC International,361,7.9,2851.9
+18,22,0,17,1,0,2,Faridabad,Kalpataru Power,411,8.1,3329.1
+22,23,1,14,1,0,4,Kolkata,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),631,8.7,5489.7
+9,17,2,5,1,0,12,Gurgaon,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,389,8.3,3228.7
+8,19,3,22,1,0,11,Kolkata,Reliance Power,607,8.7,5280.9
+21,22,2,12,1,0,1,Nagpur,Bonfiglioli Transmission Pvt. Ltd.,700,8.9,6230
+9,18,2,10,7,0,1,Hyderabad,Orient Green,444,8.4,3729.6
+7,23,2,21,7,0,8,Kolkata,Torrent Power Ltd.,681,8.7,5924.7
+9,23,0,9,1,0,9,Hyderabad,Jyoti Structure,525,8.4,4410
+12,23,0,8,1,0,1,Ratnagiri,Sunil Hitech Eng,517,7.4,3825.8
+8,17,0,4,1,0,9,Kolkata,Reliance Energy,306,8.7,2662.2
+21,23,2,14,12,0,10,Faridabad,CESC,838,8.1,6787.8
+5,17,2,7,7,0,9,Vadodara,Unitech Power Transmission Ltd.,456,7.8,3556.8
+22,23,2,6,1,0,6,Noida,Adani Power Ltd.,448,8.2,3673.6
+5,23,1,10,1,0,3,Hyderabad,Ringfeder Power Transmission India Pvt. Ltd.,389,8.4,3267.6
+18,23,1,18,1,0,9,Hyderabad,Neueon Towers / Sujana Towers Ltd.,495,8.4,4158
+21,23,1,11,1,0,2,Pune,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),619,9.1,5632.9
+11,23,1,20,1,0,6,Dahej,Orient Green,600,7.6,4560
+15,23,1,15,1,0,2,Kolkata,Unitech Power Transmission Ltd.,589,8.7,5124.3
+18,23,3,17,12,0,6,Gurgaon,Unitech Power Transmission Ltd.,812,8.3,6739.6
+20,23,2,18,1,0,11,Nagpur,L&T Transmission & Distribution,544,8.9,4841.6
+5,21,0,20,1,0,12,Vadodara,Guj Ind Power,464,7.8,3619.2
+21,23,2,16,1,0,3,Kolkata,Reliance Power,497,8.7,4323.9
+16,22,0,4,1,0,8,Faridabad,Ringfeder Power Transmission India Pvt. Ltd.,388,8.1,3142.8
+18,22,3,12,1,0,2,New Delhi,Jaiprakash Power,431,8.5,3663.5
+6,20,2,19,7,0,9,Noida,Bonfiglioli Transmission Pvt. Ltd.,587,8.2,4813.4
+23,23,2,4,12,0,9,Noida,Reliance Energy,639,8.2,5239.8
+18,23,0,11,1,0,9,Noida,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,611,8.2,5010.2
+22,22,3,18,12,0,7,Vadodara,Jyoti Structure,789,7.8,6154.2
+15,23,1,20,12,0,2,Vadodara,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),493,7.8,3845.4
+13,23,2,10,1,0,8,Ahmedabad,Jaiprakash Power,508,7.9,4013.2
+18,22,1,16,1,0,2,Chennai,NHPC,524,8.8,4611.2
+16,23,3,20,1,0,11,Nagpur,Torrent Power Ltd.,533,8.9,4743.7
+13,22,2,13,1,0,5,Navi Mumbai,SJVN Ltd.,451,9.3,4194.3
+22,23,0,14,12,0,3,Vadodara,Tata Power Company Ltd.,579,7.8,4516.2
+8,19,3,19,1,0,1,Gurgaon,Jaiprakash Power,431,8.3,3577.3
+11,23,3,4,1,0,11,Mumbai,Jaiprakash Power,443,9.2,4075.6
+7,23,2,15,1,0,4,New Delhi,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",593,8.5,5040.5
+20,23,3,13,12,0,8,Faridabad,KEC International,734,8.1,5945.4
+16,23,2,16,1,0,6,New Delhi,KEC International,685,8.5,5822.5
+9,22,2,16,7,0,9,Nagpur,Power Grid Corp,493,8.9,4387.7
+17,23,2,18,1,0,4,Vadodara,KEC International,703,7.8,5483.4
+20,23,2,6,1,0,1,Noida,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",650,8.2,5330
+17,22,3,8,12,0,2,Pune,Optibelt Power Transmission India Private Limited,641,9.1,5833.1
+22,22,2,18,1,0,11,Faridabad,JSW Energy Ltd.,735,8.1,5953.5
+23,22,2,14,1,0,4,Nagpur,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,470,8.9,4183
+21,23,3,12,1,0,11,Ratnagiri,Power Grid Corp,511,7.4,3781.4
+11,23,0,15,1,0,2,Ratnagiri,NLC India,352,7.4,2604.8
+21,22,3,18,1,0,9,Navi Mumbai,Jaiprakash Power,512,9.3,4761.6
+18,22,3,18,1,0,8,Ratnagiri,Sunil Hitech Eng,677,7.4,5009.8
+7,18,3,18,7,0,1,New Delhi,Jaiprakash Power,663,8.5,5635.5
+14,22,3,22,1,0,3,Vadodara,Neueon Towers / Sujana Towers Ltd.,733,7.8,5717.4
+14,23,1,16,1,0,3,Chennai,Jyoti Structure,599,8.8,5271.2
+5,17,0,10,1,0,12,Nagpur,Orient Green,302,8.9,2687.8
+20,22,0,15,1,0,11,Mumbai,NHPC,441,9.2,4057.2
+14,23,2,5,1,0,12,Kolkata,SJVN Ltd.,367,8.7,3192.9
+22,23,3,3,12,0,10,Ratnagiri,NTPC Pvt. Ltd.,739,7.4,5468.6
+20,23,1,6,1,0,1,New Delhi,GE T&D India Limited,422,8.5,3587
+6,23,2,18,1,0,2,New Delhi,Ringfeder Power Transmission India Pvt. Ltd.,365,8.5,3102.5
+10,20,0,20,1,0,7,Navi Mumbai,Torrent Power Ltd.,617,9.3,5738.1
+13,22,3,8,1,0,11,New Delhi,CESC,569,8.5,4836.5
+6,18,3,12,7,0,7,Vadodara,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",452,7.8,3525.6
+16,23,2,7,1,0,3,New Delhi,Guj Ind Power,373,8.5,3170.5
+13,22,0,10,12,0,12,Shimla,GE T&D India Limited,547,7.7,4211.9
+8,20,3,5,1,0,9,Gurgaon,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",487,8.3,4042.1
+8,21,0,17,7,0,8,Chennai,Jyoti Structure,382,8.8,3361.6
+13,22,2,21,1,0,4,Hyderabad,TransRail Lighting,546,8.4,4586.4
+14,22,3,18,12,0,12,Hyderabad,Neueon Towers / Sujana Towers Ltd.,712,8.4,5980.8
+16,22,0,21,12,0,10,Kolkata,Torrent Power Ltd.,589,8.7,5124.3
+12,22,1,4,1,0,5,Dahej,JSW Energy Ltd.,308,7.6,2340.8
+5,20,3,13,1,0,3,Dahej,Guj Ind Power,488,7.6,3708.8
+9,22,2,3,1,0,4,Kolkata,Indowind Energy,334,8.7,2905.8
+11,23,1,6,1,0,3,Mumbai,Tata Power Company Ltd.,572,9.2,5262.4
+5,23,1,19,1,0,12,Hyderabad,Guj Ind Power,522,8.4,4384.8
+7,20,2,20,1,0,5,Vadodara,Sunil Hitech Eng,456,7.8,3556.8
+22,23,2,14,1,0,6,Shimla,Kalpataru Power,709,7.7,5459.3
+22,23,2,20,1,0,11,Pune,CESC,677,9.1,6160.7
+12,22,1,4,1,0,7,Chennai,L&T Transmission & Distribution,518,8.8,4558.4
+22,23,1,13,1,0,1,Navi Mumbai,NLC India,487,9.3,4529.1
+11,23,2,19,12,0,3,Pune,Ringfeder Power Transmission India Pvt. Ltd.,819,9.1,7452.9
+14,23,1,7,1,0,1,Dahej,Neueon Towers / Sujana Towers Ltd.,545,7.6,4142
+22,23,1,13,1,0,1,Hyderabad,GE T&D India Limited,691,8.4,5804.4
+7,21,1,10,1,0,12,Faridabad,KEC International,477,8.1,3863.7
+16,22,0,14,12,0,7,Nagpur,Ringfeder Power Transmission India Pvt. Ltd.,603,8.9,5366.7
+23,23,3,16,1,0,12,Gurgaon,L&T Transmission & Distribution,589,8.3,4888.7
+17,22,1,3,12,0,6,Hyderabad,L&T Transmission & Distribution,470,8.4,3948
+14,23,3,5,1,0,9,Vadodara,Jyoti Structure,563,7.8,4391.4
+7,17,3,4,1,0,1,Chennai,NLC India,341,8.8,3000.8
+10,20,3,21,7,0,4,Kolkata,Bonfiglioli Transmission Pvt. Ltd.,634,8.7,5515.8
+7,18,1,15,1,0,5,Navi Mumbai,Guj Ind Power,499,9.3,4640.7
+10,22,3,8,1,0,4,Chennai,JSW Energy Ltd.,352,8.8,3097.6
+23,23,3,14,1,0,10,Faridabad,NHPC,686,8.1,5556.6
+6,20,1,15,1,0,12,Hyderabad,Optibelt Power Transmission India Private Limited,306,8.4,2570.4
+22,23,2,3,1,0,12,Shimla,JSW Energy Ltd.,618,7.7,4758.6
+22,23,2,20,1,0,10,Noida,Neueon Towers / Sujana Towers Ltd.,673,8.2,5518.6
+10,18,0,17,7,0,7,Chennai,Orient Green,397,8.8,3493.6
+15,23,2,21,1,0,2,Noida,Guj Ind Power,591,8.2,4846.2
+8,22,1,17,1,0,2,Ahmedabad,Tata Power Company Ltd.,371,7.9,2930.9
+17,22,3,3,1,0,1,Kolkata,Sunil Hitech Eng,455,8.7,3958.5
+13,22,1,13,1,0,11,Faridabad,Sunil Hitech Eng,477,8.1,3863.7
+6,21,3,16,1,0,5,Ahmedabad,NLC India,653,7.9,5158.7
+5,19,2,18,7,0,2,Noida,Adani Power Ltd.,505,8.2,4141
+16,23,2,9,1,0,12,Kolkata,Neueon Towers / Sujana Towers Ltd.,640,8.7,5568
+19,23,2,7,12,0,5,Nagpur,L&T Transmission & Distribution,674,8.9,5998.6
+5,22,2,15,1,0,11,Hyderabad,L&T Transmission & Distribution,481,8.4,4040.4
+16,22,0,3,1,0,12,Shimla,GE T&D India Limited,363,7.7,2795.1
+9,19,1,4,7,0,4,Shimla,Neueon Towers / Sujana Towers Ltd.,369,7.7,2841.3
+10,22,0,20,1,0,6,Pune,Optibelt Power Transmission India Private Limited,410,9.1,3731
+5,17,0,21,7,0,12,Faridabad,Orient Green,503,8.1,4074.3
+14,22,1,10,12,0,6,Shimla,Jyoti Structure,693,7.7,5336.1
+10,18,0,7,1,0,8,Pune,Jyoti Structure,274,9.1,2493.4
+10,23,0,5,1,0,2,Navi Mumbai,JSW Energy Ltd.,213,9.3,1980.9
+10,17,1,6,1,0,1,Faridabad,Bonfiglioli Transmission Pvt. Ltd.,404,8.1,3272.4
+10,23,1,11,1,0,3,Noida,Optibelt Power Transmission India Private Limited,532,8.2,4362.4
+15,23,0,4,1,0,10,Chennai,Adani Power Ltd.,382,8.8,3361.6
+22,22,2,18,1,0,5,Mumbai,Unitech Power Transmission Ltd.,726,9.2,6679.2
+22,23,2,13,1,0,12,Kolkata,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),727,8.7,6324.9
+22,23,2,13,12,0,5,Navi Mumbai,Neueon Towers / Sujana Towers Ltd.,788,9.3,7328.4
+23,22,0,6,12,0,4,Kolkata,NHPC,589,8.7,5124.3
+6,22,3,8,1,0,9,Ahmedabad,Sunil Hitech Eng,457,7.9,3610.3
+16,22,3,12,1,0,4,Noida,Reliance Energy,610,8.2,5002
+13,23,1,17,1,0,6,Navi Mumbai,Tata Power Company Ltd.,412,9.3,3831.6
+23,23,3,18,1,0,2,Navi Mumbai,NHPC,608,9.3,5654.4
+12,22,2,11,1,0,11,Shimla,Sunil Hitech Eng,465,7.7,3580.5
+9,20,2,5,1,0,5,Kolkata,Optibelt Power Transmission India Private Limited,344,8.7,2992.8
+15,22,1,9,1,0,3,New Delhi,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),415,8.5,3527.5
+5,22,3,13,1,0,5,Pune,Torrent Power Ltd.,546,9.1,4968.6
+15,22,2,7,1,0,6,New Delhi,L&T Transmission & Distribution,477,8.5,4054.5
+19,23,0,15,12,0,2,Vadodara,NTPC Pvt. Ltd.,642,7.8,5007.6
+16,23,2,21,1,0,8,Navi Mumbai,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),517,9.3,4808.1
+19,22,2,3,1,0,12,Noida,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),489,8.2,4009.8
+16,23,1,19,1,0,2,New Delhi,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),635,8.5,5397.5
+22,23,2,8,1,0,11,Ahmedabad,KEC International,517,7.9,4084.3
+17,22,0,20,1,0,5,New Delhi,Torrent Power Ltd.,489,8.5,4156.5
+16,22,2,11,1,0,3,Mumbai,SJVN Ltd.,625,9.2,5750
+13,22,0,13,12,0,12,Kolkata,Reliance Power,505,8.7,4393.5
+10,17,1,20,7,0,9,Shimla,Sterlite Power Transmission Ltd,404,7.7,3110.8
+8,22,1,8,1,0,12,Dahej,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),344,7.6,2614.4
+20,22,1,14,1,0,4,Ratnagiri,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",645,7.4,4773
+12,23,0,17,1,0,2,Noida,SJVN Ltd.,419,8.2,3435.8
+9,23,3,12,1,0,11,Chennai,Adani Power Ltd.,536,8.8,4716.8
+19,23,0,20,12,0,9,Dahej,Neueon Towers / Sujana Towers Ltd.,606,7.6,4605.6
+9,22,2,16,1,0,8,Shimla,Reliance Energy,586,7.7,4512.2
+9,21,0,9,7,0,5,Faridabad,JSW Energy Ltd.,498,8.1,4033.8
+21,22,0,8,12,0,8,Vadodara,Jaiprakash Power,596,7.8,4648.8
+20,22,1,19,1,0,8,Faridabad,Optibelt Power Transmission India Private Limited,668,8.1,5410.8
+20,23,2,20,12,0,3,Chennai,TransRail Lighting,884,8.8,7779.2
+14,22,0,5,1,0,3,Vadodara,CESC,310,7.8,2418
+16,22,1,21,12,0,7,Nagpur,Kalpataru Power,816,8.9,7262.4
+11,23,2,15,1,0,10,Kolkata,Adani Power Ltd.,668,8.7,5811.6
+23,23,2,4,12,0,3,Ahmedabad,Torrent Power Ltd.,677,7.9,5348.3
+9,17,1,18,1,0,12,Noida,CESC,518,8.2,4247.6
+8,21,3,11,1,0,4,Navi Mumbai,Unitech Power Transmission Ltd.,391,9.3,3636.3
+23,22,1,11,12,0,2,Faridabad,Reliance Power,502,8.1,4066.2
+8,20,2,13,1,0,11,Ahmedabad,NHPC,364,7.9,2875.6
+9,19,0,9,1,0,8,Kolkata,Jyoti Structure,486,8.7,4228.2
+16,22,3,10,1,0,9,New Delhi,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",580,8.5,4930
+21,22,2,19,1,0,6,New Delhi,Kalpataru Power,702,8.5,5967
+23,23,3,9,1,0,8,Hyderabad,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,537,8.4,4510.8
+16,23,2,5,1,0,10,Nagpur,NHPC,386,8.9,3435.4
+10,23,2,3,1,0,7,Vadodara,Reliance Power,474,7.8,3697.2
+11,22,0,12,1,0,11,New Delhi,Orient Green,479,8.5,4071.5
+20,23,3,4,1,0,11,Navi Mumbai,TransRail Lighting,523,9.3,4863.9
+19,23,0,6,1,0,9,Pune,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",483,9.1,4395.3
+14,22,0,4,1,0,4,Navi Mumbai,Optibelt Power Transmission India Private Limited,273,9.3,2538.9
+7,19,0,21,1,0,2,Pune,CESC,398,9.1,3621.8
+7,17,1,13,1,0,7,Mumbai,Reliance Energy,286,9.2,2631.2
+20,23,2,11,12,0,10,Noida,Indowind Energy,710,8.2,5822
+20,22,2,18,1,0,8,Mumbai,Torrent Power Ltd.,602,9.2,5538.4
+13,23,0,6,12,0,1,Nagpur,NLC India,612,8.9,5446.8
+9,18,1,14,1,0,4,Faridabad,JSW Energy Ltd.,447,8.1,3620.7
+20,22,1,5,12,0,5,Navi Mumbai,L&T Transmission & Distribution,560,9.3,5208
+21,23,0,22,1,0,12,Shimla,Reliance Power,534,7.7,4111.8
+13,23,2,13,1,0,11,Kolkata,CESC,553,8.7,4811.1
+16,23,1,12,1,0,9,Navi Mumbai,CESC,466,9.3,4333.8
+19,22,2,6,1,0,11,Hyderabad,Tata Power Company Ltd.,496,8.4,4166.4
+10,23,3,14,1,0,5,Nagpur,Reliance Power,494,8.9,4396.6
+18,23,3,16,1,0,7,New Delhi,GE T&D India Limited,714,8.5,6069
+5,18,3,3,1,0,4,Shimla,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,309,7.7,2379.3
+8,19,1,10,1,0,12,Mumbai,Indowind Energy,445,9.2,4094
+20,22,1,22,12,0,11,Kolkata,Bonfiglioli Transmission Pvt. Ltd.,690,8.7,6003
+8,17,3,9,1,0,5,Vadodara,Indowind Energy,350,7.8,2730
+11,22,3,6,12,0,1,Navi Mumbai,NTPC Pvt. Ltd.,561,9.3,5217.3
+18,23,0,12,1,0,9,Navi Mumbai,Power Grid Corp,480,9.3,4464
+11,23,2,21,1,0,1,Hyderabad,GE T&D India Limited,669,8.4,5619.6
+6,22,0,11,1,0,8,Vadodara,Neueon Towers / Sujana Towers Ltd.,434,7.8,3385.2
+20,23,2,11,12,0,9,Chennai,Orient Green,721,8.8,6344.8
+19,23,2,22,1,0,1,New Delhi,CESC,577,8.5,4904.5
+19,22,2,22,12,0,12,Shimla,Torrent Power Ltd.,732,7.7,5636.4
+22,22,3,14,1,0,3,Noida,Ringfeder Power Transmission India Pvt. Ltd.,666,8.2,5461.2
+15,22,1,10,12,0,4,Ahmedabad,Ringfeder Power Transmission India Pvt. Ltd.,562,7.9,4439.8
+18,22,1,18,1,0,5,Vadodara,Neueon Towers / Sujana Towers Ltd.,609,7.8,4750.2
+11,22,3,9,12,0,9,Gurgaon,Jyoti Structure,676,8.3,5610.8
+6,20,0,9,1,0,5,Gurgaon,KEC International,311,8.3,2581.3
+21,23,3,8,1,0,10,Ahmedabad,Tata Power Company Ltd.,467,7.9,3689.3
+7,23,2,9,1,0,6,Faridabad,Power Grid Corp,481,8.1,3896.1
+11,22,3,3,1,0,12,Chennai,TransRail Lighting,409,8.8,3599.2
+17,23,2,14,12,0,1,Ratnagiri,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),587,7.4,4343.8
+20,23,2,6,1,0,3,Gurgaon,CESC,451,8.3,3743.3
+9,20,2,9,1,0,4,Chennai,Reliance Power,281,8.8,2472.8
+8,21,0,9,1,0,12,Shimla,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",317,7.7,2440.9
+17,23,0,22,1,0,10,Mumbai,Guj Ind Power,472,9.2,4342.4
+9,18,3,16,1,0,5,Mumbai,L&T Transmission & Distribution,551,9.2,5069.2
+23,23,3,7,1,0,11,Shimla,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,500,7.7,3850
+15,22,0,18,1,0,12,New Delhi,NLC India,439,8.5,3731.5
+12,23,3,19,1,0,5,Vadodara,TransRail Lighting,699,7.8,5452.2
+21,22,3,12,1,0,5,Hyderabad,Reliance Power,623,8.4,5233.2
+9,23,1,22,1,0,9,Chennai,Sunil Hitech Eng,490,8.8,4312
+8,21,0,13,1,0,9,Ratnagiri,Tata Power Company Ltd.,495,7.4,3663
+5,23,0,17,1,0,5,Gurgaon,Orient Green,599,8.3,4971.7
+9,22,0,21,1,0,3,Kolkata,Ringfeder Power Transmission India Pvt. Ltd.,418,8.7,3636.6
+20,22,3,6,1,0,9,Mumbai,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,581,9.2,5345.2
+10,19,0,12,1,0,9,Kolkata,Sterlite Power Transmission Ltd,507,8.7,4410.9
+12,23,2,7,1,0,7,Chennai,Jaiprakash Power,362,8.8,3185.6
+23,22,3,3,12,0,9,Kolkata,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,726,8.7,6316.2
+8,20,2,15,1,0,7,Noida,Jyoti Structure,427,8.2,3501.4
+14,23,2,10,1,0,8,Chennai,Orient Green,432,8.8,3801.6
+14,22,1,13,1,0,8,Kolkata,NLC India,628,8.7,5463.6
+7,22,3,7,1,0,11,Shimla,Sunil Hitech Eng,313,7.7,2410.1
+9,23,2,7,1,0,4,Noida,NLC India,412,8.2,3378.4
+13,23,1,17,12,0,3,Ahmedabad,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),677,7.9,5348.3
+12,22,3,15,12,0,10,Nagpur,Indowind Energy,747,8.9,6648.3
+21,23,2,19,1,0,5,Vadodara,Sunil Hitech Eng,757,7.8,5904.6
+23,22,0,10,1,0,8,Shimla,Indowind Energy,466,7.7,3588.2
+12,22,1,15,1,0,6,Chennai,TransRail Lighting,517,8.8,4549.6
+14,22,2,12,1,0,11,Dahej,Guj Ind Power,593,7.6,4506.8
+5,23,2,20,1,0,5,Vadodara,Sunil Hitech Eng,575,7.8,4485
+18,23,0,7,1,0,9,Noida,NHPC,558,8.2,4575.6
+9,18,1,22,1,0,10,Noida,Jyoti Structure,572,8.2,4690.4
+20,23,3,18,1,0,11,Pune,Reliance Power,634,9.1,5769.4
+7,19,0,15,1,0,4,Ahmedabad,Guj Ind Power,442,7.9,3491.8
+11,22,2,7,1,0,5,Faridabad,Kalpataru Power,492,8.1,3985.2
+5,17,0,17,1,0,1,Pune,Sterlite Power Transmission Ltd,458,9.1,4167.8
+12,23,0,11,12,0,9,Chennai,Sterlite Power Transmission Ltd,533,8.8,4690.4
+9,23,1,17,1,0,4,Mumbai,Jaiprakash Power,640,9.2,5888
+19,23,1,17,1,0,12,Ahmedabad,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",560,7.9,4424
+10,22,2,21,7,0,3,Ahmedabad,JSW Energy Ltd.,734,7.9,5798.6
+19,22,3,7,1,0,3,Shimla,NTPC Pvt. Ltd.,426,7.7,3280.2
+9,20,1,22,1,0,3,Nagpur,Jaiprakash Power,656,8.9,5838.4
+13,23,0,3,1,0,2,Mumbai,Sunil Hitech Eng,246,9.2,2263.2
+21,23,2,8,1,0,11,Nagpur,Reliance Energy,521,8.9,4636.9
+20,23,1,4,1,0,11,Mumbai,NHPC,317,9.2,2916.4
+20,22,0,22,1,0,12,Noida,Power Grid Corp,473,8.2,3878.6
+15,23,1,14,1,0,1,Chennai,Neueon Towers / Sujana Towers Ltd.,672,8.8,5913.6
+18,22,1,19,1,0,3,Gurgaon,Optibelt Power Transmission India Private Limited,546,8.3,4531.8
+9,23,0,10,1,0,8,Hyderabad,NLC India,490,8.4,4116
+23,22,1,4,1,0,7,Ahmedabad,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",461,7.9,3641.9
+19,22,2,13,1,0,10,Dahej,TransRail Lighting,506,7.6,3845.6
+17,23,2,6,1,0,6,Navi Mumbai,Adani Power Ltd.,490,9.3,4557
+15,23,3,10,1,0,12,Gurgaon,Jyoti Structure,576,8.3,4780.8
+15,22,1,3,12,0,5,Vadodara,Sunil Hitech Eng,501,7.8,3907.8
+5,23,3,14,7,0,8,Nagpur,Jyoti Structure,486,8.9,4325.4
+11,23,0,8,1,0,5,Vadodara,Guj Ind Power,444,7.8,3463.2
+20,22,3,5,1,0,12,Ratnagiri,Reliance Energy,612,7.4,4528.8
+11,23,1,22,1,0,9,Pune,Optibelt Power Transmission India Private Limited,636,9.1,5787.6
+19,22,3,8,1,0,6,Pune,Indowind Energy,428,9.1,3894.8
+8,18,3,14,1,0,11,Navi Mumbai,Reliance Power,400,9.3,3720
+22,23,3,14,1,0,4,Hyderabad,Orient Green,566,8.4,4754.4
+6,19,2,8,7,0,1,Kolkata,Sterlite Power Transmission Ltd,349,8.7,3036.3
+12,22,3,12,12,0,7,Kolkata,Kalpataru Power,587,8.7,5106.9
+14,23,0,15,1,0,3,Vadodara,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,435,7.8,3393
+9,19,1,21,1,0,5,New Delhi,SJVN Ltd.,490,8.5,4165
+10,20,2,3,1,0,6,Ahmedabad,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",362,7.9,2859.8
+10,19,2,5,1,0,1,Ahmedabad,L&T Transmission & Distribution,366,7.9,2891.4
+8,23,0,22,1,0,9,Kolkata,NHPC,405,8.7,3523.5
+5,22,2,11,1,0,2,Nagpur,SJVN Ltd.,525,8.9,4672.5
+8,19,1,12,1,0,8,New Delhi,Power Grid Corp,365,8.5,3102.5
+9,22,1,20,1,0,12,Navi Mumbai,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),649,9.3,6035.7
+9,18,3,3,7,0,7,Mumbai,GE T&D India Limited,353,9.2,3247.6
+10,17,2,4,1,0,8,Pune,SJVN Ltd.,225,9.1,2047.5
+7,23,3,7,1,0,3,Ahmedabad,Adani Power Ltd.,564,7.9,4455.6
+21,22,0,22,1,0,11,Mumbai,Optibelt Power Transmission India Private Limited,600,9.2,5520
+19,22,3,13,1,0,11,Vadodara,Ringfeder Power Transmission India Pvt. Ltd.,706,7.8,5506.8
+22,23,3,15,1,0,4,Pune,Ringfeder Power Transmission India Pvt. Ltd.,752,9.1,6843.2
+13,22,0,19,1,0,6,Navi Mumbai,Orient Green,588,9.3,5468.4
+8,18,1,4,1,0,1,New Delhi,Jyoti Structure,413,8.5,3510.5
+21,23,3,4,1,0,8,Shimla,Indowind Energy,436,7.7,3357.2
+6,21,0,3,7,0,8,Ahmedabad,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",298,7.9,2354.2
+23,22,0,18,12,0,12,Shimla,GE T&D India Limited,673,7.7,5182.1
+7,21,2,9,1,0,5,Ratnagiri,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,530,7.4,3922
+17,22,3,3,1,0,10,Shimla,Sunil Hitech Eng,429,7.7,3303.3
+15,23,1,14,12,0,7,Mumbai,Guj Ind Power,594,9.2,5464.8
+17,22,0,16,12,0,4,Dahej,Sunil Hitech Eng,569,7.6,4324.4
+8,20,0,13,1,0,7,Dahej,Guj Ind Power,334,7.6,2538.4
+21,23,3,12,1,0,8,Nagpur,TransRail Lighting,490,8.9,4361
+10,17,0,5,1,0,10,Shimla,Neueon Towers / Sujana Towers Ltd.,175,7.7,1347.5
+19,23,1,6,1,0,3,Gurgaon,CESC,607,8.3,5038.1
+6,22,1,16,1,0,8,New Delhi,Tata Power Company Ltd.,456,8.5,3876
+14,22,2,20,1,0,11,Hyderabad,GE T&D India Limited,657,8.4,5518.8
+21,23,0,6,1,0,7,Vadodara,Bonfiglioli Transmission Pvt. Ltd.,495,7.8,3861
+9,19,3,15,1,0,2,Kolkata,JSW Energy Ltd.,493,8.7,4289.1
+8,19,2,5,7,0,1,Kolkata,SJVN Ltd.,326,8.7,2836.2
+8,19,2,7,7,0,8,Noida,Ringfeder Power Transmission India Pvt. Ltd.,494,8.2,4050.8
+19,23,1,21,1,0,11,Chennai,Guj Ind Power,725,8.8,6380
+6,18,0,12,7,0,4,Kolkata,Optibelt Power Transmission India Private Limited,491,8.7,4271.7
+15,22,3,8,1,0,9,Hyderabad,Optibelt Power Transmission India Private Limited,427,8.4,3586.8
+6,23,1,12,7,0,5,Ahmedabad,NLC India,649,7.9,5127.1
+5,17,3,22,1,0,9,New Delhi,CESC,364,8.5,3094
+18,22,3,14,1,0,3,Ratnagiri,Kalpataru Power,635,7.4,4699
+23,23,2,14,1,0,2,Ratnagiri,Power Grid Corp,596,7.4,4410.4
+20,23,2,20,1,0,7,Faridabad,NTPC Pvt. Ltd.,537,8.1,4349.7
+15,23,1,15,12,0,12,Kolkata,SJVN Ltd.,535,8.7,4654.5
+5,22,1,13,1,0,11,New Delhi,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",314,8.5,2669
+5,23,0,15,1,0,11,Chennai,Sunil Hitech Eng,395,8.8,3476
+17,23,3,3,1,0,1,Chennai,Neueon Towers / Sujana Towers Ltd.,513,8.8,4514.4
+10,18,3,20,1,0,12,Dahej,Sunil Hitech Eng,653,7.6,4962.8
+17,22,1,18,1,0,2,Pune,Jaiprakash Power,463,9.1,4213.3
+10,21,1,13,1,0,3,Vadodara,Neueon Towers / Sujana Towers Ltd.,479,7.8,3736.2
+23,23,2,12,1,0,12,Nagpur,CESC,579,8.9,5153.1
+20,23,1,9,1,0,1,Faridabad,Ringfeder Power Transmission India Pvt. Ltd.,386,8.1,3126.6
+7,20,3,16,1,0,12,Faridabad,Bonfiglioli Transmission Pvt. Ltd.,578,8.1,4681.8
+18,22,0,7,1,0,1,Faridabad,TransRail Lighting,488,8.1,3952.8
+6,19,3,17,1,0,7,Nagpur,Kalpataru Power,604,8.9,5375.6
+9,23,0,3,1,0,8,Faridabad,KEC International,228,8.1,1846.8
+11,23,0,7,1,0,6,Hyderabad,Ringfeder Power Transmission India Pvt. Ltd.,394,8.4,3309.6
+19,22,2,16,1,0,5,Vadodara,Jyoti Structure,541,7.8,4219.8
+18,22,2,18,1,0,3,Pune,Tata Power Company Ltd.,543,9.1,4941.3
+7,17,0,12,1,0,2,Nagpur,Reliance Energy,389,8.9,3462.1
+11,22,1,12,1,0,9,Vadodara,Adani Power Ltd.,338,7.8,2636.4
+11,23,0,20,1,0,12,New Delhi,Neueon Towers / Sujana Towers Ltd.,497,8.5,4224.5
+23,22,0,14,1,0,12,Pune,Guj Ind Power,571,9.1,5196.1
+10,22,2,9,1,0,6,Nagpur,NLC India,455,8.9,4049.5
+23,22,3,20,1,0,7,Nagpur,NHPC,629,8.9,5598.1
+21,22,2,15,1,0,10,Navi Mumbai,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),460,9.3,4278
+15,22,3,14,12,0,1,Ahmedabad,Jaiprakash Power,805,7.9,6359.5
+7,21,3,8,1,0,11,Shimla,Orient Green,541,7.7,4165.7
+17,22,2,5,1,0,7,Ratnagiri,Sunil Hitech Eng,413,7.4,3056.2
+8,21,2,19,1,0,4,Gurgaon,GE T&D India Limited,573,8.3,4755.9
+23,23,0,3,1,0,7,Ahmedabad,TransRail Lighting,552,7.9,4360.8
+10,22,0,17,1,0,11,Ahmedabad,Ringfeder Power Transmission India Pvt. Ltd.,465,7.9,3673.5
+15,23,1,17,1,0,5,Nagpur,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",537,8.9,4779.3
+18,22,3,7,1,0,12,New Delhi,Guj Ind Power,560,8.5,4760
+22,22,3,3,1,0,3,Nagpur,KEC International,392,8.9,3488.8
+16,22,2,3,1,0,10,Navi Mumbai,Neueon Towers / Sujana Towers Ltd.,337,9.3,3134.1
+7,18,1,13,1,0,1,Kolkata,Torrent Power Ltd.,477,8.7,4149.9
+9,19,2,20,1,0,2,Hyderabad,TransRail Lighting,488,8.4,4099.2
+11,22,0,13,1,0,4,Ahmedabad,TransRail Lighting,490,7.9,3871
+18,22,1,5,12,0,4,Chennai,Reliance Energy,626,8.8,5508.8
+15,22,0,7,1,0,9,Ahmedabad,Jyoti Structure,453,7.9,3578.7
+13,22,0,21,12,0,6,Mumbai,Sunil Hitech Eng,503,9.2,4627.6
+15,23,3,15,1,0,12,Dahej,Reliance Power,514,7.6,3906.4
+20,22,2,3,12,0,7,Shimla,Torrent Power Ltd.,480,7.7,3696
+11,22,3,16,12,0,12,Nagpur,TransRail Lighting,638,8.9,5678.2
+5,19,0,13,1,0,12,Dahej,Sterlite Power Transmission Ltd,257,7.6,1953.2
+22,23,3,21,1,0,5,Noida,Sterlite Power Transmission Ltd,676,8.2,5543.2
+13,23,2,8,1,0,10,Kolkata,Neueon Towers / Sujana Towers Ltd.,633,8.7,5507.1
+12,23,0,9,1,0,1,Noida,TransRail Lighting,350,8.2,2870
+22,22,2,18,1,0,3,Shimla,Kalpataru Power,656,7.7,5051.2
+15,23,3,8,12,0,1,Nagpur,Torrent Power Ltd.,554,8.9,4930.6
+23,22,1,11,1,0,10,Gurgaon,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,675,8.3,5602.5
+21,23,3,21,12,0,8,New Delhi,Sunil Hitech Eng,690,8.5,5865
+19,22,3,19,1,0,12,Pune,JSW Energy Ltd.,733,9.1,6670.3
+7,21,0,6,1,0,7,Pune,Adani Power Ltd.,438,9.1,3985.8
+14,23,2,16,1,0,5,Kolkata,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",709,8.7,6168.3
+18,23,3,17,1,0,9,Ratnagiri,Sterlite Power Transmission Ltd,650,7.4,4810
+19,23,0,7,1,0,9,Faridabad,Optibelt Power Transmission India Private Limited,350,8.1,2835
+5,19,0,9,1,0,1,Kolkata,Guj Ind Power,201,8.7,1748.7
+16,22,0,15,1,0,3,Pune,Ringfeder Power Transmission India Pvt. Ltd.,628,9.1,5714.8
+15,23,1,7,1,0,2,Faridabad,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",460,8.1,3726
+11,23,3,21,1,0,10,Pune,Adani Power Ltd.,573,9.1,5214.3
+15,22,0,6,1,0,1,Ahmedabad,NHPC,526,7.9,4155.4
+17,22,1,17,1,0,1,Pune,KEC International,529,9.1,4813.9
+6,22,0,9,1,0,7,Gurgaon,Jaiprakash Power,437,8.3,3627.1
+5,19,1,9,7,0,11,New Delhi,Adani Power Ltd.,516,8.5,4386
+20,23,3,10,1,0,8,Pune,Sterlite Power Transmission Ltd,675,9.1,6142.5
+5,23,1,5,1,0,11,Ratnagiri,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),360,7.4,2664
+20,22,1,17,1,0,7,Shimla,Ringfeder Power Transmission India Pvt. Ltd.,575,7.7,4427.5
+5,22,3,13,1,0,12,Ahmedabad,Indowind Energy,409,7.9,3231.1
+5,18,0,11,1,0,11,Chennai,NTPC Pvt. Ltd.,187,8.8,1645.6
+16,23,2,16,12,0,3,Nagpur,Unitech Power Transmission Ltd.,597,8.9,5313.3
+10,19,0,22,1,0,1,Noida,Jaiprakash Power,383,8.2,3140.6
+12,23,3,9,1,0,9,Kolkata,KEC International,389,8.7,3384.3
+12,22,3,5,1,0,6,Gurgaon,Ringfeder Power Transmission India Pvt. Ltd.,370,8.3,3071
+17,22,3,5,12,0,10,Shimla,Reliance Energy,735,7.7,5659.5
+14,22,3,6,1,0,7,Navi Mumbai,Guj Ind Power,560,9.3,5208
+23,22,3,22,1,0,9,Pune,L&T Transmission & Distribution,811,9.1,7380.1
+22,23,2,15,1,0,8,Mumbai,NHPC,695,9.2,6394
+8,20,3,14,7,0,2,Dahej,Reliance Energy,499,7.6,3792.4
+9,23,3,15,7,0,7,Gurgaon,Unitech Power Transmission Ltd.,529,8.3,4390.7
+19,22,0,7,12,0,5,Dahej,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",636,7.6,4833.6
+23,23,2,18,1,0,4,Hyderabad,Reliance Energy,665,8.4,5586
+19,23,3,16,12,0,7,Hyderabad,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),646,8.4,5426.4
+23,23,0,21,1,0,10,Nagpur,KEC International,537,8.9,4779.3
+16,22,0,4,1,0,6,Shimla,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",470,7.7,3619
+17,22,3,19,1,0,11,Navi Mumbai,Unitech Power Transmission Ltd.,732,9.3,6807.6
+14,23,2,9,12,0,8,Mumbai,NTPC Pvt. Ltd.,750,9.2,6900
+13,23,0,17,1,0,5,Noida,Neueon Towers / Sujana Towers Ltd.,528,8.2,4329.6
+20,23,3,17,1,0,7,Pune,Jyoti Structure,568,9.1,5168.8
+10,20,2,10,1,0,2,Vadodara,NHPC,278,7.8,2168.4
+7,17,2,10,1,0,10,Ratnagiri,Kalpataru Power,407,7.4,3011.8
+20,22,3,9,1,0,7,Ratnagiri,NLC India,584,7.4,4321.6
+5,18,1,11,1,0,4,New Delhi,Bonfiglioli Transmission Pvt. Ltd.,267,8.5,2269.5
+22,23,3,7,1,0,11,Vadodara,NTPC Pvt. Ltd.,578,7.8,4508.4
+15,23,1,5,1,0,11,Shimla,Guj Ind Power,519,7.7,3996.3
+22,22,0,13,1,0,8,Gurgaon,GE T&D India Limited,571,8.3,4739.3
+22,22,2,20,1,0,5,Gurgaon,Adani Power Ltd.,569,8.3,4722.7
+19,23,1,5,1,0,5,Kolkata,Adani Power Ltd.,588,8.7,5115.6
+19,22,2,12,1,0,8,Shimla,Adani Power Ltd.,524,7.7,4034.8
+11,22,1,14,12,0,2,Dahej,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",450,7.6,3420
+16,23,2,20,1,0,5,Faridabad,Kalpataru Power,698,8.1,5653.8
+17,22,1,4,1,0,5,Chennai,Torrent Power Ltd.,392,8.8,3449.6
+22,22,0,8,1,0,9,Pune,Jyoti Structure,494,9.1,4495.4
+18,23,2,4,12,0,5,Pune,Optibelt Power Transmission India Private Limited,692,9.1,6297.2
+18,22,3,5,1,0,5,Nagpur,SJVN Ltd.,574,8.9,5108.6
+11,23,2,9,1,0,2,Hyderabad,Orient Green,397,8.4,3334.8
+16,22,1,22,12,0,8,Ahmedabad,KEC International,749,7.9,5917.1
+15,23,0,9,1,0,4,Shimla,JSW Energy Ltd.,393,7.7,3026.1
+16,22,3,7,1,0,10,Pune,Unitech Power Transmission Ltd.,612,9.1,5569.2
+19,23,1,15,1,0,8,Shimla,Adani Power Ltd.,533,7.7,4104.1
+15,23,0,19,1,0,8,Pune,Tata Power Company Ltd.,551,9.1,5014.1
+17,22,1,7,1,0,7,Shimla,Guj Ind Power,403,7.7,3103.1
+18,22,1,13,1,0,8,Vadodara,Jyoti Structure,601,7.8,4687.8
+22,23,1,5,1,0,10,Faridabad,Kalpataru Power,460,8.1,3726
+8,18,2,12,1,0,9,Nagpur,NLC India,469,8.9,4174.1
+5,18,3,6,1,0,1,Vadodara,Orient Green,511,7.8,3985.8
+21,23,0,13,12,0,1,Gurgaon,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),644,8.3,5345.2
+21,22,1,22,12,0,7,New Delhi,TransRail Lighting,661,8.5,5618.5
+20,23,1,13,1,0,11,Navi Mumbai,Guj Ind Power,544,9.3,5059.2
+13,22,1,14,1,0,11,Kolkata,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",352,8.7,3062.4
+20,23,2,8,1,0,12,Faridabad,Power Grid Corp,632,8.1,5119.2
+6,20,1,3,7,0,9,Nagpur,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,482,8.9,4289.8
+19,23,0,20,1,0,7,Pune,SJVN Ltd.,651,9.1,5924.1
+21,22,1,10,1,0,2,Navi Mumbai,Orient Green,331,9.3,3078.3
+10,23,2,22,1,0,2,Ahmedabad,Tata Power Company Ltd.,601,7.9,4747.9
+10,21,2,22,1,0,10,Vadodara,Torrent Power Ltd.,714,7.8,5569.2
+16,23,0,17,1,0,7,Gurgaon,Torrent Power Ltd.,405,8.3,3361.5
+19,23,1,20,1,0,6,New Delhi,Orient Green,508,8.5,4318
+14,22,3,15,12,0,11,Gurgaon,Unitech Power Transmission Ltd.,541,8.3,4490.3
+6,19,2,12,7,0,1,Chennai,Kalpataru Power,457,8.8,4021.6
+12,22,2,16,1,0,6,Gurgaon,Sunil Hitech Eng,415,8.3,3444.5
+10,18,3,6,1,0,5,Pune,JSW Energy Ltd.,358,9.1,3257.8
+6,17,1,4,1,0,6,Gurgaon,Jaiprakash Power,225,8.3,1867.5
+14,22,3,16,1,0,12,Faridabad,Sunil Hitech Eng,678,8.1,5491.8
+16,23,0,10,1,0,9,Dahej,Orient Green,366,7.6,2781.6
+7,17,2,21,1,0,7,Shimla,Ringfeder Power Transmission India Pvt. Ltd.,396,7.7,3049.2
+13,22,2,4,1,0,8,Dahej,TransRail Lighting,527,7.6,4005.2
+11,23,1,3,1,0,3,Kolkata,Adani Power Ltd.,345,8.7,3001.5
+20,22,2,5,1,0,5,Navi Mumbai,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),414,9.3,3850.2
+14,23,0,17,1,0,7,Vadodara,Adani Power Ltd.,553,7.8,4313.4
+8,20,0,19,1,0,5,Kolkata,Ringfeder Power Transmission India Pvt. Ltd.,501,8.7,4358.7
+21,22,0,21,1,0,11,Nagpur,Ringfeder Power Transmission India Pvt. Ltd.,495,8.9,4405.5
+7,23,0,7,1,0,7,Mumbai,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",414,9.2,3808.8
+9,17,3,5,7,0,3,Hyderabad,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),502,8.4,4216.8
+10,20,1,11,7,0,8,Gurgaon,Orient Green,423,8.3,3510.9
+15,23,2,20,12,0,9,Dahej,Guj Ind Power,656,7.6,4985.6
+6,18,0,5,1,0,12,Ahmedabad,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),292,7.9,2306.8
+11,23,3,14,1,0,3,Gurgaon,Ringfeder Power Transmission India Pvt. Ltd.,588,8.3,4880.4
+23,23,1,18,1,0,1,Gurgaon,JSW Energy Ltd.,522,8.3,4332.6
+13,23,3,16,1,0,12,Pune,Reliance Power,699,9.1,6360.9
+20,22,2,20,1,0,2,Pune,NLC India,705,9.1,6415.5
+21,22,0,14,1,0,4,Shimla,TransRail Lighting,611,7.7,4704.7
+12,23,1,17,1,0,9,Kolkata,JSW Energy Ltd.,462,8.7,4019.4
+23,22,2,20,1,0,11,Navi Mumbai,NTPC Pvt. Ltd.,545,9.3,5068.5
+19,22,3,7,12,0,4,Chennai,Kalpataru Power,715,8.8,6292
+20,22,1,10,12,0,8,Gurgaon,Ringfeder Power Transmission India Pvt. Ltd.,688,8.3,5710.4
+21,23,3,13,1,0,8,Mumbai,Reliance Energy,756,9.2,6955.2
+14,23,1,6,12,0,12,Gurgaon,Indowind Energy,619,8.3,5137.7
+21,23,3,21,1,0,4,Hyderabad,NTPC Pvt. Ltd.,671,8.4,5636.4
+7,19,0,21,1,0,2,Mumbai,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),287,9.2,2640.4
+11,23,2,15,1,0,8,Gurgaon,Jaiprakash Power,615,8.3,5104.5
+13,23,1,9,1,0,9,Noida,Unitech Power Transmission Ltd.,388,8.2,3181.6
+7,20,2,22,1,0,9,Pune,Guj Ind Power,522,9.1,4750.2
+11,22,1,20,1,0,8,Dahej,KEC International,525,7.6,3990
+20,23,1,7,12,0,11,Navi Mumbai,Orient Green,695,9.3,6463.5
+6,19,2,14,1,0,7,Kolkata,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",410,8.7,3567
+8,17,1,6,1,0,12,Faridabad,L&T Transmission & Distribution,292,8.1,2365.2
+8,21,0,15,7,0,2,Chennai,GE T&D India Limited,522,8.8,4593.6
+10,20,2,4,1,0,11,Dahej,KEC International,467,7.6,3549.2
+21,23,3,8,1,0,12,Kolkata,Kalpataru Power,505,8.7,4393.5
+9,21,0,20,1,0,7,Hyderabad,JSW Energy Ltd.,627,8.4,5266.8
+23,22,2,15,1,0,2,Vadodara,Unitech Power Transmission Ltd.,669,7.8,5218.2
+18,22,2,11,1,0,2,Dahej,SJVN Ltd.,538,7.6,4088.8
+12,23,3,21,1,0,9,Kolkata,NHPC,490,8.7,4263
+6,18,2,12,1,0,11,Shimla,NHPC,344,7.7,2648.8
+21,22,2,14,12,0,4,Hyderabad,Unitech Power Transmission Ltd.,564,8.4,4737.6
+19,23,1,15,1,0,4,Nagpur,GE T&D India Limited,643,8.9,5722.7
+20,23,2,10,1,0,4,Ratnagiri,Torrent Power Ltd.,655,7.4,4847
+12,22,3,11,1,0,8,Navi Mumbai,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),573,9.3,5328.9
+16,23,0,3,12,0,6,Nagpur,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",491,8.9,4369.9
+11,22,0,5,12,0,5,Ahmedabad,TransRail Lighting,611,7.9,4826.9
+16,23,2,4,1,0,1,Vadodara,NTPC Pvt. Ltd.,459,7.8,3580.2
+15,22,3,18,12,0,4,Ahmedabad,Unitech Power Transmission Ltd.,700,7.9,5530
+15,23,0,22,1,0,4,Faridabad,Adani Power Ltd.,505,8.1,4090.5
+12,22,1,11,12,0,9,Faridabad,Adani Power Ltd.,467,8.1,3782.7
+17,22,2,15,12,0,12,New Delhi,Reliance Power,584,8.5,4964
+17,22,0,19,1,0,12,Navi Mumbai,Jyoti Structure,525,9.3,4882.5
+9,17,1,3,1,0,8,Dahej,Reliance Power,263,7.6,1998.8
+19,22,1,17,1,0,5,Noida,JSW Energy Ltd.,513,8.2,4206.6
+11,22,1,14,1,0,9,Nagpur,Neueon Towers / Sujana Towers Ltd.,583,8.9,5188.7
+22,23,0,21,1,0,1,Pune,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",576,9.1,5241.6
+8,23,1,10,1,0,5,Noida,Unitech Power Transmission Ltd.,379,8.2,3107.8
+18,23,0,11,1,0,6,Shimla,CESC,491,7.7,3780.7
+16,22,1,5,12,0,10,Faridabad,Neueon Towers / Sujana Towers Ltd.,460,8.1,3726
+9,20,2,17,1,0,12,Ratnagiri,JSW Energy Ltd.,595,7.4,4403
+20,23,0,15,1,0,11,Nagpur,Ringfeder Power Transmission India Pvt. Ltd.,661,8.9,5882.9
+8,18,3,10,1,0,11,New Delhi,GE T&D India Limited,296,8.5,2516
+13,22,0,8,1,0,7,Ratnagiri,Adani Power Ltd.,459,7.4,3396.6
+8,22,1,11,1,0,6,Hyderabad,Ringfeder Power Transmission India Pvt. Ltd.,447,8.4,3754.8
+20,23,0,4,12,0,3,Hyderabad,Neueon Towers / Sujana Towers Ltd.,640,8.4,5376
+22,23,1,3,12,0,6,Ratnagiri,Neueon Towers / Sujana Towers Ltd.,596,7.4,4410.4
+9,20,1,4,7,0,1,Faridabad,Indowind Energy,398,8.1,3223.8
+18,23,2,21,12,0,11,Mumbai,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),743,9.2,6835.6
+7,18,2,10,1,0,3,Gurgaon,JSW Energy Ltd.,514,8.3,4266.2
+20,23,2,12,1,0,7,Chennai,L&T Transmission & Distribution,686,8.8,6036.8
+21,23,0,12,1,0,7,Mumbai,Optibelt Power Transmission India Private Limited,501,9.2,4609.2
+13,23,1,15,1,0,7,New Delhi,Neueon Towers / Sujana Towers Ltd.,481,8.5,4088.5
+22,23,3,11,1,0,1,Faridabad,L&T Transmission & Distribution,681,8.1,5516.1
+5,17,0,6,7,0,11,Ratnagiri,GE T&D India Limited,210,7.4,1554
+20,23,1,13,1,0,12,Mumbai,Ringfeder Power Transmission India Pvt. Ltd.,507,9.2,4664.4
+21,22,0,8,12,0,3,Shimla,Guj Ind Power,605,7.7,4658.5
+16,23,1,15,1,0,11,Vadodara,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),657,7.8,5124.6
+10,22,2,21,1,0,10,Nagpur,Jaiprakash Power,578,8.9,5144.2
+23,22,2,8,1,0,7,Gurgaon,Reliance Power,557,8.3,4623.1
+8,23,2,8,1,0,7,Gurgaon,Jyoti Structure,597,8.3,4955.1
+7,19,2,19,1,0,9,Shimla,Reliance Energy,494,7.7,3803.8
+10,22,1,14,1,0,5,Dahej,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",621,7.6,4719.6
+8,21,3,9,7,0,10,Shimla,TransRail Lighting,630,7.7,4851
+22,23,2,8,1,0,1,Kolkata,Sunil Hitech Eng,658,8.7,5724.6
+23,22,2,18,12,0,12,Hyderabad,GE T&D India Limited,799,8.4,6711.6
+10,19,3,8,1,0,11,Ahmedabad,Adani Power Ltd.,411,7.9,3246.9
+16,23,1,5,12,0,8,Shimla,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,519,7.7,3996.3
+7,19,0,10,1,0,6,Navi Mumbai,Orient Green,258,9.3,2399.4
+18,22,0,3,12,0,4,Ratnagiri,Indowind Energy,524,7.4,3877.6
+23,22,2,21,12,0,2,Gurgaon,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,625,8.3,5187.5
+21,22,1,20,1,0,4,Vadodara,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",642,7.8,5007.6
+7,22,1,16,1,0,9,Hyderabad,Power Grid Corp,501,8.4,4208.4
+7,19,2,6,1,0,4,Gurgaon,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",395,8.3,3278.5
+5,21,3,13,7,0,9,Ahmedabad,Unitech Power Transmission Ltd.,589,7.9,4653.1
+23,22,3,17,12,0,4,Ahmedabad,Torrent Power Ltd.,730,7.9,5767
+8,21,3,19,1,0,1,Kolkata,Indowind Energy,611,8.7,5315.7
+11,22,3,19,1,0,2,Mumbai,Neueon Towers / Sujana Towers Ltd.,536,9.2,4931.2
+14,23,2,18,1,0,10,Shimla,KEC International,594,7.7,4573.8
+14,22,1,3,1,0,4,Ahmedabad,NTPC Pvt. Ltd.,300,7.9,2370
+21,23,2,11,12,0,5,Chennai,L&T Transmission & Distribution,555,8.8,4884
+22,22,2,7,1,0,10,Faridabad,Guj Ind Power,602,8.1,4876.2
+20,23,2,8,1,0,5,Vadodara,NHPC,507,7.8,3954.6
+8,20,2,7,1,0,2,Vadodara,Kalpataru Power,280,7.8,2184
+6,19,3,10,1,0,2,Hyderabad,Torrent Power Ltd.,445,8.4,3738
+17,22,0,21,1,0,1,Navi Mumbai,Bonfiglioli Transmission Pvt. Ltd.,634,9.3,5896.2
+5,18,2,22,1,0,1,Noida,Tata Power Company Ltd.,363,8.2,2976.6
+6,21,2,7,1,0,12,Chennai,Ringfeder Power Transmission India Pvt. Ltd.,281,8.8,2472.8
+6,18,0,14,1,0,6,Navi Mumbai,NLC India,341,9.3,3171.3
+23,23,0,15,1,0,1,Navi Mumbai,Power Grid Corp,478,9.3,4445.4
+16,23,3,15,12,0,3,Pune,JSW Energy Ltd.,655,9.1,5960.5
+11,23,1,20,12,0,3,Navi Mumbai,Reliance Energy,799,9.3,7430.7
+17,22,3,18,1,0,1,Shimla,Bonfiglioli Transmission Pvt. Ltd.,715,7.7,5505.5
+21,23,3,5,1,0,7,Noida,Reliance Power,546,8.2,4477.2
+23,22,1,6,1,0,7,Vadodara,Adani Power Ltd.,547,7.8,4266.6
+16,23,2,5,12,0,10,Chennai,KEC International,705,8.8,6204
+21,22,0,5,12,0,5,Ahmedabad,Jaiprakash Power,593,7.9,4684.7
+5,20,2,13,7,0,7,Faridabad,NLC India,515,8.1,4171.5
+8,19,2,6,1,0,11,Ahmedabad,GE T&D India Limited,501,7.9,3957.9
+14,23,0,15,1,0,1,Kolkata,GE T&D India Limited,413,8.7,3593.1
+14,23,0,21,1,0,12,Mumbai,Ringfeder Power Transmission India Pvt. Ltd.,480,9.2,4416
+6,23,1,18,1,0,4,Dahej,Bonfiglioli Transmission Pvt. Ltd.,432,7.6,3283.2
+5,17,0,7,1,0,8,Nagpur,Reliance Power,411,8.9,3657.9
+17,23,2,5,1,0,11,Mumbai,Sunil Hitech Eng,451,9.2,4149.2
+23,23,1,10,12,0,9,Dahej,Indowind Energy,500,7.6,3800
+19,23,2,8,1,0,12,Gurgaon,Power Grid Corp,590,8.3,4897
+21,22,0,3,1,0,5,Dahej,CESC,462,7.6,3511.2
+8,23,0,15,1,0,8,Chennai,Sterlite Power Transmission Ltd,537,8.8,4725.6
+11,22,0,6,12,0,2,New Delhi,Sunil Hitech Eng,332,8.5,2822
+10,22,1,12,1,0,10,Faridabad,NTPC Pvt. Ltd.,533,8.1,4317.3
+13,23,0,4,1,0,2,Ahmedabad,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,252,7.9,1990.8
+19,22,1,3,1,0,10,Dahej,Sunil Hitech Eng,512,7.6,3891.2
+22,23,3,11,1,0,5,Noida,Kalpataru Power,483,8.2,3960.6
+14,22,3,9,1,0,9,Dahej,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",541,7.6,4111.6
+22,23,2,12,1,0,1,Shimla,JSW Energy Ltd.,480,7.7,3696
+6,19,1,15,1,0,8,Noida,Sunil Hitech Eng,297,8.2,2435.4
+21,23,3,19,1,0,9,Kolkata,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,535,8.7,4654.5
+7,23,2,8,7,0,5,Mumbai,Jaiprakash Power,530,9.2,4876
+23,22,1,12,1,0,9,Nagpur,JSW Energy Ltd.,544,8.9,4841.6
+20,22,1,8,1,0,12,Kolkata,Sunil Hitech Eng,427,8.7,3714.9
+16,22,0,19,1,0,2,Navi Mumbai,KEC International,344,9.3,3199.2
+7,21,2,17,1,0,11,Hyderabad,Unitech Power Transmission Ltd.,393,8.4,3301.2
+17,22,2,13,1,0,6,Kolkata,Indowind Energy,663,8.7,5768.1
+6,20,1,8,1,0,7,Faridabad,Ringfeder Power Transmission India Pvt. Ltd.,255,8.1,2065.5
+7,20,0,22,1,0,1,Shimla,JSW Energy Ltd.,352,7.7,2710.4
+21,22,1,3,1,0,11,Gurgaon,CESC,511,8.3,4241.3
+16,23,0,14,1,0,7,Kolkata,Sunil Hitech Eng,535,8.7,4654.5
+10,20,3,22,1,0,9,Gurgaon,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),449,8.3,3726.7
+14,23,0,18,1,0,12,Navi Mumbai,Guj Ind Power,524,9.3,4873.2
+14,23,1,18,1,0,6,Ratnagiri,SJVN Ltd.,474,7.4,3507.6
+9,20,3,16,1,0,11,Vadodara,GE T&D India Limited,616,7.8,4804.8
+14,22,3,16,1,0,7,Hyderabad,Tata Power Company Ltd.,504,8.4,4233.6
+12,23,1,8,1,0,11,Nagpur,Sunil Hitech Eng,368,8.9,3275.2
+19,22,2,19,1,0,9,Chennai,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,678,8.8,5966.4
+8,19,1,9,1,0,11,Gurgaon,NLC India,358,8.3,2971.4
+23,23,2,10,1,0,12,Nagpur,Guj Ind Power,713,8.9,6345.7
+9,18,1,14,1,0,8,Vadodara,Unitech Power Transmission Ltd.,306,7.8,2386.8
+7,18,1,22,1,0,9,Ahmedabad,Kalpataru Power,489,7.9,3863.1
+11,22,2,4,1,0,11,New Delhi,GE T&D India Limited,296,8.5,2516
+19,22,1,5,12,0,2,Navi Mumbai,Bonfiglioli Transmission Pvt. Ltd.,401,9.3,3729.3
+19,23,1,10,1,0,5,Gurgaon,CESC,589,8.3,4888.7
+14,23,0,20,1,0,10,Ahmedabad,KEC International,662,7.9,5229.8
+23,22,3,7,1,0,8,Kolkata,Optibelt Power Transmission India Private Limited,479,8.7,4167.3
+17,22,1,15,1,0,8,New Delhi,KEC International,471,8.5,4003.5
+11,22,0,5,1,0,11,Faridabad,JSW Energy Ltd.,236,8.1,1911.6
+9,22,2,19,1,0,7,New Delhi,Bonfiglioli Transmission Pvt. Ltd.,498,8.5,4233
+11,22,2,12,1,0,9,Chennai,Sunil Hitech Eng,589,8.8,5183.2
+22,23,1,5,1,0,1,Gurgaon,Bonfiglioli Transmission Pvt. Ltd.,597,8.3,4955.1
+11,23,0,17,1,0,4,Ahmedabad,JSW Energy Ltd.,521,7.9,4115.9
+16,23,0,19,1,0,8,Faridabad,Ringfeder Power Transmission India Pvt. Ltd.,585,8.1,4738.5
+11,22,3,14,1,0,6,Hyderabad,Sterlite Power Transmission Ltd,528,8.4,4435.2
+12,23,2,18,12,0,8,Shimla,Orient Green,746,7.7,5744.2
+19,23,0,5,1,0,12,Gurgaon,Ringfeder Power Transmission India Pvt. Ltd.,427,8.3,3544.1
+8,18,3,18,1,0,8,Dahej,Indowind Energy,565,7.6,4294
+14,23,0,6,1,0,10,Ratnagiri,Tata Power Company Ltd.,488,7.4,3611.2
+20,22,0,17,1,0,7,New Delhi,Adani Power Ltd.,670,8.5,5695
+12,23,3,19,12,0,8,Noida,Jaiprakash Power,646,8.2,5297.2
+20,22,1,5,12,0,2,Hyderabad,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",528,8.4,4435.2
+18,22,2,6,1,0,12,Ahmedabad,Indowind Energy,423,7.9,3341.7
+19,22,2,21,12,0,3,Shimla,TransRail Lighting,829,7.7,6383.3
+16,23,2,3,12,0,4,Faridabad,Adani Power Ltd.,546,8.1,4422.6
+23,22,1,8,12,0,10,Hyderabad,Torrent Power Ltd.,753,8.4,6325.2
+6,20,1,6,1,0,5,Nagpur,Tata Power Company Ltd.,256,8.9,2278.4
+17,22,1,20,1,0,9,Dahej,TransRail Lighting,568,7.6,4316.8
+6,19,2,9,7,0,5,Shimla,Sterlite Power Transmission Ltd,453,7.7,3488.1
+21,23,0,13,1,0,8,Ahmedabad,Reliance Power,609,7.9,4811.1
+17,22,2,8,1,0,2,Vadodara,L&T Transmission & Distribution,362,7.8,2823.6
+20,23,3,6,1,0,3,Navi Mumbai,Indowind Energy,545,9.3,5068.5
+9,17,3,9,1,0,6,Navi Mumbai,NTPC Pvt. Ltd.,389,9.3,3617.7
+11,22,0,14,1,0,11,Gurgaon,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,549,8.3,4556.7
+5,18,3,14,1,0,5,Hyderabad,JSW Energy Ltd.,383,8.4,3217.2
+21,23,1,12,1,0,9,New Delhi,Reliance Energy,438,8.5,3723
+6,22,1,16,1,0,8,Navi Mumbai,Torrent Power Ltd.,437,9.3,4064.1
+5,17,2,21,1,0,3,Navi Mumbai,Sunil Hitech Eng,455,9.3,4231.5
+8,17,3,6,1,0,7,Shimla,Jaiprakash Power,268,7.7,2063.6
+12,22,1,7,1,0,2,Navi Mumbai,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",474,9.3,4408.2
+22,23,2,7,1,0,12,Mumbai,Orient Green,676,9.2,6219.2
+5,18,0,20,1,0,1,Mumbai,CESC,488,9.2,4489.6
+7,18,3,9,7,0,4,Mumbai,NTPC Pvt. Ltd.,480,9.2,4416
+20,23,1,5,12,0,1,Ratnagiri,TransRail Lighting,465,7.4,3441
+7,18,2,13,1,0,1,Ahmedabad,Kalpataru Power,444,7.9,3507.6
+9,23,0,5,1,0,2,Dahej,NHPC,399,7.6,3032.4
+5,22,2,19,1,0,1,Nagpur,Power Grid Corp,651,8.9,5793.9
+7,21,3,19,7,0,1,Shimla,Optibelt Power Transmission India Private Limited,658,7.7,5066.6
+11,23,0,22,1,0,2,Kolkata,NTPC Pvt. Ltd.,508,8.7,4419.6
+5,21,1,17,1,0,8,Ratnagiri,JSW Energy Ltd.,507,7.4,3751.8
+5,18,3,18,7,0,12,Ratnagiri,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),535,7.4,3959
+11,22,3,18,1,0,11,Mumbai,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),443,9.2,4075.6
+8,21,0,4,7,0,9,Ahmedabad,NHPC,413,7.9,3262.7
+17,23,1,3,1,0,9,Mumbai,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,316,9.2,2907.2
+16,22,2,21,12,0,7,Mumbai,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",814,9.2,7488.8
+22,22,2,6,1,0,8,Pune,Orient Green,540,9.1,4914
+15,22,3,6,1,0,11,Shimla,Neueon Towers / Sujana Towers Ltd.,553,7.7,4258.1
+23,22,0,21,1,0,4,Ratnagiri,Kalpataru Power,603,7.4,4462.2
+6,20,1,20,7,0,4,Hyderabad,Reliance Energy,584,8.4,4905.6
+17,23,1,6,1,0,4,Gurgaon,Unitech Power Transmission Ltd.,371,8.3,3079.3
+8,19,2,20,1,0,6,Noida,Sunil Hitech Eng,385,8.2,3157
+20,23,3,19,1,0,11,Gurgaon,Indowind Energy,569,8.3,4722.7
+20,22,2,4,1,0,6,Ahmedabad,Neueon Towers / Sujana Towers Ltd.,361,7.9,2851.9
+14,22,1,4,12,0,1,Shimla,Unitech Power Transmission Ltd.,453,7.7,3488.1
+15,23,0,19,1,0,6,Pune,SJVN Ltd.,556,9.1,5059.6
+7,17,2,16,7,0,5,Nagpur,KEC International,489,8.9,4352.1
+12,22,2,17,1,0,6,Ahmedabad,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,474,7.9,3744.6
+23,22,1,6,1,0,11,Chennai,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),524,8.8,4611.2
+18,22,1,19,1,0,11,Mumbai,TransRail Lighting,476,9.2,4379.2
+6,20,1,15,7,0,1,Ahmedabad,Jaiprakash Power,454,7.9,3586.6
+15,23,2,3,1,0,8,Noida,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),480,8.2,3936
+9,20,3,9,1,0,3,Navi Mumbai,Adani Power Ltd.,588,9.3,5468.4
+6,19,2,10,1,0,9,Hyderabad,Reliance Power,475,8.4,3990
+11,22,3,17,1,0,3,Gurgaon,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,711,8.3,5901.3
+16,23,2,13,12,0,4,Faridabad,Power Grid Corp,556,8.1,4503.6
+15,23,2,10,1,0,8,Shimla,NTPC Pvt. Ltd.,414,7.7,3187.8
+23,22,2,3,1,0,5,Ahmedabad,Neueon Towers / Sujana Towers Ltd.,524,7.9,4139.6
+5,19,1,6,7,0,3,Ratnagiri,Kalpataru Power,403,7.4,2982.2
+20,23,3,20,12,0,3,Vadodara,JSW Energy Ltd.,754,7.8,5881.2
+22,23,2,15,1,0,10,Pune,NLC India,612,9.1,5569.2
+22,22,0,9,1,0,9,Kolkata,Tata Power Company Ltd.,574,8.7,4993.8
+18,22,0,16,1,0,6,Ahmedabad,L&T Transmission & Distribution,501,7.9,3957.9
+19,22,3,9,1,0,4,Noida,Sunil Hitech Eng,527,8.2,4321.4
+19,22,3,15,1,0,9,New Delhi,SJVN Ltd.,661,8.5,5618.5
+9,17,0,16,1,0,10,Navi Mumbai,Kalpataru Power,313,9.3,2910.9
+5,17,1,4,7,0,6,Nagpur,GE T&D India Limited,211,8.9,1877.9
+14,22,2,7,1,0,2,Kolkata,Adani Power Ltd.,465,8.7,4045.5
+6,17,1,5,7,0,1,Ratnagiri,L&T Transmission & Distribution,364,7.4,2693.6
+12,23,0,12,1,0,2,Ratnagiri,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),396,7.4,2930.4
+23,23,3,5,1,0,8,Chennai,NTPC Pvt. Ltd.,606,8.8,5332.8
+19,22,0,17,1,0,7,Shimla,Sterlite Power Transmission Ltd,464,7.7,3572.8
+11,22,0,17,1,0,2,Nagpur,NHPC,386,8.9,3435.4
+16,22,3,4,1,0,3,Hyderabad,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",492,8.4,4132.8
+7,20,3,3,1,0,10,Shimla,Jaiprakash Power,404,7.7,3110.8
+5,18,0,20,1,0,5,Chennai,Guj Ind Power,419,8.8,3687.2
+20,23,1,9,12,0,1,Hyderabad,Adani Power Ltd.,712,8.4,5980.8
+21,23,3,4,1,0,6,New Delhi,Kalpataru Power,490,8.5,4165
+20,23,3,16,1,0,4,Ratnagiri,Reliance Power,648,7.4,4795.2
+9,21,0,3,1,0,1,Kolkata,Guj Ind Power,314,8.7,2731.8
+23,23,1,10,1,0,12,New Delhi,Orient Green,659,8.5,5601.5
+14,22,2,6,1,0,11,Pune,Optibelt Power Transmission India Private Limited,320,9.1,2912
+23,23,3,10,1,0,11,Gurgaon,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",530,8.3,4399
+21,23,1,7,1,0,7,Nagpur,Optibelt Power Transmission India Private Limited,451,8.9,4013.9
+17,22,0,7,12,0,10,Shimla,Ringfeder Power Transmission India Pvt. Ltd.,618,7.7,4758.6
+5,17,2,12,1,0,10,Ahmedabad,Orient Green,494,7.9,3902.6
+10,17,2,16,1,0,5,Faridabad,L&T Transmission & Distribution,479,8.1,3879.9
+13,22,2,20,1,0,9,Nagpur,NHPC,680,8.9,6052
+9,20,2,11,7,0,9,Shimla,Unitech Power Transmission Ltd.,607,7.7,4673.9
+16,22,2,4,12,0,1,Navi Mumbai,Unitech Power Transmission Ltd.,579,9.3,5384.7
+14,22,1,10,12,0,4,Gurgaon,CESC,423,8.3,3510.9
+20,23,3,7,1,0,4,Ahmedabad,Reliance Power,478,7.9,3776.2
+21,23,3,7,1,0,8,Noida,Power Grid Corp,483,8.2,3960.6
+8,17,0,15,1,0,2,Nagpur,Orient Green,415,8.9,3693.5
+18,23,2,14,1,0,4,Pune,Unitech Power Transmission Ltd.,660,9.1,6006
+17,23,1,14,1,0,4,Shimla,Kalpataru Power,388,7.7,2987.6
+21,23,0,7,1,0,2,Faridabad,NHPC,471,8.1,3815.1
+10,21,3,3,1,0,11,Ratnagiri,Neueon Towers / Sujana Towers Ltd.,288,7.4,2131.2
+14,22,3,20,12,0,11,Kolkata,GE T&D India Limited,752,8.7,6542.4
+9,23,3,5,1,0,6,Navi Mumbai,GE T&D India Limited,386,9.3,3589.8
+8,17,0,14,1,0,6,Navi Mumbai,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",335,9.3,3115.5
+8,17,1,20,7,0,10,Faridabad,Sunil Hitech Eng,634,8.1,5135.4
+22,22,1,4,1,0,10,Vadodara,Optibelt Power Transmission India Private Limited,516,7.8,4024.8
+22,23,2,3,1,0,1,Shimla,Sunil Hitech Eng,524,7.7,4034.8
+14,22,2,7,1,0,7,Nagpur,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",606,8.9,5393.4
+15,23,1,12,1,0,8,Gurgaon,Sterlite Power Transmission Ltd,606,8.3,5029.8
+18,23,2,16,1,0,5,Mumbai,Sunil Hitech Eng,621,9.2,5713.2
+23,22,0,7,1,0,5,Nagpur,Unitech Power Transmission Ltd.,469,8.9,4174.1
+20,22,3,6,1,0,1,Gurgaon,NHPC,587,8.3,4872.1
+5,23,3,22,1,0,2,Ratnagiri,Jaiprakash Power,522,7.4,3862.8
+12,23,3,4,12,0,5,Mumbai,TransRail Lighting,662,9.2,6090.4
+11,22,1,13,1,0,12,Hyderabad,NLC India,585,8.4,4914
+9,17,2,4,1,0,5,Kolkata,Kalpataru Power,403,8.7,3506.1
+19,22,3,19,1,0,9,New Delhi,NHPC,736,8.5,6256
+13,22,0,22,1,0,5,Ratnagiri,Kalpataru Power,582,7.4,4306.8
+18,23,3,19,1,0,9,Navi Mumbai,KEC International,582,9.3,5412.6
+6,20,1,16,1,0,9,Nagpur,Reliance Power,323,8.9,2874.7
+23,22,3,4,1,0,1,Ratnagiri,Orient Green,410,7.4,3034
+8,20,1,21,7,0,6,Hyderabad,Sterlite Power Transmission Ltd,644,8.4,5409.6
+9,20,2,16,1,0,11,Hyderabad,Ringfeder Power Transmission India Pvt. Ltd.,529,8.4,4443.6
+21,23,3,12,1,0,2,Hyderabad,Ringfeder Power Transmission India Pvt. Ltd.,478,8.4,4015.2
+8,17,3,13,1,0,9,Shimla,Neueon Towers / Sujana Towers Ltd.,428,7.7,3295.6
+21,23,1,3,12,0,2,Dahej,Reliance Power,495,7.6,3762
+21,22,0,7,1,0,1,New Delhi,Optibelt Power Transmission India Private Limited,363,8.5,3085.5
+12,22,1,7,1,0,11,Hyderabad,L&T Transmission & Distribution,490,8.4,4116
+13,23,0,16,1,0,9,Ahmedabad,Torrent Power Ltd.,542,7.9,4281.8
+8,21,0,4,1,0,11,Nagpur,CESC,448,8.9,3987.2
+13,22,2,15,1,0,3,Hyderabad,Kalpataru Power,563,8.4,4729.2
+16,22,3,8,1,0,8,Navi Mumbai,Jaiprakash Power,542,9.3,5040.6
+20,23,2,19,1,0,8,Gurgaon,Sterlite Power Transmission Ltd,635,8.3,5270.5
+7,19,0,17,7,0,9,Hyderabad,Adani Power Ltd.,556,8.4,4670.4
+18,23,1,16,1,0,3,Kolkata,Neueon Towers / Sujana Towers Ltd.,463,8.7,4028.1
+15,23,1,22,1,0,5,Chennai,KEC International,489,8.8,4303.2
+5,20,1,3,7,0,4,Ratnagiri,JSW Energy Ltd.,239,7.4,1768.6
+22,22,0,15,1,0,8,Ratnagiri,Reliance Energy,444,7.4,3285.6
+18,23,3,16,1,0,4,Dahej,Adani Power Ltd.,670,7.6,5092
+16,23,1,9,1,0,2,New Delhi,Optibelt Power Transmission India Private Limited,560,8.5,4760
+12,23,2,14,1,0,8,Pune,Sunil Hitech Eng,471,9.1,4286.1
+9,20,0,6,7,0,9,New Delhi,NHPC,258,8.5,2193
+6,19,1,14,1,0,5,Vadodara,Sterlite Power Transmission Ltd,313,7.8,2441.4
+21,22,3,4,1,0,1,Dahej,Sterlite Power Transmission Ltd,514,7.6,3906.4
+19,22,0,9,1,0,12,Shimla,Orient Green,444,7.7,3418.8
+7,19,3,13,1,0,6,Ratnagiri,Bonfiglioli Transmission Pvt. Ltd.,482,7.4,3566.8
+20,23,2,5,1,0,3,Vadodara,Ringfeder Power Transmission India Pvt. Ltd.,529,7.8,4126.2
+22,22,3,11,1,0,10,Nagpur,Sterlite Power Transmission Ltd,726,8.9,6461.4
+9,20,2,6,7,0,11,Shimla,Jaiprakash Power,343,7.7,2641.1
+22,22,3,6,12,0,1,Chennai,Reliance Energy,680,8.8,5984
+11,23,3,9,12,0,12,Nagpur,Kalpataru Power,610,8.9,5429
+21,22,3,20,1,0,9,Ahmedabad,KEC International,522,7.9,4123.8
+8,19,3,5,7,0,12,Hyderabad,Power Grid Corp,589,8.4,4947.6
+17,23,2,8,12,0,9,Navi Mumbai,Kalpataru Power,598,9.3,5561.4
+23,23,2,18,1,0,5,Vadodara,KEC International,706,7.8,5506.8
+19,23,1,13,1,0,8,Gurgaon,Reliance Power,527,8.3,4374.1
+23,22,2,22,1,0,7,Chennai,Reliance Energy,807,8.8,7101.6
+18,23,3,19,1,0,6,Chennai,JSW Energy Ltd.,771,8.8,6784.8
+22,22,1,4,1,0,12,Shimla,L&T Transmission & Distribution,497,7.7,3826.9
+8,17,3,21,1,0,1,New Delhi,Adani Power Ltd.,386,8.5,3281
+10,18,0,4,1,0,8,Chennai,Sunil Hitech Eng,231,8.8,2032.8
+16,23,0,6,1,0,12,Shimla,Guj Ind Power,490,7.7,3773
+7,19,2,17,1,0,2,Hyderabad,Unitech Power Transmission Ltd.,480,8.4,4032
+22,23,2,8,1,0,4,Shimla,Orient Green,507,7.7,3903.9
+17,22,1,6,1,0,8,Faridabad,Sunil Hitech Eng,504,8.1,4082.4
+23,23,1,20,1,0,2,Mumbai,Jyoti Structure,590,9.2,5428
+21,22,0,22,1,0,3,Shimla,Sterlite Power Transmission Ltd,487,7.7,3749.9
+5,22,3,20,1,0,4,Hyderabad,NHPC,438,8.4,3679.2
+22,22,1,16,1,0,1,Dahej,Sterlite Power Transmission Ltd,664,7.6,5046.4
+16,22,1,11,1,0,3,Gurgaon,SJVN Ltd.,622,8.3,5162.6
+19,22,0,20,12,0,9,Mumbai,Guj Ind Power,565,9.2,5198
+11,22,2,19,1,0,11,Nagpur,Indowind Energy,420,8.9,3738
+6,17,0,21,1,0,10,Gurgaon,CESC,527,8.3,4374.1
+11,22,3,17,1,0,6,Ratnagiri,L&T Transmission & Distribution,481,7.4,3559.4
+17,23,1,4,1,0,3,Navi Mumbai,NTPC Pvt. Ltd.,334,9.3,3106.2
+20,22,1,4,1,0,10,Ratnagiri,Guj Ind Power,337,7.4,2493.8
+5,18,3,13,1,0,10,Dahej,CESC,391,7.6,2971.6
+20,23,2,21,12,0,4,Navi Mumbai,Unitech Power Transmission Ltd.,780,9.3,7254
+17,22,0,15,1,0,5,New Delhi,Bonfiglioli Transmission Pvt. Ltd.,525,8.5,4462.5
+9,23,0,7,1,0,4,Mumbai,Guj Ind Power,284,9.2,2612.8
+22,22,1,10,1,0,10,Faridabad,Neueon Towers / Sujana Towers Ltd.,551,8.1,4463.1
+20,22,3,20,1,0,3,New Delhi,GE T&D India Limited,709,8.5,6026.5
+16,23,0,21,1,0,8,Vadodara,Tata Power Company Ltd.,440,7.8,3432
+8,20,1,7,7,0,6,New Delhi,KEC International,495,8.5,4207.5
+20,23,1,20,1,0,6,Dahej,TransRail Lighting,494,7.6,3754.4
+23,23,1,4,1,0,6,Vadodara,TransRail Lighting,426,7.8,3322.8
+18,23,3,4,1,0,9,Pune,L&T Transmission & Distribution,413,9.1,3758.3
+12,22,1,5,12,0,9,Hyderabad,Sunil Hitech Eng,389,8.4,3267.6
+18,22,0,10,1,0,11,Navi Mumbai,L&T Transmission & Distribution,462,9.3,4296.6
+21,23,1,9,1,0,9,Kolkata,TransRail Lighting,441,8.7,3836.7
+14,22,1,14,1,0,4,Faridabad,NHPC,442,8.1,3580.2
+18,22,2,17,12,0,2,Kolkata,Jaiprakash Power,535,8.7,4654.5
+10,19,0,11,1,0,1,Ratnagiri,NTPC Pvt. Ltd.,284,7.4,2101.6
+17,22,0,8,1,0,3,Vadodara,Torrent Power Ltd.,445,7.8,3471
+8,18,0,21,1,0,8,Shimla,Power Grid Corp,489,7.7,3765.3
+19,22,0,16,12,0,6,Pune,Indowind Energy,687,9.1,6251.7
+18,22,1,22,1,0,8,Dahej,Neueon Towers / Sujana Towers Ltd.,490,7.6,3724
+14,23,0,9,12,0,4,Hyderabad,Adani Power Ltd.,458,8.4,3847.2
+15,22,2,11,12,0,1,Navi Mumbai,Bonfiglioli Transmission Pvt. Ltd.,626,9.3,5821.8
+18,23,0,13,1,0,6,Mumbai,Tata Power Company Ltd.,458,9.2,4213.6
+15,22,1,21,1,0,10,Pune,Orient Green,553,9.1,5032.3
+6,18,0,18,1,0,11,Shimla,JSW Energy Ltd.,489,7.7,3765.3
+18,22,3,7,1,0,11,Faridabad,Orient Green,602,8.1,4876.2
+10,19,1,16,1,0,11,Faridabad,Optibelt Power Transmission India Private Limited,397,8.1,3215.7
+22,23,3,8,1,0,6,Vadodara,Jyoti Structure,433,7.8,3377.4
+18,23,2,13,12,0,3,Noida,Power Grid Corp,704,8.2,5772.8
+17,23,0,14,1,0,4,New Delhi,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),458,8.5,3893
+16,22,0,7,1,0,3,Mumbai,NTPC Pvt. Ltd.,422,9.2,3882.4
+9,22,0,5,7,0,6,Ahmedabad,SJVN Ltd.,365,7.9,2883.5
+23,22,0,9,12,0,12,Navi Mumbai,JSW Energy Ltd.,569,9.3,5291.7
+23,22,3,6,1,0,2,Pune,Power Grid Corp,431,9.1,3922.1
+12,23,1,12,12,0,4,Nagpur,SJVN Ltd.,589,8.9,5242.1
+12,23,2,19,1,0,6,Vadodara,Kalpataru Power,611,7.8,4765.8
+19,22,3,8,1,0,4,Dahej,GE T&D India Limited,409,7.6,3108.4
+14,23,2,7,1,0,12,Ratnagiri,NTPC Pvt. Ltd.,584,7.4,4321.6
+14,22,0,19,12,0,2,Chennai,JSW Energy Ltd.,468,8.8,4118.4
+21,22,2,13,1,0,6,Chennai,NTPC Pvt. Ltd.,516,8.8,4540.8
+11,22,1,12,1,0,12,Gurgaon,GE T&D India Limited,563,8.3,4672.9
+10,21,0,20,1,0,3,Noida,Kalpataru Power,425,8.2,3485
+6,19,0,9,1,0,11,Ratnagiri,TransRail Lighting,370,7.4,2738
+5,18,1,10,1,0,5,Nagpur,NHPC,346,8.9,3079.4
+20,23,2,5,1,0,7,Pune,Kalpataru Power,451,9.1,4104.1
+17,23,0,22,1,0,4,Noida,GE T&D India Limited,636,8.2,5215.2
+21,22,0,5,1,0,10,Vadodara,Guj Ind Power,545,7.8,4251
+11,23,0,21,1,0,3,Hyderabad,Neueon Towers / Sujana Towers Ltd.,511,8.4,4292.4
+5,18,0,19,1,0,1,Gurgaon,Ringfeder Power Transmission India Pvt. Ltd.,411,8.3,3411.3
+6,23,1,16,1,0,1,Dahej,SJVN Ltd.,594,7.6,4514.4
+22,22,2,11,1,0,11,Kolkata,Ringfeder Power Transmission India Pvt. Ltd.,600,8.7,5220
+10,21,1,8,1,0,2,Pune,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),462,9.1,4204.2
+10,21,2,6,1,0,3,Vadodara,TransRail Lighting,374,7.8,2917.2
+7,20,1,13,1,0,6,Kolkata,Optibelt Power Transmission India Private Limited,412,8.7,3584.4
+8,22,0,19,7,0,10,Vadodara,Sunil Hitech Eng,508,7.8,3962.4
+23,22,2,17,1,0,11,Hyderabad,Sunil Hitech Eng,497,8.4,4174.8
+22,22,1,15,1,0,5,Vadodara,Optibelt Power Transmission India Private Limited,633,7.8,4937.4
+10,22,3,21,1,0,10,Vadodara,JSW Energy Ltd.,479,7.8,3736.2
+18,22,1,21,12,0,11,Nagpur,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",757,8.9,6737.3
+19,23,0,14,1,0,1,Dahej,Neueon Towers / Sujana Towers Ltd.,422,7.6,3207.2
+21,22,0,4,1,0,7,Chennai,CESC,452,8.8,3977.6
+5,17,2,22,1,0,7,Chennai,Tata Power Company Ltd.,574,8.8,5051.2
+13,22,2,16,1,0,12,Faridabad,TransRail Lighting,545,8.1,4414.5
+23,22,1,15,1,0,2,Mumbai,Adani Power Ltd.,536,9.2,4931.2
+21,22,3,17,1,0,11,Shimla,Indowind Energy,512,7.7,3942.4
+15,22,2,22,1,0,5,Mumbai,Kalpataru Power,634,9.2,5832.8
+7,21,2,3,1,0,1,Faridabad,Unitech Power Transmission Ltd.,428,8.1,3466.8
+8,22,1,13,1,0,7,Noida,Orient Green,434,8.2,3558.8
+23,22,0,7,1,0,12,Kolkata,Unitech Power Transmission Ltd.,575,8.7,5002.5
+19,23,1,4,1,0,11,Mumbai,JSW Energy Ltd.,396,9.2,3643.2
+9,20,2,3,1,0,9,Nagpur,NTPC Pvt. Ltd.,414,8.9,3684.6
+8,18,3,16,7,0,10,Faridabad,NTPC Pvt. Ltd.,444,8.1,3596.4
+13,22,2,9,12,0,7,Mumbai,Bonfiglioli Transmission Pvt. Ltd.,534,9.2,4912.8
+20,22,3,3,1,0,6,Hyderabad,Unitech Power Transmission Ltd.,566,8.4,4754.4
+20,23,2,13,1,0,6,Ratnagiri,Indowind Energy,445,7.4,3293
+9,22,3,5,1,0,1,Faridabad,NTPC Pvt. Ltd.,401,8.1,3248.1
+7,22,1,4,1,0,4,Mumbai,Tata Power Company Ltd.,459,9.2,4222.8
+12,23,1,7,12,0,2,Dahej,Power Grid Corp,587,7.6,4461.2
+13,22,3,4,1,0,2,Shimla,Ringfeder Power Transmission India Pvt. Ltd.,507,7.7,3903.9
+14,22,3,15,1,0,4,Ratnagiri,Ringfeder Power Transmission India Pvt. Ltd.,688,7.4,5091.2
+10,22,0,4,1,0,11,Pune,KEC International,332,9.1,3021.2
+16,22,1,21,12,0,9,New Delhi,KEC International,730,8.5,6205
+15,23,2,10,12,0,7,Dahej,KEC International,557,7.6,4233.2
+6,23,2,3,1,0,7,Gurgaon,Orient Green,316,8.3,2622.8
+21,22,3,4,12,0,6,Ratnagiri,KEC International,673,7.4,4980.2
+11,22,3,21,1,0,6,Gurgaon,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",596,8.3,4946.8
+11,23,1,7,1,0,10,Vadodara,Orient Green,543,7.8,4235.4
+10,18,0,12,1,0,2,Mumbai,Orient Green,211,9.2,1941.2
+9,21,3,13,1,0,12,Dahej,Optibelt Power Transmission India Private Limited,383,7.6,2910.8
+13,23,2,3,1,0,11,Noida,Adani Power Ltd.,374,8.2,3066.8
+16,23,0,9,1,0,12,Dahej,Reliance Power,376,7.6,2857.6
+12,23,3,9,1,0,12,Chennai,Jyoti Structure,404,8.8,3555.2
+5,23,1,20,7,0,7,New Delhi,Power Grid Corp,699,8.5,5941.5
+18,22,0,3,1,0,1,Ratnagiri,Torrent Power Ltd.,306,7.4,2264.4
+17,22,2,22,1,0,9,New Delhi,Jyoti Structure,612,8.5,5202
+19,23,3,16,1,0,6,Shimla,Orient Green,512,7.7,3942.4
+8,19,0,14,1,0,2,Pune,Kalpataru Power,327,9.1,2975.7
+6,21,1,15,7,0,1,Dahej,Indowind Energy,388,7.6,2948.8
+11,22,0,10,1,0,10,Gurgaon,Power Grid Corp,533,8.3,4423.9
+17,22,1,17,1,0,9,Kolkata,Sterlite Power Transmission Ltd,525,8.7,4567.5
+12,23,2,13,12,0,1,Chennai,Jaiprakash Power,544,8.8,4787.2
+9,20,3,8,1,0,12,Shimla,Ringfeder Power Transmission India Pvt. Ltd.,418,7.7,3218.6
+11,22,2,19,1,0,3,Chennai,KEC International,460,8.8,4048
+19,23,1,19,1,0,4,Ahmedabad,KEC International,705,7.9,5569.5
+19,22,2,5,12,0,6,Ahmedabad,Jaiprakash Power,518,7.9,4092.2
+13,22,1,6,12,0,4,Chennai,SJVN Ltd.,582,8.8,5121.6
+23,23,3,14,12,0,9,Hyderabad,Power Grid Corp,612,8.4,5140.8
+13,23,2,7,1,0,5,Ratnagiri,Reliance Energy,511,7.4,3781.4
+15,22,0,9,1,0,1,Ahmedabad,L&T Transmission & Distribution,384,7.9,3033.6
+7,21,1,22,1,0,7,Chennai,Sterlite Power Transmission Ltd,485,8.8,4268
+11,22,3,4,1,0,6,Pune,Kalpataru Power,340,9.1,3094
+22,22,2,18,1,0,4,Nagpur,Guj Ind Power,660,8.9,5874
+12,23,2,7,1,0,5,Nagpur,TransRail Lighting,507,8.9,4512.3
+5,23,2,13,1,0,1,Gurgaon,KEC International,595,8.3,4938.5
+7,19,3,18,1,0,5,Faridabad,Ringfeder Power Transmission India Pvt. Ltd.,407,8.1,3296.7
+22,22,2,12,1,0,12,Gurgaon,Ringfeder Power Transmission India Pvt. Ltd.,701,8.3,5818.3
+21,23,3,12,1,0,4,Noida,NHPC,683,8.2,5600.6
+18,23,1,9,1,0,7,Chennai,Orient Green,562,8.8,4945.6
+14,22,1,14,1,0,7,Gurgaon,Torrent Power Ltd.,384,8.3,3187.2
+14,22,3,8,12,0,7,Mumbai,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,596,9.2,5483.2
+15,23,0,22,1,0,6,Gurgaon,Tata Power Company Ltd.,612,8.3,5079.6
+17,23,3,18,12,0,3,Mumbai,CESC,746,9.2,6863.2
+18,23,1,17,1,0,2,Nagpur,Jaiprakash Power,653,8.9,5811.7
+9,23,1,3,1,0,1,Ahmedabad,Tata Power Company Ltd.,392,7.9,3096.8
+14,22,2,13,1,0,6,Gurgaon,Reliance Power,490,8.3,4067
+11,22,2,9,1,0,2,Noida,Reliance Energy,356,8.2,2919.2
+21,23,1,11,12,0,10,Noida,JSW Energy Ltd.,665,8.2,5453
+9,21,1,11,1,0,5,Vadodara,NLC India,537,7.8,4188.6
+10,19,3,9,1,0,7,Faridabad,Neueon Towers / Sujana Towers Ltd.,381,8.1,3086.1
+15,23,3,19,1,0,6,Ahmedabad,Neueon Towers / Sujana Towers Ltd.,742,7.9,5861.8
+15,22,0,7,1,0,6,Faridabad,TransRail Lighting,539,8.1,4365.9
+21,23,1,4,1,0,1,New Delhi,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,453,8.5,3850.5
+22,23,0,18,1,0,6,Pune,Neueon Towers / Sujana Towers Ltd.,581,9.1,5287.1
+9,23,3,15,1,0,4,Navi Mumbai,Jyoti Structure,665,9.3,6184.5
+21,22,0,19,1,0,3,Dahej,Power Grid Corp,674,7.6,5122.4
+12,22,2,18,1,0,6,Noida,Tata Power Company Ltd.,628,8.2,5149.6
+21,23,3,4,1,0,7,Vadodara,NLC India,581,7.8,4531.8
+14,22,1,17,1,0,12,Hyderabad,Jyoti Structure,600,8.4,5040
+11,23,0,21,12,0,11,Kolkata,Jyoti Structure,574,8.7,4993.8
+15,22,2,6,1,0,8,Nagpur,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),589,8.9,5242.1
+18,23,1,18,12,0,3,Dahej,Jyoti Structure,750,7.6,5700
+5,17,3,14,1,0,10,Vadodara,NLC India,550,7.8,4290
+5,21,2,15,1,0,7,Dahej,CESC,363,7.6,2758.8
+8,17,3,4,1,0,9,Shimla,TransRail Lighting,407,7.7,3133.9
+16,23,2,21,1,0,6,Ratnagiri,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",528,7.4,3907.2
+12,22,2,10,1,0,4,Hyderabad,Kalpataru Power,558,8.4,4687.2
+22,22,1,16,1,0,1,Pune,NTPC Pvt. Ltd.,699,9.1,6360.9
+16,22,0,16,1,0,7,Gurgaon,Torrent Power Ltd.,472,8.3,3917.6
+23,22,3,5,1,0,7,Dahej,SJVN Ltd.,475,7.6,3610
+7,21,3,20,1,0,2,Chennai,CESC,520,8.8,4576
+14,22,3,13,1,0,3,Faridabad,Jaiprakash Power,639,8.1,5175.9
+11,23,1,19,1,0,6,Ratnagiri,Kalpataru Power,507,7.4,3751.8
+18,22,0,18,1,0,3,Hyderabad,Ringfeder Power Transmission India Pvt. Ltd.,501,8.4,4208.4
+12,22,0,13,1,0,7,Vadodara,Unitech Power Transmission Ltd.,497,7.8,3876.6
+18,23,3,20,1,0,11,Chennai,Jaiprakash Power,598,8.8,5262.4
+7,17,0,8,1,0,8,Dahej,Tata Power Company Ltd.,233,7.6,1770.8
+7,23,0,14,1,0,4,Gurgaon,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,553,8.3,4589.9
+21,22,1,11,1,0,7,Pune,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,419,9.1,3812.9
+16,23,2,3,1,0,11,Mumbai,Unitech Power Transmission Ltd.,314,9.2,2888.8
+17,23,1,18,1,0,3,Ahmedabad,Ringfeder Power Transmission India Pvt. Ltd.,493,7.9,3894.7
+11,22,0,9,1,0,7,Faridabad,Kalpataru Power,296,8.1,2397.6
+19,23,1,4,1,0,3,Kolkata,Optibelt Power Transmission India Private Limited,596,8.7,5185.2
+18,23,0,4,1,0,9,Chennai,Unitech Power Transmission Ltd.,439,8.8,3863.2
+11,23,3,16,1,0,2,Navi Mumbai,Indowind Energy,391,9.3,3636.3
+23,23,2,9,1,0,6,Pune,Reliance Energy,555,9.1,5050.5
+14,22,3,3,12,0,7,Shimla,Indowind Energy,639,7.7,4920.3
+17,22,0,19,1,0,3,Nagpur,Jyoti Structure,652,8.9,5802.8
+22,23,0,21,1,0,9,Shimla,Guj Ind Power,576,7.7,4435.2
+5,22,1,22,7,0,2,Ahmedabad,NHPC,642,7.9,5071.8
+15,23,2,17,1,0,6,Noida,Jyoti Structure,592,8.2,4854.4
+22,22,0,9,1,0,4,Chennai,NLC India,500,8.8,4400
+18,22,0,13,12,0,11,Shimla,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,544,7.7,4188.8
+9,19,2,3,1,0,11,New Delhi,CESC,476,8.5,4046
+12,23,1,20,1,0,3,Nagpur,Orient Green,577,8.9,5135.3
+22,22,3,20,1,0,7,Navi Mumbai,Jyoti Structure,743,9.3,6909.9
+6,21,0,5,1,0,11,Pune,Guj Ind Power,321,9.1,2921.1
+15,22,1,22,1,0,2,Ratnagiri,Jaiprakash Power,584,7.4,4321.6
+16,23,0,15,1,0,3,New Delhi,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,646,8.5,5491
+15,23,1,3,1,0,10,Chennai,Sterlite Power Transmission Ltd,510,8.8,4488
+12,23,3,9,1,0,3,Noida,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,498,8.2,4083.6
+8,21,2,18,1,0,2,Mumbai,GE T&D India Limited,347,9.2,3192.4
+21,22,3,5,12,0,6,Ahmedabad,Guj Ind Power,737,7.9,5822.3
+16,22,1,15,12,0,3,Mumbai,Sterlite Power Transmission Ltd,640,9.2,5888
+21,22,3,6,1,0,11,Faridabad,Sterlite Power Transmission Ltd,645,8.1,5224.5
+14,22,0,8,1,0,6,Kolkata,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),545,8.7,4741.5
+20,23,1,8,12,0,12,Navi Mumbai,CESC,536,9.3,4984.8
+14,23,2,7,1,0,12,Faridabad,Sterlite Power Transmission Ltd,545,8.1,4414.5
+15,23,1,6,1,0,7,Hyderabad,Sterlite Power Transmission Ltd,378,8.4,3175.2
+6,21,0,13,1,0,9,Ahmedabad,JSW Energy Ltd.,367,7.9,2899.3
+14,22,2,9,1,0,2,New Delhi,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,524,8.5,4454
+16,22,0,10,1,0,12,Noida,GE T&D India Limited,376,8.2,3083.2
+21,22,1,20,12,0,11,Nagpur,Power Grid Corp,557,8.9,4957.3
+11,22,1,17,12,0,7,Chennai,Bonfiglioli Transmission Pvt. Ltd.,753,8.8,6626.4
+20,23,0,11,1,0,11,Chennai,Jyoti Structure,520,8.8,4576
+14,22,1,20,1,0,1,New Delhi,Unitech Power Transmission Ltd.,561,8.5,4768.5
+6,20,0,10,1,0,9,Kolkata,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",284,8.7,2470.8
+19,23,1,11,1,0,4,Noida,SJVN Ltd.,565,8.2,4633
+15,23,1,19,1,0,8,Pune,Sterlite Power Transmission Ltd,477,9.1,4340.7
+18,22,1,12,12,0,12,Nagpur,Adani Power Ltd.,680,8.9,6052
+23,23,2,7,1,0,6,Mumbai,CESC,520,9.2,4784
+13,23,1,20,1,0,9,Nagpur,Power Grid Corp,643,8.9,5722.7
+7,17,1,12,1,0,10,Nagpur,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,488,8.9,4343.2
+20,23,1,6,1,0,5,Shimla,Sterlite Power Transmission Ltd,413,7.7,3180.1
+17,22,1,8,1,0,12,Pune,Indowind Energy,511,9.1,4650.1
+10,20,3,12,1,0,1,Gurgaon,Sterlite Power Transmission Ltd,387,8.3,3212.1
+8,18,1,5,1,0,10,Hyderabad,Guj Ind Power,404,8.4,3393.6
+7,18,0,11,1,0,9,Ahmedabad,Unitech Power Transmission Ltd.,218,7.9,1722.2
+23,22,1,3,12,0,5,Hyderabad,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,461,8.4,3872.4
+21,23,1,21,1,0,1,Chennai,Power Grid Corp,748,8.8,6582.4
+20,22,3,16,12,0,8,New Delhi,NTPC Pvt. Ltd.,704,8.5,5984
+11,22,0,15,12,0,7,Noida,TransRail Lighting,642,8.2,5264.4
+15,23,3,3,1,0,9,Shimla,Bonfiglioli Transmission Pvt. Ltd.,554,7.7,4265.8
+6,19,3,20,7,0,11,Navi Mumbai,NHPC,497,9.3,4622.1
+12,23,0,6,1,0,6,Vadodara,Unitech Power Transmission Ltd.,337,7.8,2628.6
+12,23,2,3,1,0,7,Chennai,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,469,8.8,4127.2
+10,19,1,16,1,0,11,Nagpur,Torrent Power Ltd.,409,8.9,3640.1
+5,20,0,3,1,0,12,Mumbai,Jaiprakash Power,206,9.2,1895.2
+8,23,1,19,1,0,6,Faridabad,KEC International,487,8.1,3944.7
+23,23,3,11,1,0,5,Pune,Power Grid Corp,533,9.1,4850.3
+15,22,3,6,1,0,9,New Delhi,Tata Power Company Ltd.,414,8.5,3519
+9,20,1,22,1,0,8,Navi Mumbai,NLC India,562,9.3,5226.6
+11,23,1,6,1,0,12,Ratnagiri,Ringfeder Power Transmission India Pvt. Ltd.,384,7.4,2841.6
+14,22,1,12,12,0,2,Kolkata,Torrent Power Ltd.,633,8.7,5507.1
+13,22,0,10,12,0,1,Nagpur,SJVN Ltd.,449,8.9,3996.1
+23,22,1,8,1,0,5,Pune,Power Grid Corp,483,9.1,4395.3
+23,23,2,7,12,0,6,Hyderabad,JSW Energy Ltd.,543,8.4,4561.2
+22,22,1,12,1,0,2,Kolkata,NLC India,564,8.7,4906.8
+23,22,2,14,1,0,4,Pune,NTPC Pvt. Ltd.,530,9.1,4823
+9,23,0,17,1,0,10,Kolkata,Kalpataru Power,407,8.7,3540.9
+17,23,0,18,12,0,3,Ahmedabad,TransRail Lighting,644,7.9,5087.6
+19,22,2,5,1,0,2,Hyderabad,JSW Energy Ltd.,564,8.4,4737.6
+23,23,2,11,1,0,7,Noida,Kalpataru Power,542,8.2,4444.4
+16,22,3,15,12,0,1,Navi Mumbai,Adani Power Ltd.,827,9.3,7691.1
+15,23,0,3,1,0,11,Pune,L&T Transmission & Distribution,251,9.1,2284.1
+18,23,1,14,1,0,8,Ahmedabad,Power Grid Corp,652,7.9,5150.8
+11,23,3,6,1,0,11,Faridabad,Power Grid Corp,554,8.1,4487.4
+5,22,2,16,1,0,3,Navi Mumbai,Power Grid Corp,398,9.3,3701.4
+19,23,2,20,1,0,12,Mumbai,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,608,9.2,5593.6
+17,22,1,10,1,0,4,Vadodara,Kalpataru Power,556,7.8,4336.8
+15,22,1,5,1,0,2,Mumbai,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",416,9.2,3827.2
+19,22,3,3,12,0,9,Navi Mumbai,Indowind Energy,562,9.3,5226.6
+8,22,3,18,7,0,9,Hyderabad,Optibelt Power Transmission India Private Limited,532,8.4,4468.8
+14,22,1,4,12,0,8,Hyderabad,Neueon Towers / Sujana Towers Ltd.,505,8.4,4242
+11,23,1,20,1,0,2,New Delhi,Sunil Hitech Eng,555,8.5,4717.5
+14,22,0,18,1,0,4,Dahej,NHPC,505,7.6,3838
+15,22,1,8,1,0,1,Ratnagiri,Adani Power Ltd.,571,7.4,4225.4
+21,22,1,3,1,0,3,Mumbai,NTPC Pvt. Ltd.,405,9.2,3726
+16,22,1,20,12,0,4,Nagpur,Reliance Energy,793,8.9,7057.7
+15,23,2,18,1,0,4,Gurgaon,Tata Power Company Ltd.,536,8.3,4448.8
+19,22,2,16,1,0,4,New Delhi,Indowind Energy,700,8.5,5950
+6,23,2,11,1,0,8,Ratnagiri,Tata Power Company Ltd.,399,7.4,2952.6
+6,22,3,21,1,0,10,Ratnagiri,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,716,7.4,5298.4
+14,22,0,17,1,0,12,Pune,TransRail Lighting,574,9.1,5223.4
+8,22,1,3,1,0,5,Pune,L&T Transmission & Distribution,331,9.1,3012.1
+8,19,2,10,1,0,8,Chennai,TransRail Lighting,407,8.8,3581.6
+23,22,3,10,1,0,7,Vadodara,Guj Ind Power,581,7.8,4531.8
+16,23,3,10,1,0,2,Pune,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",591,9.1,5378.1
+21,23,0,5,1,0,1,Pune,SJVN Ltd.,490,9.1,4459
+20,22,2,6,1,0,11,Dahej,NLC India,403,7.6,3062.8
+19,22,0,8,1,0,9,Gurgaon,Orient Green,387,8.3,3212.1
+10,18,3,15,1,0,7,Navi Mumbai,Ringfeder Power Transmission India Pvt. Ltd.,513,9.3,4770.9
+10,21,3,11,1,0,6,Dahej,Neueon Towers / Sujana Towers Ltd.,515,7.6,3914
+20,22,0,20,1,0,5,Chennai,KEC International,691,8.8,6080.8
+13,22,1,11,1,0,11,Chennai,Ringfeder Power Transmission India Pvt. Ltd.,544,8.8,4787.2
+17,22,3,19,1,0,9,Hyderabad,Optibelt Power Transmission India Private Limited,701,8.4,5888.4
+13,23,1,16,1,0,8,Shimla,L&T Transmission & Distribution,483,7.7,3719.1
+6,20,0,18,1,0,2,Nagpur,Reliance Energy,335,8.9,2981.5
+13,22,3,19,1,0,11,Pune,Jyoti Structure,490,9.1,4459
+18,22,0,13,1,0,8,Hyderabad,Kalpataru Power,543,8.4,4561.2
+8,18,2,5,1,0,3,Ahmedabad,Kalpataru Power,290,7.9,2291
+14,22,1,22,1,0,3,Faridabad,Jaiprakash Power,566,8.1,4584.6
+17,23,2,20,1,0,8,Gurgaon,Torrent Power Ltd.,689,8.3,5718.7
+15,23,2,13,1,0,2,Nagpur,Orient Green,581,8.9,5170.9
+6,17,3,13,1,0,12,Nagpur,GE T&D India Limited,331,8.9,2945.9
+9,20,0,17,1,0,9,Shimla,Jyoti Structure,543,7.7,4181.1
+11,22,0,5,1,0,7,Hyderabad,Kalpataru Power,344,8.4,2889.6
+21,22,2,19,12,0,5,Noida,NLC India,717,8.2,5879.4
+7,17,0,15,1,0,2,Ratnagiri,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,406,7.4,3004.4
+19,23,3,16,1,0,12,Ahmedabad,NLC India,523,7.9,4131.7
+6,23,0,12,1,0,1,Mumbai,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),321,9.2,2953.2
+20,23,2,16,12,0,3,Chennai,Guj Ind Power,753,8.8,6626.4
+23,23,0,20,1,0,11,Ratnagiri,NHPC,506,7.4,3744.4
+22,22,2,11,1,0,1,Dahej,NTPC Pvt. Ltd.,473,7.6,3594.8
+22,23,0,7,12,0,3,Pune,L&T Transmission & Distribution,674,9.1,6133.4
+14,23,0,22,1,0,1,Ratnagiri,Power Grid Corp,449,7.4,3322.6
+22,23,0,6,1,0,11,Gurgaon,Reliance Power,548,8.3,4548.4
+7,18,2,19,1,0,3,Navi Mumbai,TransRail Lighting,486,9.3,4519.8
+21,23,3,22,1,0,12,Mumbai,Bonfiglioli Transmission Pvt. Ltd.,727,9.2,6688.4
+11,22,3,18,1,0,7,Faridabad,Jyoti Structure,577,8.1,4673.7
+14,23,1,13,12,0,5,Navi Mumbai,Guj Ind Power,529,9.3,4919.7
+18,22,0,8,1,0,11,Chennai,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",379,8.8,3335.2
+9,19,3,3,1,0,3,Mumbai,Bonfiglioli Transmission Pvt. Ltd.,353,9.2,3247.6
+15,23,1,18,12,0,9,Nagpur,L&T Transmission & Distribution,736,8.9,6550.4
+23,22,3,18,1,0,4,Faridabad,Sterlite Power Transmission Ltd,653,8.1,5289.3
+14,23,3,16,12,0,2,Kolkata,Reliance Power,534,8.7,4645.8
+14,22,1,10,1,0,2,Gurgaon,Sterlite Power Transmission Ltd,429,8.3,3560.7
+13,22,1,12,1,0,10,Gurgaon,KEC International,521,8.3,4324.3
+7,20,1,21,1,0,10,Noida,Jaiprakash Power,449,8.2,3681.8
+15,22,2,6,1,0,7,Hyderabad,Orient Green,569,8.4,4779.6
+10,19,0,9,7,0,6,Pune,Sterlite Power Transmission Ltd,369,9.1,3357.9
+23,22,0,12,1,0,12,Faridabad,Ringfeder Power Transmission India Pvt. Ltd.,417,8.1,3377.7
+5,21,3,16,7,0,3,Shimla,Orient Green,682,7.7,5251.4
+16,23,1,20,12,0,1,Chennai,NLC India,766,8.8,6740.8
+13,22,1,5,1,0,2,Vadodara,Guj Ind Power,298,7.8,2324.4
+23,23,1,15,1,0,11,Navi Mumbai,Tata Power Company Ltd.,591,9.3,5496.3
+15,23,1,10,1,0,6,Kolkata,Torrent Power Ltd.,573,8.7,4985.1
+7,23,1,5,7,0,3,Kolkata,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",568,8.7,4941.6
+13,23,1,4,1,0,12,Dahej,Sterlite Power Transmission Ltd,513,7.6,3898.8
+12,22,1,11,1,0,10,Chennai,L&T Transmission & Distribution,349,8.8,3071.2
+12,22,3,22,1,0,4,Ahmedabad,Sunil Hitech Eng,599,7.9,4732.1
+13,23,3,14,1,0,11,Hyderabad,KEC International,685,8.4,5754
+17,22,1,9,1,0,2,Hyderabad,Jyoti Structure,314,8.4,2637.6
+19,23,1,8,1,0,10,Mumbai,Kalpataru Power,555,9.2,5106
+19,22,3,14,12,0,10,Navi Mumbai,Ringfeder Power Transmission India Pvt. Ltd.,692,9.3,6435.6
+8,22,2,9,7,0,7,Mumbai,NLC India,432,9.2,3974.4
+5,18,0,7,7,0,10,Dahej,Adani Power Ltd.,307,7.6,2333.2
+9,19,2,17,1,0,4,Nagpur,Orient Green,380,8.9,3382
+14,22,3,3,1,0,9,Noida,Reliance Energy,434,8.2,3558.8
+23,22,3,9,1,0,12,Nagpur,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),485,8.9,4316.5
+10,23,1,22,1,0,6,Kolkata,Sterlite Power Transmission Ltd,565,8.7,4915.5
+7,17,1,15,1,0,9,Noida,Torrent Power Ltd.,305,8.2,2501
+20,22,0,5,1,0,12,Navi Mumbai,Indowind Energy,370,9.3,3441
+7,21,1,12,1,0,10,Vadodara,CESC,311,7.8,2425.8
+10,17,2,22,7,0,8,New Delhi,Torrent Power Ltd.,548,8.5,4658
+13,22,3,7,1,0,5,New Delhi,Sterlite Power Transmission Ltd,443,8.5,3765.5
+9,22,3,14,1,0,10,Dahej,Tata Power Company Ltd.,671,7.6,5099.6
+15,23,0,5,12,0,5,Nagpur,Bonfiglioli Transmission Pvt. Ltd.,584,8.9,5197.6
+21,22,2,14,1,0,6,Vadodara,Reliance Power,643,7.8,5015.4
+15,23,2,15,12,0,7,Ahmedabad,NTPC Pvt. Ltd.,538,7.9,4250.2
+7,21,1,16,7,0,11,Chennai,Reliance Power,423,8.8,3722.4
+18,22,3,11,1,0,1,Shimla,KEC International,538,7.7,4142.6
+18,22,1,14,1,0,6,Dahej,Reliance Power,539,7.6,4096.4
+20,22,3,11,1,0,8,New Delhi,JSW Energy Ltd.,629,8.5,5346.5
+7,22,0,7,1,0,1,Chennai,Neueon Towers / Sujana Towers Ltd.,302,8.8,2657.6
+10,23,0,22,1,0,10,Ahmedabad,Jyoti Structure,657,7.9,5190.3
+15,22,3,13,12,0,6,Mumbai,TransRail Lighting,682,9.2,6274.4
+10,19,3,5,7,0,2,Nagpur,Sterlite Power Transmission Ltd,390,8.9,3471
+6,22,1,15,1,0,2,Pune,JSW Energy Ltd.,513,9.1,4668.3
+5,22,1,14,1,0,10,Navi Mumbai,L&T Transmission & Distribution,510,9.3,4743
+8,18,1,7,1,0,12,New Delhi,NHPC,212,8.5,1802
+17,22,2,12,1,0,8,New Delhi,Optibelt Power Transmission India Private Limited,615,8.5,5227.5
+12,22,2,4,1,0,2,New Delhi,Torrent Power Ltd.,377,8.5,3204.5
+11,23,3,7,1,0,5,Gurgaon,Guj Ind Power,623,8.3,5170.9
+21,22,2,22,1,0,3,New Delhi,SJVN Ltd.,775,8.5,6587.5
+12,23,0,18,1,0,2,Vadodara,Guj Ind Power,465,7.8,3627
+9,22,2,9,1,0,8,Faridabad,JSW Energy Ltd.,527,8.1,4268.7
+5,19,2,7,1,0,1,Gurgaon,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",256,8.3,2124.8
+22,22,1,4,1,0,3,Faridabad,Ringfeder Power Transmission India Pvt. Ltd.,388,8.1,3142.8
+14,22,3,20,1,0,7,Shimla,Tata Power Company Ltd.,658,7.7,5066.6
+15,22,3,15,12,0,5,Chennai,Neueon Towers / Sujana Towers Ltd.,625,8.8,5500
+11,22,2,19,1,0,8,New Delhi,Neueon Towers / Sujana Towers Ltd.,461,8.5,3918.5
+14,22,0,13,1,0,12,Gurgaon,TransRail Lighting,485,8.3,4025.5
+11,22,0,11,12,0,2,Vadodara,TransRail Lighting,357,7.8,2784.6
+16,23,1,16,1,0,4,Ahmedabad,NTPC Pvt. Ltd.,663,7.9,5237.7
+23,22,2,22,12,0,5,Gurgaon,JSW Energy Ltd.,913,8.3,7577.9
+17,23,3,10,12,0,4,Dahej,Indowind Energy,673,7.6,5114.8
+14,22,1,16,1,0,5,Faridabad,L&T Transmission & Distribution,492,8.1,3985.2
+7,21,2,5,1,0,11,Mumbai,Jaiprakash Power,348,9.2,3201.6
+21,22,2,11,1,0,7,Kolkata,NTPC Pvt. Ltd.,666,8.7,5794.2
+23,23,0,9,12,0,9,Mumbai,GE T&D India Limited,607,9.2,5584.4
+9,21,0,21,1,0,3,Gurgaon,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),419,8.3,3477.7
+5,18,2,20,1,0,8,Hyderabad,Unitech Power Transmission Ltd.,426,8.4,3578.4
+16,22,2,3,12,0,4,Noida,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",614,8.2,5034.8
+11,22,1,15,1,0,1,Vadodara,SJVN Ltd.,596,7.8,4648.8
+9,19,0,12,1,0,7,Noida,Jyoti Structure,501,8.2,4108.2
+6,19,2,9,1,0,2,Ahmedabad,SJVN Ltd.,301,7.9,2377.9
+20,23,1,8,1,0,12,Pune,Bonfiglioli Transmission Pvt. Ltd.,566,9.1,5150.6
+17,22,2,4,12,0,11,Navi Mumbai,Guj Ind Power,564,9.3,5245.2
+12,23,1,19,1,0,6,Faridabad,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),482,8.1,3904.2
+11,23,2,12,1,0,9,Dahej,Reliance Energy,544,7.6,4134.4
+5,23,1,17,7,0,9,Navi Mumbai,Optibelt Power Transmission India Private Limited,541,9.3,5031.3
+5,19,2,5,7,0,4,Ratnagiri,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,280,7.4,2072
+5,18,0,9,1,0,12,Shimla,Jyoti Structure,386,7.7,2972.2
+13,22,2,17,1,0,5,Mumbai,NHPC,686,9.2,6311.2
+8,23,2,20,1,0,3,Navi Mumbai,Ringfeder Power Transmission India Pvt. Ltd.,522,9.3,4854.6
+10,17,3,20,1,0,8,New Delhi,Sunil Hitech Eng,424,8.5,3604
+5,17,1,3,1,0,2,Hyderabad,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",275,8.4,2310
+22,23,3,12,1,0,1,Pune,Tata Power Company Ltd.,700,9.1,6370
+14,23,1,20,1,0,7,Gurgaon,Reliance Energy,620,8.3,5146
+19,23,0,22,1,0,5,Kolkata,Orient Green,594,8.7,5167.8
+7,18,1,12,1,0,2,Pune,GE T&D India Limited,407,9.1,3703.7
+22,23,1,20,12,0,12,Faridabad,NTPC Pvt. Ltd.,707,8.1,5726.7
+10,23,1,17,1,0,10,Mumbai,GE T&D India Limited,444,9.2,4084.8
+18,23,0,13,1,0,4,Faridabad,Jaiprakash Power,420,8.1,3402
+7,22,3,12,1,0,12,Navi Mumbai,SJVN Ltd.,636,9.3,5914.8
+9,18,1,12,1,0,8,Ahmedabad,Optibelt Power Transmission India Private Limited,454,7.9,3586.6
+11,23,1,6,1,0,8,Ahmedabad,Sterlite Power Transmission Ltd,459,7.9,3626.1
+20,23,3,12,1,0,8,Ratnagiri,Sunil Hitech Eng,566,7.4,4188.4
+15,23,2,18,12,0,6,Vadodara,Bonfiglioli Transmission Pvt. Ltd.,544,7.8,4243.2
+15,22,0,5,1,0,11,Gurgaon,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,303,8.3,2514.9
+16,22,0,4,1,0,6,Ratnagiri,L&T Transmission & Distribution,349,7.4,2582.6
+6,23,1,5,1,0,6,Navi Mumbai,Tata Power Company Ltd.,327,9.3,3041.1
+9,22,2,20,1,0,1,Dahej,Indowind Energy,504,7.6,3830.4
+21,23,0,10,12,0,4,Kolkata,Torrent Power Ltd.,605,8.7,5263.5
+18,22,3,21,1,0,3,Nagpur,Sunil Hitech Eng,742,8.9,6603.8
+9,18,3,14,7,0,11,Nagpur,NTPC Pvt. Ltd.,604,8.9,5375.6
+18,22,3,19,1,0,3,Pune,Power Grid Corp,751,9.1,6834.1
+21,23,1,11,1,0,12,Ahmedabad,GE T&D India Limited,661,7.9,5221.9
+13,22,2,22,1,0,3,New Delhi,Sterlite Power Transmission Ltd,608,8.5,5168
+18,23,0,6,12,0,12,Ratnagiri,Bonfiglioli Transmission Pvt. Ltd.,682,7.4,5046.8
+16,22,2,8,12,0,4,Chennai,Jaiprakash Power,488,8.8,4294.4
+6,23,3,18,1,0,5,Nagpur,Reliance Energy,442,8.9,3933.8
+7,22,0,11,1,0,5,Hyderabad,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,366,8.4,3074.4
+16,23,0,13,12,0,10,Vadodara,Ringfeder Power Transmission India Pvt. Ltd.,678,7.8,5288.4
+16,22,1,14,1,0,11,Vadodara,Kalpataru Power,413,7.8,3221.4
+16,23,3,6,1,0,10,Nagpur,GE T&D India Limited,412,8.9,3666.8
+23,22,0,18,1,0,6,Chennai,Indowind Energy,451,8.8,3968.8
+21,22,2,19,12,0,6,Chennai,Sunil Hitech Eng,756,8.8,6652.8
+6,19,2,22,1,0,7,Ahmedabad,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",428,7.9,3381.2
+22,23,0,10,1,0,6,Hyderabad,Indowind Energy,417,8.4,3502.8
+23,23,0,9,1,0,12,Nagpur,Guj Ind Power,397,8.9,3533.3
+8,21,2,5,1,0,12,Mumbai,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,358,9.2,3293.6
+9,22,3,11,1,0,2,Dahej,Tata Power Company Ltd.,504,7.6,3830.4
+21,23,1,9,1,0,11,Pune,Sterlite Power Transmission Ltd,418,9.1,3803.8
+10,18,3,22,1,0,2,Vadodara,Optibelt Power Transmission India Private Limited,437,7.8,3408.6
+19,23,0,16,12,0,12,Dahej,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),533,7.6,4050.8
+5,23,2,21,7,0,12,Dahej,Adani Power Ltd.,590,7.6,4484
+19,22,3,11,1,0,12,Navi Mumbai,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,632,9.3,5877.6
+13,22,2,10,1,0,12,Faridabad,Torrent Power Ltd.,595,8.1,4819.5
+17,23,1,19,1,0,2,Chennai,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,651,8.8,5728.8
+21,22,0,12,1,0,4,Ahmedabad,L&T Transmission & Distribution,456,7.9,3602.4
+16,23,2,13,1,0,4,Hyderabad,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",638,8.4,5359.2
+17,23,1,8,1,0,12,Ahmedabad,Orient Green,559,7.9,4416.1
+22,22,0,15,1,0,3,Vadodara,Ringfeder Power Transmission India Pvt. Ltd.,592,7.8,4617.6
+19,22,2,3,1,0,9,Ahmedabad,Reliance Energy,589,7.9,4653.1
+6,22,2,19,1,0,11,Vadodara,L&T Transmission & Distribution,432,7.8,3369.6
+15,23,2,19,1,0,7,Pune,Unitech Power Transmission Ltd.,731,9.1,6652.1
+13,23,0,10,12,0,7,New Delhi,Sterlite Power Transmission Ltd,615,8.5,5227.5
+22,23,2,14,1,0,8,Faridabad,KEC International,624,8.1,5054.4
+12,23,1,20,12,0,3,Shimla,Optibelt Power Transmission India Private Limited,739,7.7,5690.3
+23,22,0,17,1,0,8,Pune,CESC,675,9.1,6142.5
+19,22,1,13,1,0,7,Faridabad,Sterlite Power Transmission Ltd,429,8.1,3474.9
+8,20,3,16,1,0,10,Ahmedabad,Bonfiglioli Transmission Pvt. Ltd.,535,7.9,4226.5
+14,22,1,21,1,0,2,Navi Mumbai,NHPC,511,9.3,4752.3
+21,22,2,4,1,0,2,New Delhi,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",430,8.5,3655
+10,19,0,10,1,0,12,Dahej,Kalpataru Power,391,7.6,2971.6
+16,23,3,20,1,0,6,Shimla,Sunil Hitech Eng,566,7.7,4358.2
+12,23,1,8,1,0,1,Faridabad,Ringfeder Power Transmission India Pvt. Ltd.,572,8.1,4633.2
+12,23,0,10,1,0,7,Chennai,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,543,8.8,4778.4
+12,23,3,17,1,0,4,Ahmedabad,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),592,7.9,4676.8
+16,23,0,21,1,0,6,Vadodara,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),545,7.8,4251
+9,18,2,17,7,0,1,Noida,Reliance Power,438,8.2,3591.6
+22,22,0,7,12,0,4,Hyderabad,NHPC,673,8.4,5653.2
+6,23,3,13,1,0,5,Chennai,Tata Power Company Ltd.,477,8.8,4197.6
+9,18,2,21,7,0,2,New Delhi,Kalpataru Power,424,8.5,3604
+9,23,3,6,1,0,8,Faridabad,Bonfiglioli Transmission Pvt. Ltd.,532,8.1,4309.2
+8,20,1,5,1,0,11,Shimla,NLC India,216,7.7,1663.2
+14,22,0,7,12,0,5,Faridabad,Bonfiglioli Transmission Pvt. Ltd.,474,8.1,3839.4
+21,22,2,13,1,0,5,Shimla,KEC International,672,7.7,5174.4
+15,22,3,8,1,0,3,Nagpur,Orient Green,553,8.9,4921.7
+21,22,1,18,12,0,5,Nagpur,Tata Power Company Ltd.,682,8.9,6069.8
+12,22,2,14,1,0,5,New Delhi,Reliance Power,550,8.5,4675
+7,20,2,4,1,0,6,Nagpur,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,314,8.9,2794.6
+20,22,0,14,1,0,4,Pune,NLC India,410,9.1,3731
+15,23,3,7,1,0,7,New Delhi,SJVN Ltd.,651,8.5,5533.5
+22,23,3,20,1,0,12,Ratnagiri,L&T Transmission & Distribution,655,7.4,4847
+19,22,2,5,1,0,5,Gurgaon,Neueon Towers / Sujana Towers Ltd.,380,8.3,3154
+7,19,3,22,1,0,10,Faridabad,NLC India,666,8.1,5394.6
+8,20,2,6,7,0,6,Ratnagiri,KEC International,397,7.4,2937.8
+11,23,3,19,1,0,5,Vadodara,NLC India,712,7.8,5553.6
+7,18,0,8,1,0,4,Chennai,CESC,217,8.8,1909.6
+15,22,3,18,1,0,4,Shimla,Power Grid Corp,668,7.7,5143.6
+19,22,3,5,12,0,8,Ratnagiri,Reliance Energy,625,7.4,4625
+17,22,1,11,1,0,5,Faridabad,NLC India,573,8.1,4641.3
+19,22,3,7,1,0,4,Nagpur,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),384,8.9,3417.6
+5,19,3,15,1,0,10,Navi Mumbai,NHPC,356,9.3,3310.8
+15,23,1,12,1,0,6,Navi Mumbai,GE T&D India Limited,587,9.3,5459.1
+9,22,2,14,1,0,6,Ahmedabad,Jyoti Structure,593,7.9,4684.7
+8,23,0,8,1,0,3,Dahej,Bonfiglioli Transmission Pvt. Ltd.,292,7.6,2219.2
+9,19,3,6,1,0,3,Faridabad,Reliance Power,467,8.1,3782.7
+15,22,1,11,1,0,6,Nagpur,Unitech Power Transmission Ltd.,447,8.9,3978.3
+17,23,1,17,1,0,1,Mumbai,KEC International,618,9.2,5685.6
+11,23,0,9,1,0,9,Gurgaon,Power Grid Corp,442,8.3,3668.6
+12,23,1,7,1,0,7,Navi Mumbai,Power Grid Corp,534,9.3,4966.2
+15,22,0,12,1,0,12,Noida,Orient Green,463,8.2,3796.6
+5,17,1,10,1,0,4,New Delhi,Orient Green,404,8.5,3434
+18,22,0,21,1,0,1,Shimla,Orient Green,554,7.7,4265.8
+10,18,3,15,1,0,2,Ahmedabad,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),520,7.9,4108
+15,22,2,19,1,0,9,Ratnagiri,Reliance Power,500,7.4,3700
+14,23,0,19,12,0,10,Mumbai,Reliance Power,534,9.2,4912.8
+22,23,2,15,1,0,3,Ahmedabad,Reliance Energy,595,7.9,4700.5
+12,22,3,6,1,0,2,Kolkata,Reliance Energy,435,8.7,3784.5
+10,20,3,11,7,0,1,Pune,Orient Green,672,9.1,6115.2
+15,23,2,6,1,0,5,Mumbai,Optibelt Power Transmission India Private Limited,506,9.2,4655.2
+7,20,1,19,1,0,5,Noida,Adani Power Ltd.,349,8.2,2861.8
+8,19,2,20,1,0,6,Shimla,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),423,7.7,3257.1
+8,21,0,17,1,0,3,Kolkata,Bonfiglioli Transmission Pvt. Ltd.,513,8.7,4463.1
+21,22,3,6,1,0,4,Shimla,Unitech Power Transmission Ltd.,623,7.7,4797.1
+19,22,0,9,12,0,5,Nagpur,Jyoti Structure,683,8.9,6078.7
+23,22,0,19,1,0,5,Pune,JSW Energy Ltd.,640,9.1,5824
+12,23,3,9,1,0,2,Gurgaon,Ringfeder Power Transmission India Pvt. Ltd.,496,8.3,4116.8
+13,23,1,15,12,0,11,Kolkata,Jyoti Structure,546,8.7,4750.2
+22,22,0,11,1,0,10,New Delhi,L&T Transmission & Distribution,607,8.5,5159.5
+21,23,1,15,12,0,4,Dahej,Jaiprakash Power,618,7.6,4696.8
+11,23,3,20,1,0,8,Ratnagiri,Bonfiglioli Transmission Pvt. Ltd.,632,7.4,4676.8
+23,22,0,9,1,0,11,Noida,SJVN Ltd.,458,8.2,3755.6
+7,23,1,12,7,0,5,Shimla,CESC,611,7.7,4704.7
+13,22,2,20,12,0,5,Navi Mumbai,Sterlite Power Transmission Ltd,585,9.3,5440.5
+19,23,3,19,1,0,10,Hyderabad,Kalpataru Power,557,8.4,4678.8
+20,23,3,4,1,0,2,Gurgaon,Neueon Towers / Sujana Towers Ltd.,574,8.3,4764.2
+11,22,0,4,12,0,1,Nagpur,NLC India,596,8.9,5304.4
+7,19,3,14,1,0,4,Navi Mumbai,JSW Energy Ltd.,559,9.3,5198.7
+11,23,0,18,1,0,4,Hyderabad,Jyoti Structure,529,8.4,4443.6
+12,22,1,18,1,0,2,Mumbai,Unitech Power Transmission Ltd.,591,9.2,5437.2
+9,19,3,17,1,0,7,Pune,NTPC Pvt. Ltd.,396,9.1,3603.6
+9,18,2,14,7,0,8,Pune,Sterlite Power Transmission Ltd,449,9.1,4085.9
+5,23,1,11,1,0,10,Gurgaon,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,571,8.3,4739.3
+18,23,3,6,1,0,1,Hyderabad,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,599,8.4,5031.6
+10,19,2,12,1,0,6,Pune,Power Grid Corp,301,9.1,2739.1
+21,23,0,21,1,0,3,Kolkata,Optibelt Power Transmission India Private Limited,478,8.7,4158.6
+12,23,1,11,1,0,1,Chennai,Jyoti Structure,477,8.8,4197.6
+5,20,0,14,1,0,7,Noida,Guj Ind Power,492,8.2,4034.4
+6,22,2,9,1,0,6,Nagpur,Orient Green,569,8.9,5064.1
+20,22,1,10,1,0,11,Shimla,NHPC,611,7.7,4704.7
+6,17,0,15,1,0,12,Pune,KEC International,445,9.1,4049.5
+15,22,2,10,1,0,5,Gurgaon,NTPC Pvt. Ltd.,543,8.3,4506.9
+14,23,0,20,1,0,9,Vadodara,Unitech Power Transmission Ltd.,547,7.8,4266.6
+8,23,2,22,1,0,7,Kolkata,Bonfiglioli Transmission Pvt. Ltd.,608,8.7,5289.6
+18,22,2,7,12,0,5,Chennai,Optibelt Power Transmission India Private Limited,588,8.8,5174.4
+11,23,1,8,1,0,11,Noida,L&T Transmission & Distribution,510,8.2,4182
+9,18,0,21,1,0,8,Noida,JSW Energy Ltd.,327,8.2,2681.4
+18,23,2,7,1,0,11,Gurgaon,CESC,470,8.3,3901
+22,22,0,14,1,0,3,Nagpur,JSW Energy Ltd.,411,8.9,3657.9
+18,22,2,14,12,0,8,Mumbai,L&T Transmission & Distribution,577,9.2,5308.4
+19,22,3,16,1,0,11,Shimla,Reliance Energy,710,7.7,5467
+23,22,2,7,1,0,11,Gurgaon,NTPC Pvt. Ltd.,479,8.3,3975.7
+10,18,3,16,1,0,5,Nagpur,GE T&D India Limited,405,8.9,3604.5
+13,22,1,13,12,0,9,Vadodara,Jyoti Structure,685,7.8,5343
+5,18,1,6,7,0,10,Ahmedabad,Orient Green,333,7.9,2630.7
+15,23,0,3,1,0,6,Gurgaon,Optibelt Power Transmission India Private Limited,266,8.3,2207.8
+10,20,3,5,1,0,1,Shimla,JSW Energy Ltd.,403,7.7,3103.1
+12,22,0,6,1,0,1,Kolkata,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),386,8.7,3358.2
+8,23,2,8,1,0,7,Nagpur,Orient Green,554,8.9,4930.6
+16,22,3,14,1,0,10,Pune,Optibelt Power Transmission India Private Limited,470,9.1,4277
+7,17,1,21,1,0,2,Faridabad,GE T&D India Limited,432,8.1,3499.2
+9,21,0,17,1,0,9,Navi Mumbai,Adani Power Ltd.,387,9.3,3599.1
+16,22,1,10,1,0,5,Dahej,Tata Power Company Ltd.,441,7.6,3351.6
+22,22,2,12,1,0,5,Shimla,Reliance Energy,666,7.7,5128.2
+5,19,0,4,1,0,3,Pune,Optibelt Power Transmission India Private Limited,414,9.1,3767.4
+17,23,1,5,1,0,6,Nagpur,Unitech Power Transmission Ltd.,437,8.9,3889.3
+20,23,2,20,1,0,4,Ahmedabad,Unitech Power Transmission Ltd.,619,7.9,4890.1
+15,22,1,6,12,0,9,Dahej,CESC,556,7.6,4225.6
+18,23,2,5,1,0,9,Nagpur,Sunil Hitech Eng,467,8.9,4156.3
+17,22,3,9,1,0,5,Vadodara,Jyoti Structure,660,7.8,5148
+12,23,2,7,12,0,8,Hyderabad,NHPC,564,8.4,4737.6
+7,20,0,5,1,0,2,Gurgaon,Sterlite Power Transmission Ltd,328,8.3,2722.4
+13,23,1,3,1,0,10,Navi Mumbai,CESC,311,9.3,2892.3
+21,23,2,16,1,0,3,Vadodara,KEC International,483,7.8,3767.4
+9,18,0,4,7,0,6,Noida,Guj Ind Power,268,8.2,2197.6
+15,23,3,14,12,0,12,Vadodara,Optibelt Power Transmission India Private Limited,812,7.8,6333.6
+17,23,3,12,1,0,11,Kolkata,Kalpataru Power,572,8.7,4976.4
+13,22,2,14,1,0,2,Noida,JSW Energy Ltd.,549,8.2,4501.8
+17,23,1,12,12,0,9,Navi Mumbai,NLC India,501,9.3,4659.3
+17,22,3,15,1,0,2,Ratnagiri,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),615,7.4,4551
+20,22,3,6,1,0,5,Hyderabad,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,414,8.4,3477.6
+21,23,0,21,1,0,11,Mumbai,Power Grid Corp,607,9.2,5584.4
+17,22,2,21,1,0,1,Navi Mumbai,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),754,9.3,7012.2
+11,22,1,11,1,0,3,Mumbai,NHPC,400,9.2,3680
+21,23,2,6,1,0,11,Faridabad,Sterlite Power Transmission Ltd,548,8.1,4438.8
+8,20,1,11,1,0,8,Ahmedabad,Bonfiglioli Transmission Pvt. Ltd.,414,7.9,3270.6
+15,22,1,8,1,0,9,Nagpur,Tata Power Company Ltd.,460,8.9,4094
+19,23,3,15,12,0,11,Vadodara,Tata Power Company Ltd.,657,7.8,5124.6
+12,22,0,21,1,0,5,Faridabad,Kalpataru Power,536,8.1,4341.6
+10,23,2,19,1,0,4,Shimla,NLC India,472,7.7,3634.4
+11,22,2,7,12,0,9,Chennai,Optibelt Power Transmission India Private Limited,584,8.8,5139.2
+15,23,2,14,1,0,9,Ratnagiri,Jyoti Structure,679,7.4,5024.6
+9,20,1,5,1,0,4,Mumbai,JSW Energy Ltd.,309,9.2,2842.8
+21,23,0,12,1,0,1,Nagpur,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,463,8.9,4120.7
+13,22,2,3,1,0,11,Dahej,CESC,318,7.6,2416.8
+10,21,1,13,1,0,10,New Delhi,GE T&D India Limited,425,8.5,3612.5
+23,23,0,11,1,0,10,Noida,Ringfeder Power Transmission India Pvt. Ltd.,568,8.2,4657.6
+11,22,2,11,1,0,7,Gurgaon,Neueon Towers / Sujana Towers Ltd.,361,8.3,2996.3
+22,22,2,10,1,0,2,Nagpur,Bonfiglioli Transmission Pvt. Ltd.,578,8.9,5144.2
+10,20,2,22,1,0,2,Shimla,Jaiprakash Power,373,7.7,2872.1
+7,18,1,22,1,0,6,Vadodara,Ringfeder Power Transmission India Pvt. Ltd.,596,7.8,4648.8
+9,18,3,13,7,0,10,Kolkata,NLC India,659,8.7,5733.3
+13,22,1,5,12,0,6,Ahmedabad,Torrent Power Ltd.,536,7.9,4234.4
+9,22,1,6,7,0,12,New Delhi,Ringfeder Power Transmission India Pvt. Ltd.,483,8.5,4105.5
+20,23,3,15,1,0,8,Noida,JSW Energy Ltd.,512,8.2,4198.4
+10,20,0,8,1,0,8,Gurgaon,SJVN Ltd.,293,8.3,2431.9
+15,22,0,21,1,0,5,Mumbai,Tata Power Company Ltd.,477,9.2,4388.4
+21,22,0,5,1,0,4,Dahej,KEC International,383,7.6,2910.8
+11,22,1,11,1,0,12,Navi Mumbai,NLC India,413,9.3,3840.9
+22,22,3,5,1,0,5,New Delhi,Adani Power Ltd.,593,8.5,5040.5
+14,22,2,9,1,0,2,Nagpur,KEC International,531,8.9,4725.9
+10,23,3,14,1,0,12,Mumbai,Power Grid Corp,652,9.2,5998.4
+8,23,1,19,1,0,1,Dahej,TransRail Lighting,661,7.6,5023.6
+11,22,0,15,12,0,8,Nagpur,Kalpataru Power,624,8.9,5553.6
+19,23,0,5,12,0,5,Ahmedabad,Reliance Energy,503,7.9,3973.7
+17,23,3,16,1,0,4,New Delhi,KEC International,469,8.5,3986.5
+7,19,0,16,1,0,2,Kolkata,Jyoti Structure,453,8.7,3941.1
+10,18,1,11,1,0,9,Hyderabad,Jaiprakash Power,399,8.4,3351.6
+15,23,0,14,12,0,5,Vadodara,Reliance Energy,550,7.8,4290
+11,23,1,19,12,0,9,Chennai,Power Grid Corp,634,8.8,5579.2
+15,22,2,4,1,0,5,Noida,Torrent Power Ltd.,525,8.2,4305
+20,22,1,19,1,0,12,Hyderabad,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",697,8.4,5854.8
+8,19,0,11,7,0,5,Ahmedabad,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",465,7.9,3673.5
+22,22,0,20,1,0,1,Chennai,CESC,654,8.8,5755.2
+15,22,0,14,1,0,9,Mumbai,Reliance Energy,598,9.2,5501.6
+23,22,2,9,1,0,6,Vadodara,Power Grid Corp,614,7.8,4789.2
+6,18,3,21,1,0,11,Mumbai,Orient Green,406,9.2,3735.2
+20,22,0,22,12,0,10,Mumbai,Kalpataru Power,754,9.2,6936.8
+13,22,3,19,12,0,6,Shimla,Indowind Energy,750,7.7,5775
+9,17,3,18,1,0,10,Ahmedabad,Torrent Power Ltd.,517,7.9,4084.3
+12,22,2,22,1,0,11,Chennai,NHPC,588,8.8,5174.4
+21,23,2,18,1,0,7,Chennai,Reliance Energy,735,8.8,6468
+20,22,3,9,1,0,5,Ahmedabad,Unitech Power Transmission Ltd.,533,7.9,4210.7
+16,22,3,17,1,0,5,Pune,KEC International,641,9.1,5833.1
+9,20,1,14,7,0,9,New Delhi,Orient Green,527,8.5,4479.5
+22,23,3,8,12,0,3,New Delhi,Jyoti Structure,764,8.5,6494
+16,22,2,9,12,0,11,New Delhi,Reliance Energy,493,8.5,4190.5
+5,23,2,6,1,0,10,Hyderabad,NHPC,419,8.4,3519.6
+14,22,1,5,1,0,12,Shimla,Neueon Towers / Sujana Towers Ltd.,411,7.7,3164.7
+7,23,2,18,1,0,3,New Delhi,Indowind Energy,662,8.5,5627
+20,22,0,13,1,0,7,Chennai,KEC International,460,8.8,4048
+10,19,2,3,7,0,11,Mumbai,Bonfiglioli Transmission Pvt. Ltd.,326,9.2,2999.2
+11,22,3,8,1,0,1,Vadodara,Sterlite Power Transmission Ltd,479,7.8,3736.2
+7,21,0,5,1,0,1,New Delhi,Sterlite Power Transmission Ltd,417,8.5,3544.5
+8,21,1,15,1,0,4,Nagpur,Reliance Power,571,8.9,5081.9
+16,23,1,3,12,0,6,Ahmedabad,Torrent Power Ltd.,626,7.9,4945.4
+21,23,3,18,1,0,4,Faridabad,Unitech Power Transmission Ltd.,519,8.1,4203.9
+12,23,1,7,1,0,9,Hyderabad,Unitech Power Transmission Ltd.,459,8.4,3855.6
+19,23,1,14,1,0,1,Ahmedabad,NTPC Pvt. Ltd.,651,7.9,5142.9
+10,17,2,12,1,0,3,Nagpur,Jyoti Structure,295,8.9,2625.5
+14,23,3,17,1,0,8,Gurgaon,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,728,8.3,6042.4
+5,18,3,14,1,0,10,Noida,Jyoti Structure,403,8.2,3304.6
+8,18,0,20,7,0,8,Dahej,Jaiprakash Power,395,7.6,3002
+8,23,0,22,1,0,10,Hyderabad,Ringfeder Power Transmission India Pvt. Ltd.,457,8.4,3838.8
+17,23,1,13,1,0,2,Navi Mumbai,Indowind Energy,354,9.3,3292.2
+17,22,3,4,1,0,12,New Delhi,Torrent Power Ltd.,593,8.5,5040.5
+13,22,1,10,1,0,10,Hyderabad,Adani Power Ltd.,527,8.4,4426.8
+12,22,0,8,1,0,11,Chennai,Reliance Power,332,8.8,2921.6
+10,20,0,12,1,0,8,Navi Mumbai,GE T&D India Limited,366,9.3,3403.8
+16,22,3,20,1,0,4,Kolkata,Kalpataru Power,626,8.7,5446.2
+6,17,3,15,1,0,10,Vadodara,Sunil Hitech Eng,440,7.8,3432
+7,21,1,19,1,0,6,Navi Mumbai,Neueon Towers / Sujana Towers Ltd.,354,9.3,3292.2
+12,22,2,4,1,0,2,Shimla,GE T&D India Limited,357,7.7,2748.9
+20,22,2,17,1,0,8,Shimla,Kalpataru Power,565,7.7,4350.5
+9,20,0,17,7,0,12,Faridabad,Jaiprakash Power,556,8.1,4503.6
+12,23,1,22,1,0,11,Faridabad,Power Grid Corp,459,8.1,3717.9
+9,21,3,15,1,0,6,Mumbai,Neueon Towers / Sujana Towers Ltd.,399,9.2,3670.8
+8,23,3,9,1,0,3,Dahej,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),526,7.6,3997.6
+15,23,1,21,1,0,2,Gurgaon,JSW Energy Ltd.,592,8.3,4913.6
+6,17,2,14,1,0,7,Faridabad,Orient Green,395,8.1,3199.5
+10,19,3,22,7,0,12,Ratnagiri,NTPC Pvt. Ltd.,546,7.4,4040.4
+10,17,2,20,7,0,9,Ratnagiri,Orient Green,552,7.4,4084.8
+16,22,3,3,1,0,12,Mumbai,Torrent Power Ltd.,601,9.2,5529.2
+21,23,0,6,1,0,12,Chennai,Orient Green,580,8.8,5104
+20,23,1,16,1,0,4,Gurgaon,Kalpataru Power,699,8.3,5801.7
+9,20,3,21,1,0,4,Pune,Bonfiglioli Transmission Pvt. Ltd.,582,9.1,5296.2
+14,23,3,16,1,0,11,Ahmedabad,CESC,580,7.9,4582
+21,22,3,21,1,0,7,Chennai,KEC International,689,8.8,6063.2
+16,22,3,14,12,0,10,Chennai,NLC India,719,8.8,6327.2
+8,23,3,11,7,0,5,Mumbai,NLC India,469,9.2,4314.8
+14,23,3,15,1,0,1,Dahej,Adani Power Ltd.,564,7.6,4286.4
+5,21,0,5,1,0,10,Shimla,Reliance Power,316,7.7,2433.2
+13,23,2,11,1,0,1,Nagpur,NLC India,396,8.9,3524.4
+20,22,3,6,12,0,11,Pune,Ringfeder Power Transmission India Pvt. Ltd.,711,9.1,6470.1
+17,23,3,7,1,0,6,Noida,Torrent Power Ltd.,513,8.2,4206.6
+23,22,1,9,12,0,1,Pune,GE T&D India Limited,531,9.1,4832.1
+13,22,3,18,1,0,4,Mumbai,Jyoti Structure,717,9.2,6596.4
+16,22,1,15,1,0,1,Pune,Ringfeder Power Transmission India Pvt. Ltd.,640,9.1,5824
+16,22,0,14,1,0,1,Ahmedabad,GE T&D India Limited,414,7.9,3270.6
+23,22,3,11,1,0,5,Noida,Adani Power Ltd.,524,8.2,4296.8
+15,23,2,16,1,0,11,Vadodara,Reliance Energy,490,7.8,3822
+20,23,1,20,12,0,10,Dahej,CESC,845,7.6,6422
+22,23,0,19,1,0,8,New Delhi,Tata Power Company Ltd.,601,8.5,5108.5
+9,20,0,20,1,0,9,Dahej,Unitech Power Transmission Ltd.,549,7.6,4172.4
+18,22,2,20,1,0,5,Kolkata,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,506,8.7,4402.2
+8,18,2,11,1,0,5,New Delhi,"Maha Transco – Maharashtra State Electricity Transmission Co, Ltd.",435,8.5,3697.5
+22,23,1,13,12,0,10,Mumbai,GE T&D India Limited,795,9.2,7314
+8,23,2,5,1,0,9,Pune,Torrent Power Ltd.,479,9.1,4358.9
+22,22,3,5,1,0,3,Hyderabad,TransRail Lighting,585,8.4,4914
+19,23,0,3,1,0,12,Faridabad,Tata Power Company Ltd.,386,8.1,3126.6
+21,23,3,7,1,0,7,New Delhi,NTPC Pvt. Ltd.,668,8.5,5678
+9,22,3,11,7,0,7,Ratnagiri,SJVN Ltd.,545,7.4,4033
+15,23,3,6,1,0,7,Gurgaon,Orient Green,530,8.3,4399
+16,23,2,5,1,0,8,Noida,Reliance Energy,588,8.2,4821.6
+9,20,2,12,7,0,9,Hyderabad,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),605,8.4,5082
+12,22,2,21,1,0,7,Chennai,Optibelt Power Transmission India Private Limited,559,8.8,4919.2
+18,22,1,11,1,0,4,Hyderabad,KEC International,489,8.4,4107.6
+20,22,0,19,1,0,9,Mumbai,Ratnagiri Gas and Power Pvt. Ltd. (RGPPL),638,9.2,5869.6
+20,23,2,14,12,0,2,Noida,L&T Transmission & Distribution,631,8.2,5174.2
+14,23,0,17,1,0,12,Navi Mumbai,L&T Transmission & Distribution,602,9.3,5598.6
+9,20,1,12,1,0,7,Chennai,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,389,8.8,3423.2
+19,22,1,8,1,0,8,Ratnagiri,Neueon Towers / Sujana Towers Ltd.,364,7.4,2693.6
+7,20,2,6,7,0,2,Shimla,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,473,7.7,3642.1
+10,18,2,8,7,0,6,Noida,L&T Transmission & Distribution,559,8.2,4583.8
+20,22,0,21,12,0,8,Gurgaon,Sunil Hitech Eng,703,8.3,5834.9
+22,22,3,8,1,0,6,Faridabad,Sunil Hitech Eng,674,8.1,5459.4
+20,22,3,18,1,0,11,Gurgaon,NLC India,512,8.3,4249.6
+14,22,0,15,12,0,1,Chennai,NTPC Pvt. Ltd.,578,8.8,5086.4
+19,22,0,4,1,0,11,Ratnagiri,CESC,521,7.4,3855.4
+5,17,2,8,1,0,10,Noida,Orient Green,258,8.2,2115.6
+14,22,1,7,1,0,9,Mumbai,Jyoti Structure,369,9.2,3394.8
+16,22,0,8,1,0,2,Shimla,TransRail Lighting,421,7.7,3241.7
+23,22,3,21,1,0,10,Kolkata,TransRail Lighting,672,8.7,5846.4
+6,17,2,18,1,0,4,Navi Mumbai,L&T Transmission & Distribution,547,9.3,5087.1
+23,22,0,6,1,0,12,Noida,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,584,8.2,4788.8
+22,22,2,9,1,0,11,Nagpur,Reliance Power,500,8.9,4450
+23,23,3,14,1,0,6,Kolkata,SJVN Ltd.,517,8.7,4497.9
+11,22,0,4,1,0,11,Hyderabad,Reliance Energy,321,8.4,2696.4
+11,22,3,8,1,0,7,Nagpur,TransRail Lighting,529,8.9,4708.1
+5,23,0,11,1,0,10,Kolkata,TransRail Lighting,547,8.7,4758.9
+16,23,3,14,12,0,11,Ahmedabad,GE T&D India Limited,626,7.9,4945.4
+16,23,0,14,1,0,3,Vadodara,Indowind Energy,631,7.8,4921.8
+11,23,1,18,12,0,2,Noida,Adani Power Ltd.,597,8.2,4895.4
+16,22,0,12,1,0,9,Dahej,Reliance Energy,590,7.6,4484
+20,22,3,3,1,0,5,Mumbai,TransRail Lighting,435,9.2,4002
+20,23,1,19,1,0,2,Noida,Sterlite Power Transmission Ltd,464,8.2,3804.8
+10,21,2,7,1,0,7,Faridabad,Sterlite Power Transmission Ltd,410,8.1,3321
+8,19,2,18,1,0,8,Ahmedabad,Jyoti Structure,432,7.9,3412.8
+17,22,1,16,1,0,12,New Delhi,TransRail Lighting,441,8.5,3748.5
+16,23,3,13,12,0,7,Hyderabad,Indowind Energy,562,8.4,4720.8
+5,21,2,17,1,0,2,Hyderabad,Guj Ind Power,447,8.4,3754.8
+22,22,2,22,1,0,11,New Delhi,L&T Transmission & Distribution,632,8.5,5372
+10,22,1,19,1,0,11,Navi Mumbai,GE T&D India Limited,653,9.3,6072.9
+6,19,1,8,1,0,8,Ratnagiri,JSW Energy Ltd.,420,7.4,3108
+18,23,0,8,1,0,3,Hyderabad,Torrent Power Ltd.,530,8.4,4452
+17,22,2,4,1,0,10,Shimla,Kalpataru Power,347,7.7,2671.9
+9,21,3,19,1,0,12,Mumbai,SJVN Ltd.,467,9.2,4296.4
+17,22,0,5,1,0,9,Shimla,Neueon Towers / Sujana Towers Ltd.,408,7.7,3141.6
+15,23,1,8,12,0,5,Chennai,Sunil Hitech Eng,675,8.8,5940
+9,19,2,20,1,0,1,Hyderabad,SJVN Ltd.,659,8.4,5535.6
+21,22,1,5,1,0,4,Nagpur,Reliance Energy,429,8.9,3818.1
+16,22,0,9,1,0,1,Ahmedabad,SJVN Ltd.,553,7.9,4368.7
+10,21,3,10,1,0,4,Vadodara,Ringfeder Power Transmission India Pvt. Ltd.,355,7.8,2769
+19,23,2,11,1,0,7,Navi Mumbai,KEC International,520,9.3,4836
+13,22,1,10,1,0,6,Gurgaon,Jyoti Structure,423,8.3,3510.9
+14,23,2,15,12,0,11,Pune,Sunil Hitech Eng,543,9.1,4941.3
+12,23,1,22,1,0,5,New Delhi,NLC India,588,8.5,4998
+20,23,3,16,1,0,7,Ahmedabad,Toshiba Transmission & Distribution Systems (India) Pvt. Ltd.,651,7.9,5142.9
+9,22,3,6,1,0,7,Gurgaon,NHPC,358,8.3,2971.4
+10,20,0,22,7,0,10,Mumbai,CESC,428,9.2,3937.6
+20,22,2,11,1,0,4,Navi Mumbai,Optibelt Power Transmission India Private Limited,525,9.3,4882.5
+10,17,2,6,7,0,2,Navi Mumbai,Sterlite Power Transmission Ltd,274,9.3,2548.2
+20,23,2,14,1,0,7,Shimla,Power Grid Corp,636,7.7,4897.2
+10,20,2,16,7,0,6,Hyderabad,CESC,403,8.4,3385.2
+5,21,1,22,1,0,4,Nagpur,Reliance Power,502,8.9,4467.8
+19,22,1,4,1,0,8,Ratnagiri,Bonfiglioli Transmission Pvt. Ltd.,569,7.4,4210.6
+5,23,0,7,1,0,4,Chennai,L&T Transmission & Distribution,223,8.8,1962.4
+18,22,2,15,1,0,1,Dahej,Neueon Towers / Sujana Towers Ltd.,637,7.6,4841.2
